@@ -30,10 +30,12 @@
       "story": "fda-food-labeling-uniform-date-2030",
       "sha256": "378fb8075cb2a980abd77a476915d8abb91000917ef8da542ed4990ec9e1cf6d",
       "text": "米FDA、2027〜28年公表の食品表示規則は原則2030年から対応\n\n詳細・出典はこちら👇\nhttps://america-watch.github.io/America-Watch/news/2026-12-04-fda-food-labeling-2030.html",
-      "status": "published",
-      "updated": 1796341057,
-      "next_check": 1796341105,
-      "reason": "public_bytes_differ"
+      "status": "in_flight",
+      "updated": 1796341119,
+      "next_check": 1796341119,
+      "reason": null,
+      "first_attempt": 1796341119,
+      "sent_attempt": 1796341119
     }
   },
   "requests": [
@@ -42,7 +44,8 @@
     1796341117
   ],
   "attempts": [
-    1796338396
+    1796338396,
+    1796341119
   ],
   "queue_errors": {},
   "policies": {
