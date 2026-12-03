@@ -18,6 +18,21 @@
       "reason": null,
       "sent_attempt": 1796338396,
       "buffer_id": "6b11f2de961042fe33af7151"
+    },
+    "news/2026-12-04-fda-food-labeling-2030.html": {
+      "row": {
+        "date": "2026-12-04",
+        "category": "健康・公衆衛生",
+        "path": "news/2026-12-04-fda-food-labeling-2030.html",
+        "title": "米FDA、2027〜28年公表の食品表示規則は原則2030年から対応",
+        "summary": "米食品医薬品局は、2027年と2028年に公表する食品表示の最終規則について、統一遵守日を2030年1月1日に設定した。対象は表示変更を求める規則で、個別に別の日付を設ける場合もある。"
+      },
+      "story": "fda-food-labeling-uniform-date-2030",
+      "sha256": "378fb8075cb2a980abd77a476915d8abb91000917ef8da542ed4990ec9e1cf6d",
+      "text": "米FDA、2027〜28年公表の食品表示規則は原則2030年から対応\n\n詳細・出典はこちら👇\nhttps://america-watch.github.io/America-Watch/news/2026-12-04-fda-food-labeling-2030.html",
+      "status": "staged",
+      "updated": 1796341054,
+      "next_check": 0
     }
   },
   "requests": [
