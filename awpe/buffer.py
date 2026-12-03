@@ -28,6 +28,15 @@ mutation Create($input: CreatePostInput!) {
   }
 }
 """
+PUBLISH_NOW = """
+mutation Retry($input: PublishPostNowInput!) {
+  publishPostNow(input: $input) {
+    __typename
+    ... on PostActionSuccess { post { id status } }
+    ... on MutationError { message }
+  }
+}
+"""
 HISTORY = """
 query History($input: PostsInput!, $after: String) {
   posts(first: 50, input: $input, after: $after) {
@@ -117,7 +126,16 @@ class Buffer:
         data = self.call(CREATE, {"input": {
             "text": text, "channelId": self.config["channel"], "schedulingType": "automatic", "mode": "shareNow"
         }})
-        result = data.get("createPost") or {}
+        return self.post_result(data, "createPost")
+
+    def retry_post(self, post_id):
+        post = self.post_result(self.call(PUBLISH_NOW, {"input": {"id": post_id}}), "publishPostNow")
+        if post["id"] != post_id:
+            raise BufferError("buffer_retry_id_mismatch")
+        return post
+
+    def post_result(self, data, operation):
+        result = data.get(operation) or {}
         if result.get("__typename") == "PostActionSuccess":
             post = result.get("post") or {}
             if post.get("id") and post.get("status"):
@@ -125,8 +143,11 @@ class Buffer:
         if "message" in result:
             kind = result.get("__typename", "")
             safe_kind = kind if re.fullmatch(r"[A-Za-z][A-Za-z0-9]{0,70}", kind) else "MutationError"
-            raise BufferError("buffer_mutation_" + safe_kind, rejected=True)
-        raise BufferError("buffer_create_response_unknown")
+            raise BufferError(
+                "buffer_mutation_" + safe_kind,
+                rejected=safe_kind not in {"UnexpectedError", "RestProxyError"},
+            )
+        raise BufferError("buffer_post_response_unknown")
 
     def history(self, since, after=None):
         data = self.call(HISTORY, {"input": {

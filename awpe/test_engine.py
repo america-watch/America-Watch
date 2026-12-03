@@ -155,11 +155,12 @@ class EngineTest(unittest.TestCase):
         self.engine.run()
         self.assertEqual(self.engine.buffer.send.call_count, 2)
 
-    def test_known_async_failure_is_held(self):
+    def test_known_async_failure_retries_same_id_once_then_uses_next_article(self):
         submission(self.queue)
         self.engine.buffer.send.return_value = {"id": "buffer-id", "status": "sending"}
         self.engine.run()
         self.now += 1800
+        self.engine.buffer.retry_post.return_value = {"id": "buffer-id", "status": "error"}
         self.engine.buffer.history.side_effect = None
         self.engine.buffer.history.return_value = {
             "edges": [{"node": {"id": "buffer-id", "status": "error"}}],
@@ -168,6 +169,32 @@ class EngineTest(unittest.TestCase):
         self.engine.run()
         self.assertEqual(self.ledger.data["articles"][PATH]["reason"], "buffer_post_error")
         self.engine.buffer.send.assert_called_once()
+        self.engine.buffer.retry_post.assert_called_once_with("buffer-id")
+        fallback = f"{SLUG}-fallback"
+        submission(self.queue, slug=fallback, title="次の確認済み記事")
+        self.engine.buffer.history.side_effect = self.history
+        self.engine.buffer.send.return_value = {"id": "fallback-id", "status": "sent"}
+        self.engine.run()
+        self.assertEqual(self.ledger.data["articles"][f"news/{fallback}.html"]["status"], "sent")
+        self.engine.buffer.retry_post.assert_called_once()
+
+    def test_uncertain_retry_does_not_repeat_mutation(self):
+        submission(self.queue)
+        self.engine.buffer.send.return_value = {"id": "buffer-id", "status": "sending"}
+        self.engine.run()
+        self.now += 1800
+        self.engine.buffer.retry_post.side_effect = BufferError("buffer_transport_or_json")
+        self.engine.buffer.history.side_effect = None
+        self.engine.buffer.history.return_value = {
+            "edges": [{"node": {"id": "buffer-id", "status": "error"}}],
+            "pageInfo": {"hasNextPage": False},
+        }
+        self.engine.run()
+        self.assertEqual(self.ledger.data["articles"][PATH]["status"], "unknown")
+        self.now += 1800
+        self.engine.run()
+        self.engine.buffer.send.assert_called_once()
+        self.engine.buffer.retry_post.assert_called_once_with("buffer-id")
 
     def test_legacy_index_path_blocked(self):
         write_json(self.root / "articles.json", [ROW])

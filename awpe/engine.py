@@ -307,7 +307,7 @@ class Engine:
             reason = f"public_http_{error.code}"
         except (URLError, OSError, HTTPException):
             reason = "public_transport"
-        self.record(record, "published", reason, 900)
+        self.record(record, record["status"], reason, 900)
         return False
 
     def accept(self, record, post):
@@ -315,7 +315,9 @@ class Engine:
         status = post["status"]
         if status == "sent":
             self.record(record, "sent")
-        elif status in {"scheduled", "sending"}:
+        elif status in {"scheduled", "sending"} or (
+            status == "error" and record.get("created_by_awpe") is True and not record.get("retried_buffer_id")
+        ):
             self.record(record, "accepted", delay=1800)
         else:
             safe_status = status if status in {"draft", "error", "needs_approval"} else "unrecognized"
@@ -323,7 +325,7 @@ class Engine:
 
     def lookup(self, paths):
         tracking = [self.data["articles"][path] for path in paths]
-        since = min((record.get("sent_attempt", self.now() - 2 * DAY) for record in tracking), default=self.now())
+        since = min((record.get("first_attempt", record.get("sent_attempt", self.now() - 2 * DAY)) for record in tracking), default=self.now())
         cursor = None
         nodes = []
         for _ in range(3):
@@ -337,16 +339,20 @@ class Engine:
         return nodes, False
 
     def reconcile(self, record, nodes):
-        if record.get("buffer_id"):
-            matches = [post for post in nodes if post["id"] == record["buffer_id"]]
-        else:
-            url = self.config["base_url"] + record["row"]["path"]
-            matches = [
-                post for post in nodes if post["channelId"] == self.config["channel"]
-                and url in post["text"].split()
-            ]
+        url = self.config["base_url"] + record["row"]["path"]
+        matches = [
+            post for post in nodes
+            if (record.get("buffer_id") and post["id"] == record["buffer_id"])
+            or (post.get("channelId") == self.config["channel"] and url in post.get("text", "").split())
+        ]
         if len(matches) == 1:
-            self.accept(record, matches[0])
+            post = matches[0]
+            if (post["status"] == "error" and record.get("created_by_awpe") is True
+                    and record.get("buffer_id") == post["id"] and not record.get("retried_buffer_id")):
+                if self.verified(record):
+                    self.dispatch(record, retry_id=post["id"])
+                return True
+            self.accept(record, post)
             return True
         if len(matches) > 1:
             self.record(record, "held", "buffer_history_multiple_matches")
@@ -359,7 +365,7 @@ class Engine:
             return True
         return False
 
-    def dispatch(self, record):
+    def dispatch(self, record, retry_id=None):
         now = self.now()
         policies = self.data.get("policies", {})
         long_window = [policy for policy in policies.values() if policy["30_day"]]
@@ -371,16 +377,26 @@ class Engine:
             return
         self.data["attempts"] = [when for when in self.data["attempts"] if when > now - 2 * DAY]
         self.data["attempts"].append(now)
+        record.setdefault("first_attempt", record.get("sent_attempt", now))
         record["sent_attempt"] = now
+        if retry_id:
+            record["retried_buffer_id"] = retry_id
         self.record(record, "in_flight")
         try:
-            post = self.buffer.send(record["text"])
+            if retry_id:
+                post = self.buffer.retry_post(retry_id)
+            else:
+                post = self.buffer.send(record["text"])
+                record["created_by_awpe"] = True
         except BufferError as error:
             self.error(error)
             if error.rejected:
                 # The provider explicitly rejected the mutation or it never started.
-                if error.retry or str(error) in {"buffer_cooldown", "buffer_local_30d_limit"}:
-                    self.record(record, "published", str(error), error.retry or 1800)
+                if not retry_id and error.retry and not record.get("create_retry_used"):
+                    record["create_retry_used"] = True
+                    self.record(record, "published", str(error), error.retry)
+                elif not retry_id and str(error) in {"buffer_cooldown", "buffer_local_30d_limit"}:
+                    self.record(record, "published", str(error), 1800)
                 else:
                     self.record(record, "held", str(error))
             else:
