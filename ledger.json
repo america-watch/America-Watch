@@ -31,9 +31,9 @@
       "sha256": "378fb8075cb2a980abd77a476915d8abb91000917ef8da542ed4990ec9e1cf6d",
       "text": "米FDA、2027〜28年公表の食品表示規則は原則2030年から対応\n\n詳細・出典はこちら👇\nhttps://america-watch.github.io/America-Watch/news/2026-12-04-fda-food-labeling-2030.html",
       "status": "published",
-      "updated": 1796341056,
-      "next_check": 1796341056,
-      "reason": null
+      "updated": 1796341057,
+      "next_check": 1796341957,
+      "reason": "public_bytes_differ"
     }
   },
   "requests": [
