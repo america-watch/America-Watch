@@ -1,6 +1,6 @@
 # America Watch Publishing Engine
 
-組織の公開先は https://america-watch.github.io/America-Watch/ です。新しい公開先の確認とBufferの認証確認が済むまで本番配信を停止しています。
+組織の公開先は https://america-watch.github.io/America-Watch/ です。本番配信は新しい公開先とBufferの認証を確認したうえで有効にします。
 
 ## Pass 2　設計
 

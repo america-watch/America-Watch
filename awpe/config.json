@@ -1,5 +1,5 @@
 {
-  "production_enabled": false,
+  "production_enabled": true,
   "legacy_publish_disabled": true,
   "base_url": "https://america-watch.github.io/America-Watch/",
   "site_name": "America Watch",
