@@ -20,3 +20,38 @@ jobs:
           name: awne-probe-report
           path: ${{ runner.temp }}/awne-report.json
           retention-days: 7
+
+  handoff:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    concurrency:
+      group: awne-rehearsal-only
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+      - name: Write and read back one atomic pair on the rehearsal branch
+        run: |
+          set -eu
+          ref=refs/heads/awne/rehearsal
+          if [ -n "$(git ls-remote --refs origin "$ref")" ]; then
+            git fetch origin "$ref"
+            git switch --detach FETCH_HEAD
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          folder="handoff-probe/${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}"
+          mkdir -p "$folder"
+          printf '%s\n' '{"purpose":"handoff probe only; outside the editorial queue"}' > "$folder/article.json"
+          printf '%s\n' '<!doctype html><p>Handoff probe only. Never publish.</p>' > "$folder/article.html"
+          git add "$folder/article.json" "$folder/article.html"
+          git commit -m 'AWNE: rehearse atomic draft transport'
+          head=$(git rev-parse HEAD)
+          git push origin "HEAD:$ref"
+          git fetch origin "$ref"
+          test "$(git rev-parse FETCH_HEAD)" = "$head"
+          test "$(git diff-tree --no-commit-id --name-only -r "$head" -- "$folder" | wc -l)" -eq 2
+          echo "Verified both rehearsal files in one remote commit $head"
