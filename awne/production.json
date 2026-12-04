@@ -1,4 +1,4 @@
 {
   "collect_enabled": true,
-  "intake_enabled": false
+  "intake_enabled": true
 }
