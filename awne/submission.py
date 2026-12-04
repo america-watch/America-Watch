@@ -40,9 +40,7 @@ def stage(site, queue, draft_root, ledger, config, now):
     seen_today.update(admitted.get(datestr, []))
     selected, held = [], {}
     for folder in sorted(draft_root.iterdir()):
-        if len(selected) == RUN_LIMIT or len(seen_today) == DAILY_LIMIT:
-            break
-        if len(seen_today) > DAILY_LIMIT:
+        if len(selected) >= RUN_LIMIT or len(seen_today) >= DAILY_LIMIT:
             break
         try:
             row, html, story = read_submission(folder, config, today)
@@ -79,7 +77,8 @@ def stage(site, queue, draft_root, ledger, config, now):
         (destination / "article.html").write_bytes(html)
         files.extend((f"queue/{slug}/article.json", f"queue/{slug}/article.html"))
     admitted[datestr] = sorted(seen_today)
-    write_json(journal, admitted)
+    cutoff = (today - timedelta(days=7)).isoformat()
+    write_json(journal, {day: paths for day, paths in admitted.items() if day >= cutoff})
     git(queue, "add", JOURNAL, *files)
     git(queue, "commit", "-m", "AWNE: submit verified editorial drafts")
     return [row["path"] for _, row, _, _ in selected], held

@@ -100,6 +100,8 @@ def feed_items(body, source, base, now):
             url = normalized(urljoin(base, link.strip()))
         except FetchError:
             continue
+        if not urlsplit(url).path.startswith(source.get("path_prefix", "/")):
+            continue
         found.append({
             "url": url, "source": source["name"], "title": title,
             "published_at": when.isoformat() if when else None, "fetched_at": now.isoformat(),

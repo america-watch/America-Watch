@@ -55,3 +55,40 @@ jobs:
           test "$(git rev-parse FETCH_HEAD)" = "$head"
           test "$(git diff-tree --no-commit-id --name-only -r "$head" -- "$folder" | wc -l)" -eq 2
           echo "Verified both rehearsal files in one remote commit $head"
+
+  candidate-store:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    permissions:
+      contents: write
+    concurrency:
+      group: awne-candidate-store-development
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - name: Restore candidate snapshot
+        run: |
+          if [ -n "$(git ls-remote --refs origin refs/heads/data/awne-development)" ]; then
+            git fetch origin refs/heads/data/awne-development
+            git show FETCH_HEAD:candidates.json > "$RUNNER_TEMP/candidates.json"
+          fi
+      - run: python3 -m awne.collector collect "$RUNNER_TEMP/candidates.json"
+      - name: Persist candidate metadata on development data branch
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          ref=refs/heads/data/awne-development
+          export GIT_AUTHOR_NAME='github-actions[bot]' GIT_COMMITTER_NAME='github-actions[bot]'
+          export GIT_AUTHOR_EMAIL='41898282+github-actions[bot]@users.noreply.github.com'
+          export GIT_COMMITTER_EMAIL="$GIT_AUTHOR_EMAIL"
+          blob=$(git hash-object -w "$RUNNER_TEMP/candidates.json")
+          tree=$(printf '100644 blob %s\tcandidates.json\n' "$blob" | git mktree)
+          if parent=$(git rev-parse --verify FETCH_HEAD 2>/dev/null); then
+            commit=$(git commit-tree "$tree" -p "$parent" -m 'AWNE: update development candidates')
+          else
+            commit=$(git commit-tree "$tree" -m 'AWNE: initialize development candidates')
+          fi
+          git -c 'credential.helper=!gh auth git-credential' push origin "$commit:$ref"
