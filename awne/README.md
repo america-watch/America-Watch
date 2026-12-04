@@ -69,3 +69,5 @@ GitHub公開リポジトリの標準Actions、Python標準ライブラリ、公�
 - Federal Registerの公開APIを追加した。Actionsで最終規則25件を取得し、期限切れを除いた全候補は18件（Federal Register 16件、FRBと司法省が各1件）。日付だけの資料は公開時刻不明と記録し、すべて未検証の候補として扱う。Federal Registerの候補は公文書監視BOTとの重複確認を要する。 [候補ストア](https://github.com/america-watch/America-Watch/blob/data/awne-development/candidates.json)
 - 国務省、HHS、SEC、労働省の追加経路はこのランナーからのrobots取得で403。GAOは開発時の試験対象とし、恒常収集から外している。アクセス制限を回避せず、公式の別経路を調査する。
 - 合成原稿は今回の受け渡し実証用。定期タスクの接続と、日本語の記事作成・出典検証を含む一連の自動運用は別に判定する。
+
+- 既存の編集タスクと分けて、候補取得と隔離ブランチへのマーカー保存だけを試す一回限りのChatGPTタスクを登録した。確認時点では実行記録とマーカーの双方が未確認のため、定期実行環境からの受け渡しはHOLD。
