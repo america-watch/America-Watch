@@ -1,12 +1,13 @@
 name: AWNE development
 on:
   push:
-    branches: [awne-development]
-    paths: ['awne/**', '.github/workflows/awne-development.yml']
+    branches: [awne-development, awne/editor-rehearsal]
+    paths: ['awne/**', 'drafts/**', '.github/workflows/awne-development.yml']
 permissions:
   contents: read
 jobs:
   probe:
+    if: github.ref == 'refs/heads/awne-development'
     runs-on: ubuntu-latest
     timeout-minutes: 6
     steps:
@@ -22,6 +23,7 @@ jobs:
           retention-days: 7
 
   handoff:
+    if: github.ref == 'refs/heads/awne-development'
     runs-on: ubuntu-latest
     timeout-minutes: 5
     permissions:
@@ -57,6 +59,7 @@ jobs:
           echo "Verified both rehearsal files in one remote commit $head"
 
   candidate-store:
+    if: github.ref == 'refs/heads/awne-development'
     runs-on: ubuntu-latest
     timeout-minutes: 6
     permissions:
@@ -92,3 +95,56 @@ jobs:
             commit=$(git commit-tree "$tree" -m 'AWNE: initialize development candidates')
           fi
           git -c 'credential.helper=!gh auth git-credential' push origin "$commit:$ref"
+
+  intake-rehearsal:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    concurrency:
+      group: awne-intake-rehearsal
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+      - name: Validate drafts against production snapshots and update the isolated queue
+        env:
+          SITE_DIR: ${{ runner.temp }}/awne-site
+          DRAFT_DIR: ${{ runner.temp }}/awne-drafts
+          QUEUE_DIR: ${{ runner.temp }}/awne-queue
+          LEDGER_FILE: ${{ runner.temp }}/awne-ledger.json
+        run: |
+          set -eu
+          input=refs/heads/awne/editor-rehearsal
+          output=refs/heads/awne/validated-rehearsal
+          if [ -z "$(git ls-remote --refs origin "$input")" ]; then
+            echo "HOLD: editor rehearsal branch has no input"
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git fetch origin refs/heads/main
+          git worktree add --detach "$SITE_DIR" FETCH_HEAD
+          git fetch origin refs/heads/data/awpe
+          git show FETCH_HEAD:ledger.json > "$LEDGER_FILE"
+          git fetch origin "$input"
+          git worktree add --detach "$DRAFT_DIR" FETCH_HEAD
+          git fetch origin refs/heads/awpe/queue
+          production_queue=$(git rev-parse FETCH_HEAD)
+          if [ -n "$(git ls-remote --refs origin "$output")" ]; then
+            git fetch origin "$output"
+            git worktree add --detach "$QUEUE_DIR" FETCH_HEAD
+            git -C "$QUEUE_DIR" merge --no-edit "$production_queue"
+          else
+            git worktree add --detach "$QUEUE_DIR" "$production_queue"
+          fi
+          before=$(git -C "$QUEUE_DIR" rev-parse HEAD)
+          python3 -m awne.submission "$SITE_DIR" "$QUEUE_DIR" "$DRAFT_DIR/drafts" "$LEDGER_FILE"
+          after=$(git -C "$QUEUE_DIR" rev-parse HEAD)
+          if [ "$before" != "$after" ]; then
+            git -C "$QUEUE_DIR" push origin "HEAD:$output"
+            git fetch origin "$output"
+            test "$(git rev-parse FETCH_HEAD)" = "$after"
+            echo "Verified isolated validated-queue commit $after"
+          fi

@@ -70,5 +70,41 @@
     "category": "政治・選挙・司法",
     "mode": "collect",
     "path_prefix": "/opa/pr/"
+  },
+  {
+    "name": "Department of State",
+    "feed": "https://www.state.gov/rss-feed/press-releases/feed/",
+    "mode": "collect",
+    "category": "日米関係"
+  },
+  {
+    "name": "Department of Health and Human Services",
+    "feed": "https://www.hhs.gov/rss/news.xml",
+    "mode": "collect",
+    "category": "健康・公衆衛生"
+  },
+  {
+    "name": "SEC",
+    "feed": "https://www.sec.gov/news/pressreleases.rss",
+    "mode": "collect",
+    "category": "経済・金融・生活"
+  },
+  {
+    "name": "Government Accountability Office",
+    "feed": "https://www.gao.gov/rss/reports.xml",
+    "mode": "probe",
+    "category": "政治・選挙・司法"
+  },
+  {
+    "name": "Department of Labor",
+    "feed": "https://www.dol.gov/rss/releases.xml",
+    "mode": "collect",
+    "category": "経済・金融・生活"
+  },
+  {
+    "name": "Federal Register",
+    "feed": "https://www.federalregister.gov/api/v1/articles.json?per_page=25&order=newest&conditions%5Btype%5D%5B%5D=RULE",
+    "mode": "collect",
+    "format": "federal-register"
   }
 ]

@@ -1,6 +1,6 @@
 """Collect metadata from public feeds. A sample HTML check never verifies a story."""
 from concurrent.futures import ThreadPoolExecutor
-from datetime import datetime, timedelta, timezone
+from datetime import date, datetime, time, timedelta, timezone
 from email.utils import parsedate_to_datetime
 from html.parser import HTMLParser
 from http.client import HTTPException
@@ -12,6 +12,7 @@ from urllib.error import HTTPError, URLError
 from urllib.parse import parse_qsl, urlencode, urljoin, urlsplit, urlunsplit
 from urllib.request import HTTPRedirectHandler, Request, build_opener
 from urllib.robotparser import RobotFileParser
+from zoneinfo import ZoneInfo
 import xml.etree.ElementTree as ET
 
 AGENT = "AmericaWatchNewsEngine"
@@ -111,6 +112,31 @@ def feed_items(body, source, base, now):
     return found
 
 
+def federal_register_items(body, source, now):
+    result = json.loads(body)
+    if not isinstance(result, dict) or not isinstance(result.get("results"), list):
+        raise FetchError("invalid_federal_register_response")
+    items = []
+    for entry in result["results"]:
+        if not isinstance(entry, dict) or entry.get("type") != "Rule" or not entry.get("title"):
+            continue
+        try:
+            url = normalized(entry["html_url"])
+            day = date.fromisoformat(entry["publication_date"])
+        except (ValueError, KeyError, TypeError, FetchError):
+            continue
+        if urlsplit(url).hostname != "www.federalregister.gov":
+            continue
+        when = datetime.combine(day, time.min, ZoneInfo("America/New_York")).astimezone(timezone.utc)
+        items.append({
+            "url": url, "source": source["name"], "title": entry["title"].strip(),
+            "published_at": when.isoformat(), "publication_date": day.isoformat(),
+            "publication_precision": "date", "fetched_at": now.isoformat(),
+            "category": None, "status": "unverified", "requires_document_hunter_check": True,
+        })
+    return items
+
+
 class Paragraphs(HTMLParser):
     def __init__(self):
         super().__init__()
@@ -161,9 +187,12 @@ def inspect(source, now, probe):
     for attempt in range(attempts):
         try:
             body, url = get(source["feed"])
-            items = feed_items(body, source, url, now)
+            if source.get("format") == "federal-register":
+                items = federal_register_items(body, source, now)
+            else:
+                items = feed_items(body, source, url, now)
             break
-        except (FetchError, HTTPError, URLError, TimeoutError, ET.ParseError, OSError, HTTPException) as error:
+        except (FetchError, HTTPError, URLError, TimeoutError, ET.ParseError, json.JSONDecodeError, OSError, HTTPException) as error:
             status["feed"] = reason(error)
             if attempt + 1 == attempts or isinstance(error, (FetchError, ET.ParseError)) or (
                 isinstance(error, HTTPError) and error.code < 500
