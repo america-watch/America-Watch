@@ -3,6 +3,7 @@ from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 from html.parser import HTMLParser
+from http.client import HTTPException
 import json
 from pathlib import Path
 import re
@@ -162,7 +163,7 @@ def inspect(source, now, probe):
             body, url = get(source["feed"])
             items = feed_items(body, source, url, now)
             break
-        except (FetchError, HTTPError, URLError, TimeoutError, ET.ParseError, OSError) as error:
+        except (FetchError, HTTPError, URLError, TimeoutError, ET.ParseError, OSError, HTTPException) as error:
             status["feed"] = reason(error)
             if attempt + 1 == attempts or isinstance(error, (FetchError, ET.ParseError)) or (
                 isinstance(error, HTTPError) and error.code < 500
@@ -175,7 +176,7 @@ def inspect(source, now, probe):
         status["sample_url"] = items[0]["url"]
         try:
             status["article"] = sample(items[0]["url"])
-        except (FetchError, HTTPError, URLError, TimeoutError, OSError) as error:
+        except (FetchError, HTTPError, URLError, TimeoutError, OSError, HTTPException) as error:
             status["article"] = reason(error)
     return status, items if mode == "collect" else []
 

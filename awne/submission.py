@@ -1,6 +1,8 @@
 """Validate editorial drafts and stage an atomic AWPE-compatible queue commit."""
-from datetime import datetime, timedelta
+from datetime import datetime, timedelta, timezone
 import json
+from pathlib import Path
+import sys
 
 from awpe.articles import ArticleError, JST, read_submission
 from awpe.engine import DAILY_LIMIT, RUN_LIMIT, git, index_rows, write_json
@@ -88,3 +90,18 @@ def push_staged(queue, ref):
     if ref not in {"refs/heads/awpe/queue", "refs/heads/awne/rehearsal"}:
         raise ValueError("invalid_destination_ref")
     git(queue, "push", "origin", f"HEAD:{ref}")
+
+
+def main():
+    """Prepare a local commit for review. Publishing is a separate operation."""
+    site, queue, drafts, ledger_path = map(Path, sys.argv[1:])
+    if git(queue, "status", "--porcelain"):
+        raise SystemExit("Rehearsal checkout must be clean")
+    ledger = json.loads(ledger_path.read_text(encoding="utf-8"))
+    config = json.loads((site / "awpe/config.json").read_text(encoding="utf-8"))
+    admitted, held = stage(site, queue, drafts, ledger, config, datetime.now(timezone.utc))
+    print(json.dumps({"admitted": admitted, "held": held}, ensure_ascii=False))
+
+
+if __name__ == "__main__":
+    main()

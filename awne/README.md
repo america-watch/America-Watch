@@ -1,0 +1,63 @@
+# America Watch News Engine
+
+## 判定
+
+| 対象 | 判定 | 効果と根拠 | 代替案 |
+|---|---|---|---|
+| 政府の公開RSSから候補情報を収集・保存 | GO（開発） | ソースごとに失敗を隔離し、Actionsでメタデータを専用ブランチへ保存できた | 通達や公式ニュースページを編集時に確認し、機関別に正式な配信経路を追加する |
+| 指定7媒体の継続自動取得 | HOLD | 3媒体でRSSと記事ページの段落を確認。残る4媒体は規約確認のため直接取得を保留 | 各媒体の公式目次や明示的に許された配信を使う。選定した話題の一次資料・独立報道を探す |
+| 記事本文を収集・再配布する基盤 | NO-GO | 本文の取得・内容確認・利用許諾は個別判断が必要。候補DBには本文が不要 | URL、見出し、媒体、日時、分類だけを保存する |
+| 原稿の原子的な入稿 | GO（開発） | AWPEと同じバリデータ、競合試験、Actionsによる隔離ブランチ上の2ファイル一括反映を確認 | 日本語原稿を専用ブランチに保持し、検証・転送はGitHub Actionsで実行する |
+| ChatGPT定期タスクからの編集・受け渡しと本番切替 | HOLD | 最新の編集タスクで候補本文・キュー・日次上限を照合できず0件。実タスクでの受け渡し未検証 | 先に隔離された編集受け渡しを検証。完全な日本語自動編集の無料経路が得られない間は既存環境を維持する |
+
+## Pass 1　現状と調査結果
+
+組織リポジトリを再取得した調査基準は `main 69703a6`、`awpe/queue 22d709f`、`data/awpe 583540d`。台帳は `sent` 2件、AWPEの使用記録4件、30日枠の残り931件（台帳の過去の観測値）。本調査でBufferとXへのリクエストは実行していない。
+
+AWPEから再利用する資産は `awpe.articles.read_submission` によるJSON・HTML、出典リンク、canonical、OGP、Twitter Cardの検査、`awpe.engine` のGit処理と日次上限。記事索引、キュー、配信台帳は別々に読み、本文の判断は編集工程に残す。公文書監視BOTは組織リポジトリの現行ツリーに含まれていない。既存BOTの公開情報源を選ぶ考え方とソース単位の障害記録を参考にした。本番では記事テーマ・原典URL・既存の公文書監視結果の突合が別途必要。
+
+編集タスクの実行記録 `480dc46e-3e54-832f-a8f2-f790ace91373`（12月4日 12:00 JST枠）は、本文、キュー、当日入稿件数を照合できず、HOLD・0件。タスク内のツールエラーや試行経路は取得できず、根本原因は未確定。
+
+- この開発チャットのコネクタは、ツール定義に表示された `repository_full_name` で `fetch_commit` を呼ぶと、実行時に `repo_full_name` が必要という検証エラーになった。 `repo_full_name` だけで呼ぶと対象コミットを取得できたが、応答にtree SHAはなかった。
+- GitHub Git Database RESTの `GET /repos/{owner}/{repo}/git/commits/{sha}` では対象キューの `tree.sha` を取得できた。取得したtree SHAを `base_tree_sha` に指定して `create_tree` に検証用2ファイルを渡すと成功した。このGitオブジェクトは本番参照に接続していない。
+- GitHub Actionsの専用 `awne/rehearsal` ブランチで、検証用JSONとHTMLが同一コミットに入り、非強制push後にSHAと両ファイルを読み戻せた。この結果は定期タスク内の書き込み権限を証明しない。 [Actions調査・受け渡し検証](https://github.com/america-watch/America-Watch/actions/runs/47279732365)
+
+### 媒体別の結果
+
+「記事ページの段落」はHTTP取得と簡易抽出の結果。本文の完全性、JavaScript依存、ペイウォールの有無、継続利用の許諾、内容の正確性を一括して証明するものではない。記事本文は保存していない。更新頻度はRSSの日時の幅で観測し、一度の結果から安定性を推定しない。
+
+| 媒体 | Actionsでの結果 | 継続収集の判定・代替 |
+|---|---|---|
+| Breitbart | `/feed/` は候補。直接取得は保留 | HOLD。サイト側の利用条件を確認。[ポリシー](https://www.breitbart.com/policy-information/) |
+| New York Post | `/feed/` は候補。直接取得は保留 | NO-GO（現行規約下でのAI向け本文収集）。同一事実を一次資料で確認。[利用条件](https://nypost.com/terms/) |
+| The Daily Wire | `/feeds/rss.xml` 50件、約26時間。サンプル記事の段落あり | HOLD。ニュース向けの許諾と購読記事の区別を確認。[配信候補](https://www.dailywire.com/feeds/rss.xml) |
+| Newsmax | 公式RSS案内あり。直接取得は保留 | HOLD。RSSの利用条件を確認。[公式RSS案内](https://www.newsmax.com/rss/) |
+| The Federalist | `/feed/` 20件、約30時間。サンプル記事の段落あり | HOLD。利用条件と報道・論説の区別を確認。[配信候補](https://thefederalist.com/feed/) |
+| TheBlaze | RSS候補。直接取得は保留 | HOLD。自動利用と利用目的の条件を確認。[利用条件](https://www.theblaze.com/terms) |
+| Washington Examiner | `/feed/` 10件、約4時間。サンプル記事の段落あり | HOLD。公式RSSの利用条件、カテゴリ分け、本文閲覧を別途確認。[公式RSS案内](https://www.washingtonexaminer.com/rss-page/) |
+
+| 政府機関 | Actionsで確認した結果 |
+|---|---|
+| Federal Reserve | RSS20件、記事ページの段落取得。収集対象 |
+| Department of Justice | 元のニュースRSSに予定イベントが混在したため、`/opa/pr/` に限定。1件と記事ページの段落取得。収集対象 |
+| Bureau of Labor Statistics | `robots.txt` が403。自動取得保留 |
+| Bureau of Economic Analysis | 旧URLは別ホストへの転送。公表済みの転送先フィードもrobots制限。自動取得保留 |
+| FDA | プレスリリース候補と公式案内のMedWatchフィードはともにActionsで404。別の公式配信を調査する |
+| その他の指示書掲載機関 | 今回は未測定。Federal Register/GovInfo、Congress.govなどの正式なAPI・RSSから順次検証する |
+
+2回目の候補保存ジョブで、対象日付とDOJの記事種別を絞った結果、重複除外後の候補は2件だった。編集方針の約6件を安定して確保するには対象追加と反復測定が必要。 [候補ストアの検証結果](https://github.com/america-watch/America-Watch/blob/data/awne-development/candidates.json)
+
+## Pass 2・3　構成と実装
+
+1. GitHub Actionsの収集処理が、公開RSSを媒体単位で取得する。タイムアウトと一時障害に再試行の上限を設け、robots制限、HTTP 403/429、アクセス制限のある経路は記録して後続へ進む。保存するのはURL、日時、見出し、媒体、分類、未検証状態。追跡クエリとフラグメントを除き、直近3日間に絞る。開発用データブランチが前回の候補を保持する。
+2. ChatGPTは候補を比較し、本文と一次資料を読み、確認済みの事実を日本語の記事にする。原典名・日付・HTTPS URL、確認日時、安定した話題IDを付け、HTMLとJSONを原稿として保存する。候補メタデータやHTMLの検査だけで出典確認とは扱わない。
+3. 入稿処理は公開索引・ファイル履歴・キュー・配信台帳を照合する。出典を含む構文・メタデータをAWPEと同じ関数で検証し、入稿履歴をJSTで数え、1回2件・1日12件までを同一Gitコミットにまとめる。競合した場合は非強制更新が拒否され、元の原稿を保持し、最新のキューから再準備できる。
+4. 本番では、原稿の受け渡し用ブランチとActionsによる検証・入稿が第一候補。編集タスクのコンテキストで受け渡し試験に合格することが前提。現行の実験ワークフローは開発ブランチへのpushに限って動き、本番キューを更新するジョブは登録していない。
+
+GitHub公開リポジトリの標準Actions、Python標準ライブラリ、公開配信を使用し、追加有料APIは使わなかった。既存のChatGPT利用とAPI課金は別で、無料のLLM API利用は前提にしていない。Zero-Touchでの編集は本番確認までHOLD。
+
+## Pass 4　検証・未解決事項
+
+- 実ランナーで取得可否、候補の保存、2ファイルの同一コミットを確認。最初の開発実行はテストファイルが揃う前の起動で0件となり失敗。その後テストと合わせて再実行した。 [初回失敗](https://github.com/america-watch/America-Watch/actions/runs/47279407250) · [取得・保存・受け渡し成功](https://github.com/america-watch/America-Watch/actions/runs/47279732365)
+- 自動テストでURL重複・期限切れ、媒体のタイムアウト、無効なJSON/OGP、出典なし、入稿上限、同一コミット、二重処理、競合後の復旧を確認する。投稿用Buffer APIの試験は対象外。
+- 次は候補の出所を拡張し、実際の定期タスクが隔離した原稿の受け渡しまで完了することを確認する。人間の介入なしの連続3回と、その後7日間の観測は本番承認後に開始する。記事不足による0件と、取得・入稿・配信障害を区別して記録する。

@@ -68,6 +68,16 @@ class IntakeTest(unittest.TestCase):
         write_json(self.site / "articles.json", [ROW | {"path": f"archive.html#{i}"} for i in range(12)])
         self.assertFalse(stage(self.site, self.queue, folder.parent, self.ledger, CONFIG, NOW)[0])
 
+    def test_malformed_manifest_and_bad_metadata_are_held(self):
+        folder, html = submission(self.drafts)
+        (folder / "article.json").write_text("{bad JSON")
+        self.assertEqual(stage(self.site, self.queue, folder.parent, self.ledger, CONFIG, NOW)[1][SLUG],
+                         "JSONDecodeError")
+        submission(self.drafts)
+        (folder / "article.html").write_bytes(html.replace(b"og:title", b"unexpected:title"))
+        self.assertEqual(stage(self.site, self.queue, folder.parent, self.ledger, CONFIG, NOW)[1][SLUG],
+                         "invalid_social_metadata")
+
     def test_conflicting_push_preserves_draft_and_can_restage(self):
         folder, _ = submission(self.drafts)
         rival = self.site.parent / "rival"
