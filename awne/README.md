@@ -78,3 +78,9 @@ GitHub公開リポジトリの標準Actions、Python標準ライブラリ、公�
 - `awne/editor-rehearsal` の `drafts/**` を更新すると、隔離入稿ジョブを起動するようにした。開発ブランチから同ブランチへCI設定を反映したときの実行で、このブランチから入稿ジョブが成功し、収集や本番配信が起動しないことを確認した。 [ブランチ起点の実行結果](https://github.com/america-watch/America-Watch/actions/runs/47281894631)
 - 既出の候補を除くため、公開済み独立記事の出典URLと突合する。連邦官報HTMLと公式PDFのURLが違っていても、同一の文書番号なら同じ資料として扱う。未調査のアーカイブ出典や、別資料を使った同一話題の判断は編集工程に残る。
 - 次の試験は、定期実行環境が実際に候補と公式原文を読み、検証用の日本語HTMLとJSONを一括で隔離ブランチに保存するところまで。候補はFRBのFedNow最終規則。定期実行の結果とActionsの隔離入稿結果がそろうまで、完全自動化はHOLD。
+
+### 実原稿の隔離テスト
+
+- 定期タスクがFRBのFedNow発表と最終規則を実際に読み、日本語原稿を2ファイルの同一コミットで保存した。Actionsが自動起動し、本番の索引・キュー・台帳を読みながら隔離キューに反映した。 [原稿](https://github.com/america-watch/America-Watch/commit/286394dcff29ff5e25b36920478149248b0ce3ed) · [Actions](https://github.com/america-watch/America-Watch/actions/runs/47282241553)
+- 2回目の試験では、`awne/editor-rehearsal:editorial/<slug>.json` に `{"article": {...}, "html": "..."}` を保存する。Actionsが一時ディレクトリで展開し、既存の入力検証へ渡す。編集側は毎回のtree SHA取得・2ファイルの別々の書き込みが不要。保存後に検証が失敗しても元の単一ファイルが残る。
+- 最新の原稿なしテストを含む単体試験は9件。壊れた転送ファイルを隔離したうえで他の原稿を展開・入稿できることを含む。本番有効化・本番キューへの書き込みはレビュー承認待ち。
