@@ -50,12 +50,14 @@
       "story": "orange-county-airport-rename-2026-12-01",
       "sha256": "28f523833d515b7479aa3fcc3559be88db42ab517166473ecd5d01eb9948b88c",
       "text": "米加州オレンジ郡、ジョン・ウェイン空港の改名を3対2で承認\n\n詳細・出典はこちら👇\nhttps://america-watch.github.io/America-Watch/news/2026-12-04-orange-county-airport-rename.html",
-      "status": "in_flight",
-      "updated": 1796421975,
-      "next_check": 1796421975,
+      "status": "sent",
+      "updated": 1796421979,
+      "next_check": 1796421979,
       "reason": null,
       "first_attempt": 1796421975,
-      "sent_attempt": 1796421975
+      "sent_attempt": 1796421975,
+      "created_by_awpe": true,
+      "buffer_id": "6b133959e6d8f4e4b9b45778"
     }
   },
   "requests": [
