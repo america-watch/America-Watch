@@ -1,0 +1,449 @@
+{
+  "checked_at": "2026-12-04T06:58:13.170600+00:00",
+  "sources": [
+    {
+      "source": "Breitbart",
+      "mode": "policy-hold",
+      "feed_url": "https://www.breitbart.com/feed/",
+      "feed": "policy-hold",
+      "article": "not_requested"
+    },
+    {
+      "source": "New York Post",
+      "mode": "policy-hold",
+      "feed_url": "https://nypost.com/feed/",
+      "feed": "policy-hold",
+      "article": "not_requested"
+    },
+    {
+      "source": "The Daily Wire",
+      "mode": "probe",
+      "feed_url": "https://www.dailywire.com/feeds/rss.xml",
+      "feed": "policy_review_pending",
+      "article": "not_requested"
+    },
+    {
+      "source": "Newsmax",
+      "mode": "policy-hold",
+      "feed_url": "https://www.newsmax.com/rss/Newsmax-Headline-News/20/",
+      "feed": "policy-hold",
+      "article": "not_requested"
+    },
+    {
+      "source": "The Federalist",
+      "mode": "probe",
+      "feed_url": "https://thefederalist.com/feed/",
+      "feed": "policy_review_pending",
+      "article": "not_requested"
+    },
+    {
+      "source": "TheBlaze",
+      "mode": "policy-hold",
+      "feed_url": "https://www.theblaze.com/feeds/feed.rss",
+      "feed": "policy-hold",
+      "article": "not_requested"
+    },
+    {
+      "source": "Washington Examiner",
+      "mode": "probe",
+      "feed_url": "https://www.washingtonexaminer.com/feed/",
+      "feed": "policy_review_pending",
+      "article": "not_requested"
+    },
+    {
+      "source": "Federal Reserve",
+      "mode": "collect",
+      "feed_url": "https://www.federalreserve.gov/feeds/press_all.xml",
+      "feed": "ok",
+      "entries": 20,
+      "dated_entries": 20,
+      "oldest": "2026-10-08T20:30:00+00:00",
+      "newest": "2026-12-01T21:00:00+00:00"
+    },
+    {
+      "source": "Bureau of Labor Statistics",
+      "mode": "collect",
+      "feed_url": "https://www.bls.gov/feed/bls_latest.rss",
+      "feed": "robots_http_403",
+      "article": "not_requested"
+    },
+    {
+      "source": "Bureau of Economic Analysis",
+      "mode": "collect",
+      "feed_url": "https://apps.bea.gov/rss/rss.xml",
+      "feed": "robots_disallow",
+      "article": "not_requested"
+    },
+    {
+      "source": "FDA",
+      "mode": "probe",
+      "feed_url": "https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/medwatch/rss.xml",
+      "feed": "policy_review_pending",
+      "article": "not_requested"
+    },
+    {
+      "source": "Department of Justice",
+      "mode": "collect",
+      "feed_url": "https://www.justice.gov/news/rss",
+      "feed": "ok",
+      "entries": 1,
+      "dated_entries": 1,
+      "oldest": "2026-12-03T12:00:00+00:00",
+      "newest": "2026-12-03T12:00:00+00:00"
+    },
+    {
+      "source": "Department of State",
+      "mode": "collect",
+      "feed_url": "https://www.state.gov/rss-feed/press-releases/feed/",
+      "feed": "robots_http_403",
+      "article": "not_requested"
+    },
+    {
+      "source": "Department of Health and Human Services",
+      "mode": "collect",
+      "feed_url": "https://www.hhs.gov/rss/news.xml",
+      "feed": "robots_http_403",
+      "article": "not_requested"
+    },
+    {
+      "source": "SEC",
+      "mode": "collect",
+      "feed_url": "https://www.sec.gov/news/pressreleases.rss",
+      "feed": "robots_http_403",
+      "article": "not_requested"
+    },
+    {
+      "source": "Government Accountability Office",
+      "mode": "probe",
+      "feed_url": "https://www.gao.gov/rss/reports.xml",
+      "feed": "policy_review_pending",
+      "article": "not_requested"
+    },
+    {
+      "source": "Department of Labor",
+      "mode": "collect",
+      "feed_url": "https://www.dol.gov/rss/releases.xml",
+      "feed": "robots_http_403",
+      "article": "not_requested"
+    },
+    {
+      "source": "Federal Register",
+      "mode": "collect",
+      "feed_url": "https://www.federalregister.gov/api/v1/articles.json?per_page=25&order=newest&conditions%5Btype%5D%5B%5D=RULE",
+      "feed": "ok",
+      "entries": 25,
+      "dated_entries": 25,
+      "oldest": "2026-12-03T05:00:00+00:00",
+      "newest": "2026-12-04T05:00:00+00:00"
+    }
+  ],
+  "excluded_published_source": 1,
+  "candidates": [
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24698/ap1000-design-certification-renewal-withdrawal",
+      "source": "Federal Register",
+      "title": "AP1000 Design Certification Renewal; Withdrawal",
+      "published_at": "2026-12-04T05:00:00+00:00",
+      "publication_date": "2026-12-04",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-04T06:58:13.170600+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24693/new-source-performance-standards-review-for-stationary-combustion-turbines-and-stationary-gas",
+      "source": "Federal Register",
+      "title": "New Source Performance Standards Review for Stationary Combustion Turbines and Stationary Gas Turbines: Final Action",
+      "published_at": "2026-12-04T05:00:00+00:00",
+      "publication_date": "2026-12-04",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-04T06:58:13.170600+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24680/supplement-to-commission-guidance-regarding-proxy-voting-responsibilities-of-investment-advisers",
+      "source": "Federal Register",
+      "title": "Supplement to Commission Guidance Regarding Proxy Voting Responsibilities of Investment Advisers",
+      "published_at": "2026-12-04T05:00:00+00:00",
+      "publication_date": "2026-12-04",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-04T06:58:13.170600+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24642/interior-priorities-and-allocation-system",
+      "source": "Federal Register",
+      "title": "Interior Priorities and Allocation System",
+      "published_at": "2026-12-04T05:00:00+00:00",
+      "publication_date": "2026-12-04",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-04T06:58:13.170600+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24641/airworthiness-directives-airbus-canada-limited-partnership-type-certificate-previously-held-by-c",
+      "source": "Federal Register",
+      "title": "Airworthiness Directives; Airbus Canada Limited Partnership (Type Certificate Previously Held by C Series Aircraft Limited Partnership (CSALP); Bombardier, Inc.) Airplanes",
+      "published_at": "2026-12-04T05:00:00+00:00",
+      "publication_date": "2026-12-04",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-04T06:58:13.170600+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24636/safety-zones-annual-events-in-the-captain-of-the-port-detroit-zone-sandusky-new-years-eve-fireworks",
+      "source": "Federal Register",
+      "title": "Safety Zones; Annual Events in the Captain of the Port Detroit Zone-Sandusky New Year's Eve Fireworks",
+      "published_at": "2026-12-04T05:00:00+00:00",
+      "publication_date": "2026-12-04",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-04T06:58:13.170600+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24634/airworthiness-directives-the-boeing-company-airplanes",
+      "source": "Federal Register",
+      "title": "Airworthiness Directives; The Boeing Company Airplanes",
+      "published_at": "2026-12-04T05:00:00+00:00",
+      "publication_date": "2026-12-04",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-04T06:58:13.170600+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24629/airworthiness-directives-bombardier-inc-airplanes",
+      "source": "Federal Register",
+      "title": "Airworthiness Directives; Bombardier, Inc., Airplanes",
+      "published_at": "2026-12-04T05:00:00+00:00",
+      "publication_date": "2026-12-04",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-04T06:58:13.170600+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24627/airworthiness-directives-rolls-royce-deutschland-ltd-and-co-kg-engines",
+      "source": "Federal Register",
+      "title": "Airworthiness Directives; Rolls-Royce Deutschland Ltd & Co KG Engines",
+      "published_at": "2026-12-04T05:00:00+00:00",
+      "publication_date": "2026-12-04",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-04T06:58:13.170600+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24612/exemptions-from-materials-licensing",
+      "source": "Federal Register",
+      "title": "Exemptions From Materials Licensing",
+      "published_at": "2026-12-04T05:00:00+00:00",
+      "publication_date": "2026-12-04",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-04T06:58:13.170600+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24611/publication-of-a-cuba-related-determination",
+      "source": "Federal Register",
+      "title": "Publication of a Cuba-Related Determination",
+      "published_at": "2026-12-04T05:00:00+00:00",
+      "publication_date": "2026-12-04",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-04T06:58:13.170600+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24610/updating-the-water-quality-certification-regulations",
+      "source": "Federal Register",
+      "title": "Updating the Water Quality Certification Regulations",
+      "published_at": "2026-12-04T05:00:00+00:00",
+      "publication_date": "2026-12-04",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-04T06:58:13.170600+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24609/water-quality-standards-to-protect-human-health-in-florida",
+      "source": "Federal Register",
+      "title": "Water Quality Standards To Protect Human Health in Florida",
+      "published_at": "2026-12-04T05:00:00+00:00",
+      "publication_date": "2026-12-04",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-04T06:58:13.170600+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24608/onions-grown-in-certain-designated-counties-in-idaho-and-malheur-county-oregon-decreased-assessment",
+      "source": "Federal Register",
+      "title": "Onions Grown in Certain Designated Counties in Idaho and Malheur County, Oregon; Decreased Assessment Rate",
+      "published_at": "2026-12-04T05:00:00+00:00",
+      "publication_date": "2026-12-04",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-04T06:58:13.170600+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24607/domestic-dates-produced-or-packed-in-riverside-county-california-increased-assessment-rate",
+      "source": "Federal Register",
+      "title": "Domestic Dates Produced or Packed in Riverside County, California; Increased Assessment Rate",
+      "published_at": "2026-12-04T05:00:00+00:00",
+      "publication_date": "2026-12-04",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-04T06:58:13.170600+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24606/onions-grown-in-south-texas-temporary-suspension-of-continuance-referendum",
+      "source": "Federal Register",
+      "title": "Onions Grown in South Texas; Temporary Suspension of Continuance Referendum",
+      "published_at": "2026-12-04T05:00:00+00:00",
+      "publication_date": "2026-12-04",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-04T06:58:13.170600+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24604/medical-devices-hematology-and-pathology-devices-classification-of-the-automated-cell-locating",
+      "source": "Federal Register",
+      "title": "Medical Devices; Hematology and Pathology Devices; Classification of the Automated Cell-Locating Device for Bone Marrow Aspirate",
+      "published_at": "2026-12-04T05:00:00+00:00",
+      "publication_date": "2026-12-04",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-04T06:58:13.170600+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24602/medical-devices-general-and-plastic-surgery-devices-classification-of-the-table-mounted-miniaturized",
+      "source": "Federal Register",
+      "title": "Medical Devices; General and Plastic Surgery Devices; Classification of the Table Mounted Miniaturized Electromechanical Surgical System",
+      "published_at": "2026-12-04T05:00:00+00:00",
+      "publication_date": "2026-12-04",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-04T06:58:13.170600+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24601/amendment-of-class-c-airspace-indianapolis-international-airport-indianapolis-in",
+      "source": "Federal Register",
+      "title": "Amendment of Class C Airspace; Indianapolis International Airport, Indianapolis, IN",
+      "published_at": "2026-12-04T05:00:00+00:00",
+      "publication_date": "2026-12-04",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-04T06:58:13.170600+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24596/world-trade-center-health-program-petitions-027-028-030-037-038-040-043-044-049-054-064-065-072-and",
+      "source": "Federal Register",
+      "title": "World Trade Center Health Program; Petitions 027, 028, 030, 037, 038, 040, 043, 044, 049, 054, 064, 065, 072, and 074-Autoimmune Diseases; Finding of Insufficient Evidence",
+      "published_at": "2026-12-04T05:00:00+00:00",
+      "publication_date": "2026-12-04",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-04T06:58:13.170600+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24595/collection-of-checks-and-other-items-by-federal-reserve-banks-and-funds-transfers-through-the",
+      "source": "Federal Register",
+      "title": "Collection of Checks and Other Items by Federal Reserve Banks and Funds Transfers Through the Fedwire Funds Service and the FedNow Service; Regulation J",
+      "published_at": "2026-12-04T05:00:00+00:00",
+      "publication_date": "2026-12-04",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-04T06:58:13.170600+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.justice.gov/opa/pr/estonian-foreign-national-pleads-guilty-laundering-health-care-fraud-proceeds",
+      "source": "Department of Justice",
+      "title": "Estonian National Pleads Guilty to Laundering Health Care Fraud Proceeds",
+      "published_at": "2026-12-03T12:00:00+00:00",
+      "fetched_at": "2026-12-04T06:58:13.170600+00:00",
+      "category": "政治・選挙・司法",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24570/reforming-the-high-cost-program-for-an-all-ip-future-connect-america-fund-a-national-broadband-plan",
+      "source": "Federal Register",
+      "title": "Reforming the High-Cost Program for an All-IP Future, Connect America Fund: A National Broadband Plan for our Future High-Cost Universal Support",
+      "published_at": "2026-12-03T05:00:00+00:00",
+      "publication_date": "2026-12-03",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-04T06:58:13.170600+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24537/fraud-civil-remedies",
+      "source": "Federal Register",
+      "title": "Fraud Civil Remedies",
+      "published_at": "2026-12-03T05:00:00+00:00",
+      "publication_date": "2026-12-03",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-04T06:58:13.170600+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24490/reef-fish-fishery-of-the-gulf-of-america-2027-red-grouper-commercial-quota-retention",
+      "source": "Federal Register",
+      "title": "Reef Fish Fishery of the Gulf of America; 2027 Red Grouper Commercial Quota Retention",
+      "published_at": "2026-12-03T05:00:00+00:00",
+      "publication_date": "2026-12-03",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-04T06:58:13.170600+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
+      "source": "Federal Reserve",
+      "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
+      "published_at": "2026-12-01T21:00:00+00:00",
+      "fetched_at": "2026-12-04T06:58:13.170600+00:00",
+      "category": "経済・金融・生活",
+      "status": "unverified"
+    }
+  ]
+}
