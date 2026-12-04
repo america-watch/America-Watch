@@ -1,12 +1,13 @@
 name: AWNE development
 on:
   push:
-    branches: [awne-development]
-    paths: ['awne/**', '.github/workflows/awne-development.yml']
+    branches: [awne-development, awne/editor-rehearsal]
+    paths: ['awne/**', 'drafts/**', '.github/workflows/awne-development.yml']
 permissions:
   contents: read
 jobs:
   probe:
+    if: github.ref == 'refs/heads/awne-development'
     runs-on: ubuntu-latest
     timeout-minutes: 6
     steps:
@@ -22,6 +23,7 @@ jobs:
           retention-days: 7
 
   handoff:
+    if: github.ref == 'refs/heads/awne-development'
     runs-on: ubuntu-latest
     timeout-minutes: 5
     permissions:
@@ -57,6 +59,7 @@ jobs:
           echo "Verified both rehearsal files in one remote commit $head"
 
   candidate-store:
+    if: github.ref == 'refs/heads/awne-development'
     runs-on: ubuntu-latest
     timeout-minutes: 6
     permissions:
