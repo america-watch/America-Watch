@@ -84,3 +84,5 @@ GitHub公開リポジトリの標準Actions、Python標準ライブラリ、公�
 - 定期タスクがFRBのFedNow発表と最終規則を実際に読み、日本語原稿を2ファイルの同一コミットで保存した。Actionsが自動起動し、本番の索引・キュー・台帳を読みながら隔離キューに反映した。 [原稿](https://github.com/america-watch/America-Watch/commit/286394dcff29ff5e25b36920478149248b0ce3ed) · [Actions](https://github.com/america-watch/America-Watch/actions/runs/47282241553)
 - 2回目の試験では、`awne/editor-rehearsal:editorial/<slug>.json` に `{"article": {...}, "html": "..."}` を保存する。Actionsが一時ディレクトリで展開し、既存の入力検証へ渡す。編集側は毎回のtree SHA取得・2ファイルの別々の書き込みが不要。保存後に検証が失敗しても元の単一ファイルが残る。
 - 最新の原稿なしテストを含む単体試験は9件。壊れた転送ファイルを隔離したうえで他の原稿を展開・入稿できることを含む。本番有効化・本番キューへの書き込みはレビュー承認待ち。
+
+- 第2回では、定期タスクがUSPSの国際郵便マニュアル改定を官報HTMLで確認し、単一JSONを保存・読み戻した。公式PDFは取得できず、確認済みのHTMLのみを出典とした。ActionsはJSONを展開・検証して隔離キューに1件追加し、既存の隔離原稿は重複として除外した。 [原稿](https://github.com/america-watch/America-Watch/commit/cb29bd6f8431b7cd4c03b8f1ff943b31a1eb58ae) · [Actions](https://github.com/america-watch/America-Watch/actions/runs/47283315069)
