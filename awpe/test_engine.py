@@ -66,6 +66,7 @@ class EngineTest(unittest.TestCase):
         self.ledger = Ledger(self.state, CONFIG["ledger_ref"])
         self.now = START
         self.engine = Engine(self.root, self.queue, self.ledger, CONFIG, "test-key", lambda: self.now)
+        self.engine.wait = Mock()
         self.engine.buffer = Mock(spec=Buffer)
         self.engine.buffer.history.side_effect = self.history
         self.engine.buffer.send.return_value = {"id": "buffer-id", "status": "sent"}
@@ -108,12 +109,34 @@ class EngineTest(unittest.TestCase):
         self.public.return_value = False
         self.engine.run()
         self.build.assert_called_once()
+        self.assertEqual([call.args[0] for call in self.engine.wait.call_args_list], [15, 30, 45, 60])
         self.engine.buffer.history.assert_not_called()
         self.engine.buffer.send.assert_not_called()
         self.now += 1800
         self.public.return_value = True
         self.engine.run()
         self.engine.buffer.send.assert_called_once()
+
+    def test_pages_catches_up_in_same_run_before_buffer_send(self):
+        submission(self.queue)
+        self.public.side_effect = [False, False, True]
+        self.engine.run()
+        self.build.assert_called_once()
+        self.assertEqual([call.args[0] for call in self.engine.wait.call_args_list], [15, 30])
+        self.assertEqual(self.public.call_count, 3)
+        self.engine.buffer.send.assert_called_once()
+        self.assertEqual(self.ledger.data["articles"][PATH]["status"], "sent")
+        self.engine.run()
+        self.engine.buffer.send.assert_called_once()
+
+    def test_pages_build_request_error_leaves_existing_retry(self):
+        submission(self.queue)
+        self.public.return_value = False
+        self.build.side_effect = ArticleError("pages_build_http_503")
+        self.engine.run()
+        self.engine.wait.assert_not_called()
+        self.engine.buffer.send.assert_not_called()
+        self.assertEqual(self.ledger.data["articles"][PATH]["next_check"], self.now + 900)
 
     def test_unknown_response_is_reconciled_without_resend(self):
         submission(self.queue)
