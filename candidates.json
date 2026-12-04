@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-04T06:23:22.823213+00:00",
+  "checked_at": "2026-12-04T06:24:28.320001+00:00",
   "sources": [
     {
       "source": "Breitbart",
@@ -125,6 +125,16 @@
       "feed_url": "https://www.dol.gov/rss/releases.xml",
       "feed": "robots_http_403",
       "article": "not_requested"
+    },
+    {
+      "source": "Federal Register",
+      "mode": "collect",
+      "feed_url": "https://www.federalregister.gov/api/v1/articles.json?per_page=25&order=newest&conditions%5Btype%5D%5B%5D=RULE",
+      "feed": "ok",
+      "entries": 25,
+      "dated_entries": 25,
+      "oldest": "2026-11-30T05:00:00+00:00",
+      "newest": "2026-12-03T05:00:00+00:00"
     }
   ],
   "candidates": [
@@ -133,16 +143,208 @@
       "source": "Department of Justice",
       "title": "Estonian National Pleads Guilty to Laundering Health Care Fraud Proceeds",
       "published_at": "2026-12-03T12:00:00+00:00",
-      "fetched_at": "2026-12-04T06:23:22.823213+00:00",
+      "fetched_at": "2026-12-04T06:24:28.320001+00:00",
       "category": "政治・選挙・司法",
       "status": "unverified"
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24570/reforming-the-high-cost-program-for-an-all-ip-future-connect-america-fund-a-national-broadband-plan",
+      "source": "Federal Register",
+      "title": "Reforming the High-Cost Program for an All-IP Future, Connect America Fund: A National Broadband Plan for our Future High-Cost Universal Support",
+      "published_at": "2026-12-03T05:00:00+00:00",
+      "publication_date": "2026-12-03",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-04T06:24:28.320001+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24537/fraud-civil-remedies",
+      "source": "Federal Register",
+      "title": "Fraud Civil Remedies",
+      "published_at": "2026-12-03T05:00:00+00:00",
+      "publication_date": "2026-12-03",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-04T06:24:28.320001+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24517/uniform-compliance-date-for-food-labeling-regulations",
+      "source": "Federal Register",
+      "title": "Uniform Compliance Date for Food Labeling Regulations",
+      "published_at": "2026-12-03T05:00:00+00:00",
+      "publication_date": "2026-12-03",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-04T06:24:28.320001+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24490/reef-fish-fishery-of-the-gulf-of-america-2027-red-grouper-commercial-quota-retention",
+      "source": "Federal Register",
+      "title": "Reef Fish Fishery of the Gulf of America; 2027 Red Grouper Commercial Quota Retention",
+      "published_at": "2026-12-03T05:00:00+00:00",
+      "publication_date": "2026-12-03",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-04T06:24:28.320001+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24487/extension-of-import-restrictions-imposed-on-archaeological-and-ethnological-material-of-bolivia",
+      "source": "Federal Register",
+      "title": "Extension of Import Restrictions Imposed on Archaeological and Ethnological Material of Bolivia",
+      "published_at": "2026-12-03T05:00:00+00:00",
+      "publication_date": "2026-12-03",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-04T06:24:28.320001+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24486/safety-zone-missouri-river-mile-marker-3775-378-parkville-mo",
+      "source": "Federal Register",
+      "title": "Safety Zone; Missouri River, Mile Marker 377.5-378, Parkville, MO",
+      "published_at": "2026-12-03T05:00:00+00:00",
+      "publication_date": "2026-12-03",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-04T06:24:28.320001+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24452/freedom-of-information-act-submission-update",
+      "source": "Federal Register",
+      "title": "Freedom of Information Act: Submission Update",
+      "published_at": "2026-12-03T05:00:00+00:00",
+      "publication_date": "2026-12-03",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-04T06:24:28.320001+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24426/air-plan-approval-oklahoma-regional-haze-plan-for-the-first-implementation-revision-revision-to",
+      "source": "Federal Register",
+      "title": "Air Plan Approval; Oklahoma; Regional Haze Plan for the First Implementation Revision; Revision to State Implementation Plan and Requirements",
+      "published_at": "2026-12-02T05:00:00+00:00",
+      "publication_date": "2026-12-02",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-04T06:24:28.320001+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24423/financial-data-transparency-act-joint-data-standards-redesignation-of-regulations",
+      "source": "Federal Register",
+      "title": "Financial Data Transparency Act Joint Data Standards; Redesignation of Regulations",
+      "published_at": "2026-12-02T05:00:00+00:00",
+      "publication_date": "2026-12-02",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-04T06:24:28.320001+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24421/special-registrations-for-telemedicine-and-limited-state-telemedicine-registrations",
+      "source": "Federal Register",
+      "title": "Special Registrations for Telemedicine and Limited State Telemedicine Registrations",
+      "published_at": "2026-12-02T05:00:00+00:00",
+      "publication_date": "2026-12-02",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-04T06:24:28.320001+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24416/international-mailing-services-classification-and-country-name-changes",
+      "source": "Federal Register",
+      "title": "International Mailing Services: Classification and Country Name Changes",
+      "published_at": "2026-12-02T05:00:00+00:00",
+      "publication_date": "2026-12-02",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-04T06:24:28.320001+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24409/fisheries-of-the-exclusive-economic-zone-off-alaska-atka-mackerel-in-the-central-aleutian-district",
+      "source": "Federal Register",
+      "title": "Fisheries of the Exclusive Economic Zone Off Alaska; Atka Mackerel in the Central Aleutian District of the Bering Sea and Aleutian Islands Management Area",
+      "published_at": "2026-12-02T05:00:00+00:00",
+      "publication_date": "2026-12-02",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-04T06:24:28.320001+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24405/fisheries-of-the-exclusive-economic-zone-off-alaska-pacific-cod-by-catcher-vessels-less-than-50-feet",
+      "source": "Federal Register",
+      "title": "Fisheries of the Exclusive Economic Zone Off Alaska; Pacific Cod by Catcher Vessels Less Than 50 Feet Length Overall Using Hook-and-Line Gear in the Central Regulatory Area of the Gulf of Alaska",
+      "published_at": "2026-12-02T05:00:00+00:00",
+      "publication_date": "2026-12-02",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-04T06:24:28.320001+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24395/medical-devices-cardiovascular-devices-classification-of-the-temporary-coil-embolization-assist",
+      "source": "Federal Register",
+      "title": "Medical Devices; Cardiovascular Devices; Classification of the Temporary Coil Embolization Assist Device for Peripheral Vascular Use",
+      "published_at": "2026-12-02T05:00:00+00:00",
+      "publication_date": "2026-12-02",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-04T06:24:28.320001+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24391/medical-devices-radiology-devices-classification-of-the-radiology-software-for-opportunistic",
+      "source": "Federal Register",
+      "title": "Medical Devices; Radiology Devices; Classification of the Radiology Software for Opportunistic Evaluation of Low Bone Mineral Density",
+      "published_at": "2026-12-02T05:00:00+00:00",
+      "publication_date": "2026-12-02",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-04T06:24:28.320001+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24390/air-plan-approval-michigan-redesignation-of-the-detroit-mi-area-to-attainment-of-the-2015-ozone",
+      "source": "Federal Register",
+      "title": "Air Plan Approval; Michigan; Redesignation of the Detroit, MI Area to Attainment of the 2015 Ozone Standards",
+      "published_at": "2026-12-02T05:00:00+00:00",
+      "publication_date": "2026-12-02",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-04T06:24:28.320001+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
     },
     {
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
       "source": "Federal Reserve",
       "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
       "published_at": "2026-12-01T21:00:00+00:00",
-      "fetched_at": "2026-12-04T06:23:22.823213+00:00",
+      "fetched_at": "2026-12-04T06:24:28.320001+00:00",
       "category": "経済・金融・生活",
       "status": "unverified"
     }
