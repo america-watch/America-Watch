@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-04T06:58:13.170600+00:00",
+  "checked_at": "2026-12-04T06:59:22.443189+00:00",
   "sources": [
     {
       "source": "Breitbart",
@@ -86,8 +86,8 @@
       "mode": "collect",
       "feed_url": "https://www.justice.gov/news/rss",
       "feed": "ok",
-      "entries": 1,
-      "dated_entries": 1,
+      "entries": 2,
+      "dated_entries": 2,
       "oldest": "2026-12-03T12:00:00+00:00",
       "newest": "2026-12-03T12:00:00+00:00"
     },
@@ -146,7 +146,7 @@
       "published_at": "2026-12-04T05:00:00+00:00",
       "publication_date": "2026-12-04",
       "publication_precision": "date",
-      "fetched_at": "2026-12-04T06:58:13.170600+00:00",
+      "fetched_at": "2026-12-04T06:59:22.443189+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -158,7 +158,7 @@
       "published_at": "2026-12-04T05:00:00+00:00",
       "publication_date": "2026-12-04",
       "publication_precision": "date",
-      "fetched_at": "2026-12-04T06:58:13.170600+00:00",
+      "fetched_at": "2026-12-04T06:59:22.443189+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -170,7 +170,7 @@
       "published_at": "2026-12-04T05:00:00+00:00",
       "publication_date": "2026-12-04",
       "publication_precision": "date",
-      "fetched_at": "2026-12-04T06:58:13.170600+00:00",
+      "fetched_at": "2026-12-04T06:59:22.443189+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -182,7 +182,7 @@
       "published_at": "2026-12-04T05:00:00+00:00",
       "publication_date": "2026-12-04",
       "publication_precision": "date",
-      "fetched_at": "2026-12-04T06:58:13.170600+00:00",
+      "fetched_at": "2026-12-04T06:59:22.443189+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -194,7 +194,7 @@
       "published_at": "2026-12-04T05:00:00+00:00",
       "publication_date": "2026-12-04",
       "publication_precision": "date",
-      "fetched_at": "2026-12-04T06:58:13.170600+00:00",
+      "fetched_at": "2026-12-04T06:59:22.443189+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -206,7 +206,7 @@
       "published_at": "2026-12-04T05:00:00+00:00",
       "publication_date": "2026-12-04",
       "publication_precision": "date",
-      "fetched_at": "2026-12-04T06:58:13.170600+00:00",
+      "fetched_at": "2026-12-04T06:59:22.443189+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -218,7 +218,7 @@
       "published_at": "2026-12-04T05:00:00+00:00",
       "publication_date": "2026-12-04",
       "publication_precision": "date",
-      "fetched_at": "2026-12-04T06:58:13.170600+00:00",
+      "fetched_at": "2026-12-04T06:59:22.443189+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -230,7 +230,7 @@
       "published_at": "2026-12-04T05:00:00+00:00",
       "publication_date": "2026-12-04",
       "publication_precision": "date",
-      "fetched_at": "2026-12-04T06:58:13.170600+00:00",
+      "fetched_at": "2026-12-04T06:59:22.443189+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -242,7 +242,7 @@
       "published_at": "2026-12-04T05:00:00+00:00",
       "publication_date": "2026-12-04",
       "publication_precision": "date",
-      "fetched_at": "2026-12-04T06:58:13.170600+00:00",
+      "fetched_at": "2026-12-04T06:59:22.443189+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -254,7 +254,7 @@
       "published_at": "2026-12-04T05:00:00+00:00",
       "publication_date": "2026-12-04",
       "publication_precision": "date",
-      "fetched_at": "2026-12-04T06:58:13.170600+00:00",
+      "fetched_at": "2026-12-04T06:59:22.443189+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -266,7 +266,7 @@
       "published_at": "2026-12-04T05:00:00+00:00",
       "publication_date": "2026-12-04",
       "publication_precision": "date",
-      "fetched_at": "2026-12-04T06:58:13.170600+00:00",
+      "fetched_at": "2026-12-04T06:59:22.443189+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -278,7 +278,7 @@
       "published_at": "2026-12-04T05:00:00+00:00",
       "publication_date": "2026-12-04",
       "publication_precision": "date",
-      "fetched_at": "2026-12-04T06:58:13.170600+00:00",
+      "fetched_at": "2026-12-04T06:59:22.443189+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -290,7 +290,7 @@
       "published_at": "2026-12-04T05:00:00+00:00",
       "publication_date": "2026-12-04",
       "publication_precision": "date",
-      "fetched_at": "2026-12-04T06:58:13.170600+00:00",
+      "fetched_at": "2026-12-04T06:59:22.443189+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -302,7 +302,7 @@
       "published_at": "2026-12-04T05:00:00+00:00",
       "publication_date": "2026-12-04",
       "publication_precision": "date",
-      "fetched_at": "2026-12-04T06:58:13.170600+00:00",
+      "fetched_at": "2026-12-04T06:59:22.443189+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -314,7 +314,7 @@
       "published_at": "2026-12-04T05:00:00+00:00",
       "publication_date": "2026-12-04",
       "publication_precision": "date",
-      "fetched_at": "2026-12-04T06:58:13.170600+00:00",
+      "fetched_at": "2026-12-04T06:59:22.443189+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -326,7 +326,7 @@
       "published_at": "2026-12-04T05:00:00+00:00",
       "publication_date": "2026-12-04",
       "publication_precision": "date",
-      "fetched_at": "2026-12-04T06:58:13.170600+00:00",
+      "fetched_at": "2026-12-04T06:59:22.443189+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -338,7 +338,7 @@
       "published_at": "2026-12-04T05:00:00+00:00",
       "publication_date": "2026-12-04",
       "publication_precision": "date",
-      "fetched_at": "2026-12-04T06:58:13.170600+00:00",
+      "fetched_at": "2026-12-04T06:59:22.443189+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -350,7 +350,7 @@
       "published_at": "2026-12-04T05:00:00+00:00",
       "publication_date": "2026-12-04",
       "publication_precision": "date",
-      "fetched_at": "2026-12-04T06:58:13.170600+00:00",
+      "fetched_at": "2026-12-04T06:59:22.443189+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -362,7 +362,7 @@
       "published_at": "2026-12-04T05:00:00+00:00",
       "publication_date": "2026-12-04",
       "publication_precision": "date",
-      "fetched_at": "2026-12-04T06:58:13.170600+00:00",
+      "fetched_at": "2026-12-04T06:59:22.443189+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -374,7 +374,7 @@
       "published_at": "2026-12-04T05:00:00+00:00",
       "publication_date": "2026-12-04",
       "publication_precision": "date",
-      "fetched_at": "2026-12-04T06:58:13.170600+00:00",
+      "fetched_at": "2026-12-04T06:59:22.443189+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -386,7 +386,7 @@
       "published_at": "2026-12-04T05:00:00+00:00",
       "publication_date": "2026-12-04",
       "publication_precision": "date",
-      "fetched_at": "2026-12-04T06:58:13.170600+00:00",
+      "fetched_at": "2026-12-04T06:59:22.443189+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -396,7 +396,16 @@
       "source": "Department of Justice",
       "title": "Estonian National Pleads Guilty to Laundering Health Care Fraud Proceeds",
       "published_at": "2026-12-03T12:00:00+00:00",
-      "fetched_at": "2026-12-04T06:58:13.170600+00:00",
+      "fetched_at": "2026-12-04T06:59:22.443189+00:00",
+      "category": "政治・選挙・司法",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.justice.gov/opa/pr/department-justice-super-intelligence-task-force-issues-guidance-corporate-compliance",
+      "source": "Department of Justice",
+      "title": "Department of Justice Super Intelligence Task Force Issues Guidance for Corporate Compliance",
+      "published_at": "2026-12-03T12:00:00+00:00",
+      "fetched_at": "2026-12-04T06:59:22.443189+00:00",
       "category": "政治・選挙・司法",
       "status": "unverified"
     },
@@ -407,7 +416,7 @@
       "published_at": "2026-12-03T05:00:00+00:00",
       "publication_date": "2026-12-03",
       "publication_precision": "date",
-      "fetched_at": "2026-12-04T06:58:13.170600+00:00",
+      "fetched_at": "2026-12-04T06:59:22.443189+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -419,7 +428,7 @@
       "published_at": "2026-12-03T05:00:00+00:00",
       "publication_date": "2026-12-03",
       "publication_precision": "date",
-      "fetched_at": "2026-12-04T06:58:13.170600+00:00",
+      "fetched_at": "2026-12-04T06:59:22.443189+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -431,7 +440,7 @@
       "published_at": "2026-12-03T05:00:00+00:00",
       "publication_date": "2026-12-03",
       "publication_precision": "date",
-      "fetched_at": "2026-12-04T06:58:13.170600+00:00",
+      "fetched_at": "2026-12-04T06:59:22.443189+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -441,7 +450,7 @@
       "source": "Federal Reserve",
       "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
       "published_at": "2026-12-01T21:00:00+00:00",
-      "fetched_at": "2026-12-04T06:58:13.170600+00:00",
+      "fetched_at": "2026-12-04T06:59:22.443189+00:00",
       "category": "経済・金融・生活",
       "status": "unverified"
     }
