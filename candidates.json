@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-04T06:30:49.829174+00:00",
+  "checked_at": "2026-12-04T06:31:53.933488+00:00",
   "sources": [
     {
       "source": "Breitbart",
@@ -137,13 +137,14 @@
       "newest": "2026-12-03T05:00:00+00:00"
     }
   ],
+  "excluded_published_source": 2,
   "candidates": [
     {
       "url": "https://www.justice.gov/opa/pr/estonian-foreign-national-pleads-guilty-laundering-health-care-fraud-proceeds",
       "source": "Department of Justice",
       "title": "Estonian National Pleads Guilty to Laundering Health Care Fraud Proceeds",
       "published_at": "2026-12-03T12:00:00+00:00",
-      "fetched_at": "2026-12-04T06:30:49.829174+00:00",
+      "fetched_at": "2026-12-04T06:31:53.933488+00:00",
       "category": "政治・選挙・司法",
       "status": "unverified"
     },
@@ -154,7 +155,7 @@
       "published_at": "2026-12-03T05:00:00+00:00",
       "publication_date": "2026-12-03",
       "publication_precision": "date",
-      "fetched_at": "2026-12-04T06:30:49.829174+00:00",
+      "fetched_at": "2026-12-04T06:31:53.933488+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -166,19 +167,7 @@
       "published_at": "2026-12-03T05:00:00+00:00",
       "publication_date": "2026-12-03",
       "publication_precision": "date",
-      "fetched_at": "2026-12-04T06:30:49.829174+00:00",
-      "category": null,
-      "status": "unverified",
-      "requires_document_hunter_check": true
-    },
-    {
-      "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24517/uniform-compliance-date-for-food-labeling-regulations",
-      "source": "Federal Register",
-      "title": "Uniform Compliance Date for Food Labeling Regulations",
-      "published_at": "2026-12-03T05:00:00+00:00",
-      "publication_date": "2026-12-03",
-      "publication_precision": "date",
-      "fetched_at": "2026-12-04T06:30:49.829174+00:00",
+      "fetched_at": "2026-12-04T06:31:53.933488+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -190,7 +179,7 @@
       "published_at": "2026-12-03T05:00:00+00:00",
       "publication_date": "2026-12-03",
       "publication_precision": "date",
-      "fetched_at": "2026-12-04T06:30:49.829174+00:00",
+      "fetched_at": "2026-12-04T06:31:53.933488+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -202,7 +191,7 @@
       "published_at": "2026-12-03T05:00:00+00:00",
       "publication_date": "2026-12-03",
       "publication_precision": "date",
-      "fetched_at": "2026-12-04T06:30:49.829174+00:00",
+      "fetched_at": "2026-12-04T06:31:53.933488+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -214,7 +203,7 @@
       "published_at": "2026-12-03T05:00:00+00:00",
       "publication_date": "2026-12-03",
       "publication_precision": "date",
-      "fetched_at": "2026-12-04T06:30:49.829174+00:00",
+      "fetched_at": "2026-12-04T06:31:53.933488+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -226,7 +215,7 @@
       "published_at": "2026-12-03T05:00:00+00:00",
       "publication_date": "2026-12-03",
       "publication_precision": "date",
-      "fetched_at": "2026-12-04T06:30:49.829174+00:00",
+      "fetched_at": "2026-12-04T06:31:53.933488+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -238,7 +227,7 @@
       "published_at": "2026-12-02T05:00:00+00:00",
       "publication_date": "2026-12-02",
       "publication_precision": "date",
-      "fetched_at": "2026-12-04T06:30:49.829174+00:00",
+      "fetched_at": "2026-12-04T06:31:53.933488+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -250,19 +239,7 @@
       "published_at": "2026-12-02T05:00:00+00:00",
       "publication_date": "2026-12-02",
       "publication_precision": "date",
-      "fetched_at": "2026-12-04T06:30:49.829174+00:00",
-      "category": null,
-      "status": "unverified",
-      "requires_document_hunter_check": true
-    },
-    {
-      "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24421/special-registrations-for-telemedicine-and-limited-state-telemedicine-registrations",
-      "source": "Federal Register",
-      "title": "Special Registrations for Telemedicine and Limited State Telemedicine Registrations",
-      "published_at": "2026-12-02T05:00:00+00:00",
-      "publication_date": "2026-12-02",
-      "publication_precision": "date",
-      "fetched_at": "2026-12-04T06:30:49.829174+00:00",
+      "fetched_at": "2026-12-04T06:31:53.933488+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -274,7 +251,7 @@
       "published_at": "2026-12-02T05:00:00+00:00",
       "publication_date": "2026-12-02",
       "publication_precision": "date",
-      "fetched_at": "2026-12-04T06:30:49.829174+00:00",
+      "fetched_at": "2026-12-04T06:31:53.933488+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -286,7 +263,7 @@
       "published_at": "2026-12-02T05:00:00+00:00",
       "publication_date": "2026-12-02",
       "publication_precision": "date",
-      "fetched_at": "2026-12-04T06:30:49.829174+00:00",
+      "fetched_at": "2026-12-04T06:31:53.933488+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -298,7 +275,7 @@
       "published_at": "2026-12-02T05:00:00+00:00",
       "publication_date": "2026-12-02",
       "publication_precision": "date",
-      "fetched_at": "2026-12-04T06:30:49.829174+00:00",
+      "fetched_at": "2026-12-04T06:31:53.933488+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -310,7 +287,7 @@
       "published_at": "2026-12-02T05:00:00+00:00",
       "publication_date": "2026-12-02",
       "publication_precision": "date",
-      "fetched_at": "2026-12-04T06:30:49.829174+00:00",
+      "fetched_at": "2026-12-04T06:31:53.933488+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -322,7 +299,7 @@
       "published_at": "2026-12-02T05:00:00+00:00",
       "publication_date": "2026-12-02",
       "publication_precision": "date",
-      "fetched_at": "2026-12-04T06:30:49.829174+00:00",
+      "fetched_at": "2026-12-04T06:31:53.933488+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -334,7 +311,7 @@
       "published_at": "2026-12-02T05:00:00+00:00",
       "publication_date": "2026-12-02",
       "publication_precision": "date",
-      "fetched_at": "2026-12-04T06:30:49.829174+00:00",
+      "fetched_at": "2026-12-04T06:31:53.933488+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -344,7 +321,7 @@
       "source": "Federal Reserve",
       "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
       "published_at": "2026-12-01T21:00:00+00:00",
-      "fetched_at": "2026-12-04T06:30:49.829174+00:00",
+      "fetched_at": "2026-12-04T06:31:53.933488+00:00",
       "category": "経済・金融・生活",
       "status": "unverified"
     }
