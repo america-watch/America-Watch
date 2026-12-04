@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-04T15:49:22.254718+00:00",
+  "checked_at": "2026-12-04T23:07:26.639971+00:00",
   "sources": [
     {
       "source": "Breitbart",
@@ -57,8 +57,8 @@
       "feed": "ok",
       "entries": 20,
       "dated_entries": 20,
-      "oldest": "2026-10-08T20:30:00+00:00",
-      "newest": "2026-12-01T21:00:00+00:00"
+      "oldest": "2026-10-09T14:00:00+00:00",
+      "newest": "2026-12-04T21:30:00+00:00"
     },
     {
       "source": "Bureau of Labor Statistics",
@@ -86,8 +86,8 @@
       "mode": "collect",
       "feed_url": "https://www.justice.gov/news/rss",
       "feed": "ok",
-      "entries": 2,
-      "dated_entries": 2,
+      "entries": 5,
+      "dated_entries": 5,
       "oldest": "2026-12-04T12:00:00+00:00",
       "newest": "2026-12-04T12:00:00+00:00"
     },
@@ -140,11 +140,47 @@
   "excluded_published_source": 1,
   "candidates": [
     {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
+      "source": "Federal Reserve",
+      "title": "Federal Reserve Board announces approval of application by First Bancorp",
+      "published_at": "2026-12-04T21:30:00+00:00",
+      "fetched_at": "2026-12-04T23:07:26.639971+00:00",
+      "category": "経済・金融・生活",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.justice.gov/opa/pr/south-florida-resident-sentenced-smuggling-firearms-florida-haiti-part-homeland-security",
+      "source": "Department of Justice",
+      "title": "South Florida Resident Sentenced for Smuggling Firearms from Florida to Haiti as Part of Homeland Security Task Force Initiative",
+      "published_at": "2026-12-04T12:00:00+00:00",
+      "fetched_at": "2026-12-04T23:07:26.639971+00:00",
+      "category": "政治・選挙・司法",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.justice.gov/opa/pr/michigan-man-arrested-sexual-exploitation-minor",
+      "source": "Department of Justice",
+      "title": "Michigan Man Arrested for Sexual Exploitation of a Minor",
+      "published_at": "2026-12-04T12:00:00+00:00",
+      "fetched_at": "2026-12-04T23:07:26.639971+00:00",
+      "category": "政治・選挙・司法",
+      "status": "unverified"
+    },
+    {
       "url": "https://www.justice.gov/opa/pr/ivorian-and-nigerian-men-arrested-and-prosecuted-international-financially-motivated",
       "source": "Department of Justice",
       "title": "Ivorian and Nigerian Men Arrested and Prosecuted for International Financially Motivated “Sextortion” and Money Laundering Schemes Resulting in Deaths of American Children",
       "published_at": "2026-12-04T12:00:00+00:00",
       "fetched_at": "2026-12-04T15:49:22.254718+00:00",
+      "category": "政治・選挙・司法",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.justice.gov/opa/pr/former-us-national-security-advisor-john-r-bolton-ii-sentenced-violating-espionage-act",
+      "source": "Department of Justice",
+      "title": "Former U.S. National Security Advisor John R. Bolton II  Sentenced for Violating the Espionage Act",
+      "published_at": "2026-12-04T12:00:00+00:00",
+      "fetched_at": "2026-12-04T23:07:26.639971+00:00",
       "category": "政治・選挙・司法",
       "status": "unverified"
     },
@@ -158,13 +194,31 @@
       "status": "unverified"
     },
     {
+      "url": "https://www.justice.gov/opa/pr/doj-fraud-division-fbi-efforts-lead-arrests-kenya-fraudsters-tied-ghost-student-fraud-scheme",
+      "source": "Department of Justice",
+      "title": "DOJ Fraud Division, FBI Efforts Lead to Arrests in Kenya of Fraudsters Tied to “Ghost Student” Fraud Scheme",
+      "published_at": "2026-12-04T12:00:00+00:00",
+      "fetched_at": "2026-12-04T23:07:26.639971+00:00",
+      "category": "政治・選挙・司法",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.justice.gov/opa/pr/contractor-pleads-guilty-conspiracy-involving-wire-fraud-money-laundering-bribery-and-bid",
+      "source": "Department of Justice",
+      "title": "Contractor Pleads Guilty to Conspiracy Involving Wire Fraud, Money Laundering, Bribery, and Bid Rigging Related to Information Technology Contracts for the U.S. Air Force",
+      "published_at": "2026-12-04T12:00:00+00:00",
+      "fetched_at": "2026-12-04T23:07:26.639971+00:00",
+      "category": "政治・選挙・司法",
+      "status": "unverified"
+    },
+    {
       "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24698/ap1000-design-certification-renewal-withdrawal",
       "source": "Federal Register",
       "title": "AP1000 Design Certification Renewal; Withdrawal",
       "published_at": "2026-12-04T05:00:00+00:00",
       "publication_date": "2026-12-04",
       "publication_precision": "date",
-      "fetched_at": "2026-12-04T15:49:22.254718+00:00",
+      "fetched_at": "2026-12-04T23:07:26.639971+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -176,7 +230,7 @@
       "published_at": "2026-12-04T05:00:00+00:00",
       "publication_date": "2026-12-04",
       "publication_precision": "date",
-      "fetched_at": "2026-12-04T15:49:22.254718+00:00",
+      "fetched_at": "2026-12-04T23:07:26.639971+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -188,7 +242,7 @@
       "published_at": "2026-12-04T05:00:00+00:00",
       "publication_date": "2026-12-04",
       "publication_precision": "date",
-      "fetched_at": "2026-12-04T15:49:22.254718+00:00",
+      "fetched_at": "2026-12-04T23:07:26.639971+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -200,7 +254,7 @@
       "published_at": "2026-12-04T05:00:00+00:00",
       "publication_date": "2026-12-04",
       "publication_precision": "date",
-      "fetched_at": "2026-12-04T15:49:22.254718+00:00",
+      "fetched_at": "2026-12-04T23:07:26.639971+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -212,7 +266,7 @@
       "published_at": "2026-12-04T05:00:00+00:00",
       "publication_date": "2026-12-04",
       "publication_precision": "date",
-      "fetched_at": "2026-12-04T15:49:22.254718+00:00",
+      "fetched_at": "2026-12-04T23:07:26.639971+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -224,7 +278,7 @@
       "published_at": "2026-12-04T05:00:00+00:00",
       "publication_date": "2026-12-04",
       "publication_precision": "date",
-      "fetched_at": "2026-12-04T15:49:22.254718+00:00",
+      "fetched_at": "2026-12-04T23:07:26.639971+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -236,7 +290,7 @@
       "published_at": "2026-12-04T05:00:00+00:00",
       "publication_date": "2026-12-04",
       "publication_precision": "date",
-      "fetched_at": "2026-12-04T15:49:22.254718+00:00",
+      "fetched_at": "2026-12-04T23:07:26.639971+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -248,7 +302,7 @@
       "published_at": "2026-12-04T05:00:00+00:00",
       "publication_date": "2026-12-04",
       "publication_precision": "date",
-      "fetched_at": "2026-12-04T15:49:22.254718+00:00",
+      "fetched_at": "2026-12-04T23:07:26.639971+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -260,7 +314,7 @@
       "published_at": "2026-12-04T05:00:00+00:00",
       "publication_date": "2026-12-04",
       "publication_precision": "date",
-      "fetched_at": "2026-12-04T15:49:22.254718+00:00",
+      "fetched_at": "2026-12-04T23:07:26.639971+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -272,7 +326,7 @@
       "published_at": "2026-12-04T05:00:00+00:00",
       "publication_date": "2026-12-04",
       "publication_precision": "date",
-      "fetched_at": "2026-12-04T15:49:22.254718+00:00",
+      "fetched_at": "2026-12-04T23:07:26.639971+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -284,7 +338,7 @@
       "published_at": "2026-12-04T05:00:00+00:00",
       "publication_date": "2026-12-04",
       "publication_precision": "date",
-      "fetched_at": "2026-12-04T15:49:22.254718+00:00",
+      "fetched_at": "2026-12-04T23:07:26.639971+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -296,7 +350,7 @@
       "published_at": "2026-12-04T05:00:00+00:00",
       "publication_date": "2026-12-04",
       "publication_precision": "date",
-      "fetched_at": "2026-12-04T15:49:22.254718+00:00",
+      "fetched_at": "2026-12-04T23:07:26.639971+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -308,7 +362,7 @@
       "published_at": "2026-12-04T05:00:00+00:00",
       "publication_date": "2026-12-04",
       "publication_precision": "date",
-      "fetched_at": "2026-12-04T15:49:22.254718+00:00",
+      "fetched_at": "2026-12-04T23:07:26.639971+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -320,7 +374,7 @@
       "published_at": "2026-12-04T05:00:00+00:00",
       "publication_date": "2026-12-04",
       "publication_precision": "date",
-      "fetched_at": "2026-12-04T15:49:22.254718+00:00",
+      "fetched_at": "2026-12-04T23:07:26.639971+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -332,7 +386,7 @@
       "published_at": "2026-12-04T05:00:00+00:00",
       "publication_date": "2026-12-04",
       "publication_precision": "date",
-      "fetched_at": "2026-12-04T15:49:22.254718+00:00",
+      "fetched_at": "2026-12-04T23:07:26.639971+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -344,7 +398,7 @@
       "published_at": "2026-12-04T05:00:00+00:00",
       "publication_date": "2026-12-04",
       "publication_precision": "date",
-      "fetched_at": "2026-12-04T15:49:22.254718+00:00",
+      "fetched_at": "2026-12-04T23:07:26.639971+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -356,7 +410,7 @@
       "published_at": "2026-12-04T05:00:00+00:00",
       "publication_date": "2026-12-04",
       "publication_precision": "date",
-      "fetched_at": "2026-12-04T15:49:22.254718+00:00",
+      "fetched_at": "2026-12-04T23:07:26.639971+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -368,7 +422,7 @@
       "published_at": "2026-12-04T05:00:00+00:00",
       "publication_date": "2026-12-04",
       "publication_precision": "date",
-      "fetched_at": "2026-12-04T15:49:22.254718+00:00",
+      "fetched_at": "2026-12-04T23:07:26.639971+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -380,7 +434,7 @@
       "published_at": "2026-12-04T05:00:00+00:00",
       "publication_date": "2026-12-04",
       "publication_precision": "date",
-      "fetched_at": "2026-12-04T15:49:22.254718+00:00",
+      "fetched_at": "2026-12-04T23:07:26.639971+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -392,7 +446,7 @@
       "published_at": "2026-12-04T05:00:00+00:00",
       "publication_date": "2026-12-04",
       "publication_precision": "date",
-      "fetched_at": "2026-12-04T15:49:22.254718+00:00",
+      "fetched_at": "2026-12-04T23:07:26.639971+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -404,7 +458,7 @@
       "published_at": "2026-12-04T05:00:00+00:00",
       "publication_date": "2026-12-04",
       "publication_precision": "date",
-      "fetched_at": "2026-12-04T15:49:22.254718+00:00",
+      "fetched_at": "2026-12-04T23:07:26.639971+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -434,7 +488,7 @@
       "published_at": "2026-12-03T05:00:00+00:00",
       "publication_date": "2026-12-03",
       "publication_precision": "date",
-      "fetched_at": "2026-12-04T15:49:22.254718+00:00",
+      "fetched_at": "2026-12-04T23:07:26.639971+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -446,7 +500,7 @@
       "published_at": "2026-12-03T05:00:00+00:00",
       "publication_date": "2026-12-03",
       "publication_precision": "date",
-      "fetched_at": "2026-12-04T15:49:22.254718+00:00",
+      "fetched_at": "2026-12-04T23:07:26.639971+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -458,19 +512,10 @@
       "published_at": "2026-12-03T05:00:00+00:00",
       "publication_date": "2026-12-03",
       "publication_precision": "date",
-      "fetched_at": "2026-12-04T15:49:22.254718+00:00",
+      "fetched_at": "2026-12-04T23:07:26.639971+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
-    },
-    {
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
-      "source": "Federal Reserve",
-      "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
-      "published_at": "2026-12-01T21:00:00+00:00",
-      "fetched_at": "2026-12-04T15:49:22.254718+00:00",
-      "category": "経済・金融・生活",
-      "status": "unverified"
     }
   ]
 }
