@@ -7,6 +7,7 @@ from http.client import HTTPException
 import json
 from pathlib import Path
 import re
+import re
 import sys
 from urllib.error import HTTPError, URLError
 from urllib.parse import parse_qsl, urlencode, urljoin, urlsplit, urlunsplit
@@ -210,6 +211,34 @@ def inspect(source, now, probe):
     return status, items if mode == "collect" else []
 
 
+def source_identity(url):
+    normalized_url = normalized(url)
+    parts = urlsplit(normalized_url)
+    host = parts.hostname
+    if host in {"www.federalregister.gov", "federalregister.gov", "public-inspection.federalregister.gov",
+                "www.govinfo.gov", "govinfo.gov"}:
+        match = re.search(r"/(20\d{2}-\d{5})(?:/|\.pdf$|\.html?$|$)", parts.path)
+        if match:
+            return "federal-register:" + match.group(1)
+    return normalized_url
+
+
+def published_sources(site):
+    from awpe.articles import ArticleHTML
+
+    result = set()
+    for path in sorted((site / "news").glob("*.html")):
+        article = ArticleHTML(path.read_bytes())
+        for url in article.links:
+            if not url:
+                continue
+            try:
+                result.add(source_identity(url))
+            except (FetchError, ValueError):
+                continue
+    return result
+
+
 def consolidate(items, now):
     earliest = (now - MAX_AGE).isoformat()
     latest = (now + timedelta(minutes=10)).isoformat()
@@ -222,7 +251,7 @@ def consolidate(items, now):
 
 
 def main():
-    action, output = sys.argv[1:]
+    action, output, *inputs = sys.argv[1:]
     if action not in {"probe", "collect"}:
         raise SystemExit("expected probe or collect")
     now = datetime.now(timezone.utc)
@@ -233,9 +262,16 @@ def main():
     path = Path(output)
     prior = json.loads(path.read_text()) if action == "collect" and path.exists() else {}
     candidates = consolidate(all_items + prior.get("candidates", []), now)
-    report = {"checked_at": now.isoformat(), "sources": [status for status, _ in results], "candidates": candidates}
+    excluded = 0
+    if inputs:
+        used = published_sources(Path(inputs[0]))
+        fresh = [item for item in candidates if source_identity(item["url"]) not in used]
+        excluded = len(candidates) - len(fresh)
+        candidates = fresh
+    report = {"checked_at": now.isoformat(), "sources": [status for status, _ in results],
+              "excluded_published_source": excluded, "candidates": candidates}
     path.write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n")
-    print(json.dumps({"sources": report["sources"], "current_candidates": len(candidates)}, ensure_ascii=False))
+    print(json.dumps({"sources": report["sources"], "current_candidates": len(candidates), "excluded_published_source": excluded}, ensure_ascii=False))
 
 
 if __name__ == "__main__":
