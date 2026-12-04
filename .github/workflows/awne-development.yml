@@ -1,0 +1,22 @@
+name: AWNE development
+on:
+  push:
+    branches: [awne-development]
+    paths: ['awne/**', '.github/workflows/awne-development.yml']
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - run: python3 -m unittest discover -s awne -p 'test_*.py' -v
+      - run: python3 -m awne.collector probe "$RUNNER_TEMP/awne-report.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: awne-probe-report
+          path: ${{ runner.temp }}/awne-report.json
+          retention-days: 7
