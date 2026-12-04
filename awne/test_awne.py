@@ -5,7 +5,7 @@ from awpe.articles import JST
 from awpe.engine import git, write_json
 from awpe import test_engine as fixtures
 from awpe.test_engine import CONFIG, PATH, ROW, SLUG, submission
-from awne.collector import consolidate, federal_register_items, feed_items, inspect, normalized
+from awne.collector import consolidate, federal_register_items, feed_items, inspect, normalized, source_identity
 from awne.submission import stage, push_staged
 
 import unittest
@@ -26,6 +26,12 @@ class CollectorTest(unittest.TestCase):
         rows = feed_items(body, {"name": "Agency"}, "https://example.org/", now)
         self.assertEqual([r["url"] for r in consolidate(rows, now)], ["https://example.org/report?id=2"])
         self.assertEqual(normalized("https://EXAMPLE.org/a?gclid=x"), "https://example.org/a")
+
+    def test_federal_register_pdf_and_article_share_source_identity(self):
+        pdf = "https://public-inspection.federalregister.gov/2026-24517.pdf"
+        html = "https://www.federalregister.gov/documents/2026/12/03/2026-24517/rule"
+        self.assertEqual(source_identity(pdf), source_identity(html))
+        self.assertNotEqual(source_identity(pdf), source_identity("https://example.com/2026-24517.pdf"))
 
     def test_federal_register_is_date_only_and_requires_overlap_review(self):
         body = b"""{"results":[

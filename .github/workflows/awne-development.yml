@@ -76,8 +76,13 @@ jobs:
           if [ -n "$(git ls-remote --refs origin refs/heads/data/awne-development)" ]; then
             git fetch origin refs/heads/data/awne-development
             git show FETCH_HEAD:candidates.json > "$RUNNER_TEMP/candidates.json"
+            git rev-parse FETCH_HEAD > "$RUNNER_TEMP/awne-candidate-parent"
           fi
-      - run: python3 -m awne.collector collect "$RUNNER_TEMP/candidates.json"
+      - name: Read latest published articles for source deduplication
+        run: |
+          git fetch origin refs/heads/main
+          git worktree add --detach "$RUNNER_TEMP/awne-collection-site" FETCH_HEAD
+      - run: python3 -m awne.collector collect "$RUNNER_TEMP/candidates.json" "$RUNNER_TEMP/awne-collection-site"
       - name: Persist candidate metadata on development data branch
         env:
           GH_TOKEN: ${{ github.token }}
@@ -89,7 +94,8 @@ jobs:
           export GIT_COMMITTER_EMAIL="$GIT_AUTHOR_EMAIL"
           blob=$(git hash-object -w "$RUNNER_TEMP/candidates.json")
           tree=$(printf '100644 blob %s\tcandidates.json\n' "$blob" | git mktree)
-          if parent=$(git rev-parse --verify FETCH_HEAD 2>/dev/null); then
+          if [ -s "$RUNNER_TEMP/awne-candidate-parent" ]; then
+            parent=$(cat "$RUNNER_TEMP/awne-candidate-parent")
             commit=$(git commit-tree "$tree" -p "$parent" -m 'AWNE: update development candidates')
           else
             commit=$(git commit-tree "$tree" -m 'AWNE: initialize development candidates')
