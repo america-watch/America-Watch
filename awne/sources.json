@@ -100,5 +100,11 @@
     "feed": "https://www.dol.gov/rss/releases.xml",
     "mode": "collect",
     "category": "経済・金融・生活"
+  },
+  {
+    "name": "Federal Register",
+    "feed": "https://www.federalregister.gov/api/v1/articles.json?per_page=25&order=newest&conditions%5Btype%5D%5B%5D=RULE",
+    "mode": "collect",
+    "format": "federal-register"
   }
 ]

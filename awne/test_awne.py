@@ -5,7 +5,7 @@ from awpe.articles import JST
 from awpe.engine import git, write_json
 from awpe import test_engine as fixtures
 from awpe.test_engine import CONFIG, PATH, ROW, SLUG, submission
-from awne.collector import consolidate, feed_items, inspect, normalized
+from awne.collector import consolidate, federal_register_items, feed_items, inspect, normalized
 from awne.submission import stage, push_staged
 
 import unittest
@@ -26,6 +26,19 @@ class CollectorTest(unittest.TestCase):
         rows = feed_items(body, {"name": "Agency"}, "https://example.org/", now)
         self.assertEqual([r["url"] for r in consolidate(rows, now)], ["https://example.org/report?id=2"])
         self.assertEqual(normalized("https://EXAMPLE.org/a?gclid=x"), "https://example.org/a")
+
+    def test_federal_register_is_date_only_and_requires_overlap_review(self):
+        body = b"""{"results":[
+          {"type":"Rule","title":"A final rule","publication_date":"2026-12-03",
+           "html_url":"https://www.federalregister.gov/documents/example"},
+          {"type":"Notice","title":"A notice","publication_date":"2026-12-03",
+           "html_url":"https://www.federalregister.gov/documents/notice"}
+        ]}"""
+        items = federal_register_items(body, {"name": "Federal Register"}, NOW)
+        self.assertEqual(len(items), 1)
+        self.assertEqual(items[0]["publication_precision"], "date")
+        self.assertTrue(items[0]["requires_document_hunter_check"])
+        self.assertEqual(items[0]["status"], "unverified")
 
     @patch("awne.collector.get", side_effect=TimeoutError)
     def test_feed_timeout_is_isolated_and_retried(self, get):
