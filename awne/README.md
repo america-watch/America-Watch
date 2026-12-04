@@ -61,3 +61,11 @@ GitHub公開リポジトリの標準Actions、Python標準ライブラリ、公�
 - 実ランナーで取得可否、候補の保存、2ファイルの同一コミットを確認。最初の開発実行はテストファイルが揃う前の起動で0件となり失敗。その後テストと合わせて再実行した。 [初回失敗](https://github.com/america-watch/America-Watch/actions/runs/47279407250) · [取得・保存・受け渡し成功](https://github.com/america-watch/America-Watch/actions/runs/47279732365)
 - 自動テストでURL重複・期限切れ、媒体のタイムアウト、無効なJSON/OGP、出典なし、入稿上限、同一コミット、二重処理、競合後の復旧を確認する。投稿用Buffer APIの試験は対象外。
 - 次は候補の出所を拡張し、実際の定期タスクが隔離した原稿の受け渡しまで完了することを確認する。人間の介入なしの連続3回と、その後7日間の観測は本番承認後に開始する。記事不足による0件と、取得・入稿・配信障害を区別して記録する。
+
+## 追加検証　原稿受信と収集先の拡張
+
+- Actionsの `intake-rehearsal` ジョブを追加した。入力は `awne/editor-rehearsal` の `drafts/<日付-slug>/`、出力は `awne/validated-rehearsal`。開始時に本番のmain・キュー・配信台帳を読み、既出記事と上限を照合する。本番キューは更新せず、合成原稿は公開ルートに入らない。
+- 合成原稿のJSON/HTMLを受け取り、AWPE互換の形式で隔離先に1コミットとして反映した。次の実行では同じ原稿が `duplicate_story` となり、再入稿を行わなかった。 [初回入稿の検証](https://github.com/america-watch/America-Watch/actions/runs/47280919754) · [再実行の検証](https://github.com/america-watch/America-Watch/actions/runs/47281057123)
+- Federal Registerの公開APIを追加した。Actionsで最終規則25件を取得し、期限切れを除いた全候補は18件（Federal Register 16件、FRBと司法省が各1件）。日付だけの資料は公開時刻不明と記録し、すべて未検証の候補として扱う。Federal Registerの候補は公文書監視BOTとの重複確認を要する。 [候補ストア](https://github.com/america-watch/America-Watch/blob/data/awne-development/candidates.json)
+- 国務省、HHS、SEC、労働省の追加経路はこのランナーからのrobots取得で403。GAOは開発時の試験対象とし、恒常収集から外している。アクセス制限を回避せず、公式の別経路を調査する。
+- 合成原稿は今回の受け渡し実証用。定期タスクの接続と、日本語の記事作成・出典検証を含む一連の自動運用は別に判定する。
