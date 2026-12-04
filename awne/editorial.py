@@ -27,7 +27,7 @@ def unpack(inbox, drafts):
             if (not isinstance(item, dict) or set(item) != {"article", "html"}
                     or not isinstance(item["article"], dict) or not isinstance(item["html"], str)):
                 raise ValueError("invalid_transfer_format")
-        except json.JSONDecodeError:
+        except (json.JSONDecodeError, UnicodeDecodeError):
             held[path.name] = "invalid_transfer_json"
             continue
         except (ValueError, OSError) as error:

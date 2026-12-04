@@ -1,0 +1,51 @@
+name: AWNE production
+on:
+  pull_request:
+    branches: [main]
+    paths: ['awne/**', '.github/workflows/awne.yml']
+  workflow_dispatch:
+  schedule:
+    - cron: '7 * * * *'
+    - cron: '23,53 * * * *'
+permissions:
+  contents: read
+jobs:
+  review:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - run: python3 -m unittest discover -s awne -p 'test_*.py' -v
+      - run: python3 -m unittest discover -s awpe -p 'test_*.py' -v
+  collect:
+    if: github.ref == 'refs/heads/main' && (github.event_name == 'workflow_dispatch' || github.event.schedule == '7 * * * *')
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    permissions:
+      contents: write
+    concurrency:
+      group: awne-production-collect
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+      - run: python3 -m awne.production collect "$GITHUB_REF"
+  intake:
+    if: github.ref == 'refs/heads/main' && (github.event_name == 'workflow_dispatch' || github.event.schedule == '23,53 * * * *')
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    permissions:
+      contents: write
+    concurrency:
+      group: awne-production-intake
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+          fetch-depth: 0
+      - run: python3 -m awne.production intake "$GITHUB_REF"

@@ -7,7 +7,7 @@ import sys
 from awpe.articles import ArticleError, JST, read_submission
 from awpe.engine import DAILY_LIMIT, RUN_LIMIT, git, index_rows, write_json
 
-from awne.collector import normalized
+from awne.collector import published_sources, source_identity
 
 JOURNAL = "awne-intake.json"
 
@@ -17,10 +17,10 @@ def manifest(folder):
 
 
 def source_urls(row):
-    return {normalized(source) for source in row.get("verified_sources", [])}
+    return {source_identity(source) for source in row.get("verified_sources", [])}
 
 
-def stage(site, queue, draft_root, ledger, config, now):
+def stage(site, queue, draft_root, ledger, config, now, *, production=False):
     today = now.astimezone(JST).date()
     datestr = today.isoformat()
     queue_dir = queue / "queue"
@@ -35,7 +35,7 @@ def stage(site, queue, draft_root, ledger, config, now):
         r["row"]["title"].strip() for r in delivered
     }
     stories = {r["story_id"] for r in existing} | {r["story"] for r in delivered}
-    sources = set().union(*(source_urls(r) for r in existing))
+    sources = published_sources(site) | set().union(*(source_urls(r) for r in existing))
     journal = queue / JOURNAL
     admitted = json.loads(journal.read_text()) if journal.exists() else {}
     seen_today = {r["path"] for r in published + existing if r["date"] == datestr}
@@ -46,6 +46,12 @@ def stage(site, queue, draft_root, ledger, config, now):
             break
         try:
             row, html, story = read_submission(folder, config, today)
+            if production and (
+                "rehearsal" in story or any(marker in html for marker in (
+                    "隔離試験".encode(), "検証用・掲載禁止".encode(), "公開禁止".encode(),
+                ))
+            ):
+                raise ArticleError("rehearsal_draft")
             draft = manifest(folder)
             verified = datetime.fromisoformat(draft["verified_at"])
             if verified > now or verified < now - timedelta(days=3):

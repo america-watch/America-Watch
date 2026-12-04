@@ -1,4 +1,6 @@
 from datetime import datetime, timezone
+import json
+from tempfile import TemporaryDirectory
 from unittest.mock import patch
 
 from awpe.articles import JST
@@ -8,8 +10,10 @@ from awpe.test_engine import CONFIG, PATH, ROW, SLUG, submission
 from awne.collector import consolidate, federal_register_items, feed_items, inspect, normalized, source_identity
 from awne.submission import stage, push_staged
 from awne.editorial import unpack
+from awne.production import CANDIDATE_REF, collect_and_save, enabled, receive_drafts
 
 import unittest
+from pathlib import Path
 
 NOW = datetime(2026, 12, 4, 12, tzinfo=JST)
 
@@ -85,7 +89,6 @@ class IntakeTest(unittest.TestCase):
         inbox = self.site.parent / "editorial"
         inbox.mkdir()
         transfer = inbox / f"{SLUG}.json"
-        import json
         write_json(transfer, {"article": json.loads((folder / "article.json").read_text()),
                               "html": html.decode()})
         expanded = self.site.parent / "expanded"
@@ -126,3 +129,62 @@ class IntakeTest(unittest.TestCase):
         git(self.queue, "reset", "--hard", "FETCH_HEAD")
         self.assertEqual(stage(self.site, self.queue, folder.parent, self.ledger, CONFIG, NOW)[0], [PATH])
         push_staged(self.queue, "refs/heads/awne/rehearsal")
+
+
+class ProductionTest(unittest.TestCase):
+    def test_production_gate_keeps_each_job_independent(self):
+        flags = {"collect_enabled": True, "intake_enabled": False}
+        self.assertTrue(enabled("collect", flags, "refs/heads/main"))
+        self.assertFalse(enabled("intake", flags, "refs/heads/main"))
+        self.assertFalse(enabled("collect", flags, "refs/heads/awne/production-review"))
+        self.assertFalse(enabled("collect", {"collect_enabled": "true"}, "refs/heads/main"))
+
+    def test_candidate_store_initializes_and_keeps_previous_snapshot(self):
+        helper = fixtures.EngineTest()
+        helper.setUp()
+        self.addCleanup(helper.doCleanups)
+        def collect(action, path, site):
+            self.assertEqual(action, "collect")
+            self.assertEqual(site, helper.root)
+            prior = json.loads(path.read_text()) if path.exists() else {"candidates": []}
+            write_json(path, {"candidates": prior["candidates"] + ["new"]})
+        with patch("awne.production.collect", side_effect=collect):
+            for attempt in range(2):
+                with TemporaryDirectory() as work:
+                    collect_and_save(helper.root, Path(work))
+        git(helper.root, "fetch", "origin", CANDIDATE_REF)
+        self.assertEqual(json.loads(git(helper.root, "show", "FETCH_HEAD:candidates.json")),
+                         {"candidates": ["new", "new"]})
+
+    def test_production_intake_reads_only_the_new_inbox_and_preserves_trial(self):
+        helper = fixtures.EngineTest()
+        helper.setUp()
+        self.addCleanup(helper.doCleanups)
+        site = helper.root
+        queue_ref = CONFIG["queue_ref"]
+        git(site, "push", "origin", f"HEAD:{queue_ref}")
+        (site / "awpe").mkdir()
+        write_json(site / "awpe/config.json", CONFIG)
+        editor = site.parent / "editor"
+        git(site, "worktree", "add", "--detach", str(editor), "HEAD")
+        inbox = editor / "editorial"
+        inbox.mkdir()
+        now = datetime.now(JST)
+        day = now.date().isoformat()
+        examples = [(day + "-real-test", "入稿試験記事", ()),
+                    (day + "-rehearsal", "隔離試験用・公開禁止", ("隔離試験",))]
+        for slug, title, markers in examples:
+            draft, html = submission(helper.queue, slug=slug, date=day, title=title, verified_at=now.isoformat())
+            body = html.decode() + "".join(f"<p>{marker}</p>" for marker in markers)
+            write_json(inbox / f"{slug}.json", {"article": json.loads((draft / "article.json").read_text()), "html": body})
+        git(editor, "add", "editorial")
+        git(editor, "commit", "-m", "Seed editorial envelopes")
+        git(editor, "push", "origin", "HEAD:refs/heads/awne/editorial-inbox")
+        with TemporaryDirectory() as work:
+            receive_drafts(site, Path(work))
+        git(site, "fetch", "origin", queue_ref)
+        files = git(site, "ls-tree", "-r", "--name-only", "FETCH_HEAD").splitlines()
+        self.assertIn(f"queue/{day}-real-test/article.html", files)
+        self.assertIn(f"queue/{day}-real-test/article.json", files)
+        self.assertFalse(any("rehearsal" in path for path in files))
+        self.assertTrue((inbox / f"{day}-rehearsal.json").is_file())

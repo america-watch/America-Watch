@@ -250,8 +250,7 @@ def consolidate(items, now):
     return sorted(unique.values(), key=lambda item: (item["published_at"], item["url"]), reverse=True)
 
 
-def main():
-    action, output, *inputs = sys.argv[1:]
+def collect(action, path, site=None):
     if action not in {"probe", "collect"}:
         raise SystemExit("expected probe or collect")
     now = datetime.now(timezone.utc)
@@ -259,12 +258,11 @@ def main():
     with ThreadPoolExecutor(max_workers=5) as pool:
         results = list(pool.map(lambda source: inspect(source, now, action == "probe"), sources))
     all_items = [item for _, items in results for item in items]
-    path = Path(output)
     prior = json.loads(path.read_text()) if action == "collect" and path.exists() else {}
     candidates = consolidate(all_items + prior.get("candidates", []), now)
     excluded = 0
-    if inputs:
-        used = published_sources(Path(inputs[0]))
+    if site:
+        used = published_sources(site)
         fresh = [item for item in candidates if source_identity(item["url"]) not in used]
         excluded = len(candidates) - len(fresh)
         candidates = fresh
@@ -275,4 +273,5 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    action, output, *inputs = sys.argv[1:]
+    collect(action, Path(output), Path(inputs[0]) if inputs else None)
