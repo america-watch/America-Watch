@@ -2,7 +2,7 @@ name: AWNE development
 on:
   push:
     branches: [awne-development, awne/editor-rehearsal]
-    paths: ['awne/**', 'drafts/**', '.github/workflows/awne-development.yml']
+    paths: ['awne/**', 'drafts/**', 'editorial/**', '.github/workflows/awne-development.yml']
 permissions:
   contents: read
 jobs:
@@ -146,6 +146,7 @@ jobs:
             git worktree add --detach "$QUEUE_DIR" "$production_queue"
           fi
           before=$(git -C "$QUEUE_DIR" rev-parse HEAD)
+          python3 -m awne.editorial "$DRAFT_DIR/editorial" "$DRAFT_DIR/drafts"
           python3 -m awne.submission "$SITE_DIR" "$QUEUE_DIR" "$DRAFT_DIR/drafts" "$LEDGER_FILE"
           after=$(git -C "$QUEUE_DIR" rev-parse HEAD)
           if [ "$before" != "$after" ]; then

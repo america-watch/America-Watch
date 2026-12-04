@@ -7,6 +7,7 @@ from awpe import test_engine as fixtures
 from awpe.test_engine import CONFIG, PATH, ROW, SLUG, submission
 from awne.collector import consolidate, federal_register_items, feed_items, inspect, normalized, source_identity
 from awne.submission import stage, push_staged
+from awne.editorial import unpack
 
 import unittest
 
@@ -78,6 +79,20 @@ class IntakeTest(unittest.TestCase):
         self.assertIn(f"queue/{SLUG}/article.json", changed)
         self.assertFalse(stage(self.site, self.queue, folder.parent, self.ledger, CONFIG, NOW)[0])
         self.assertTrue(folder.is_dir())
+
+    def test_single_transfer_expands_and_validates(self):
+        folder, html = submission(self.drafts)
+        inbox = self.site.parent / "editorial"
+        inbox.mkdir()
+        transfer = inbox / f"{SLUG}.json"
+        import json
+        write_json(transfer, {"article": json.loads((folder / "article.json").read_text()),
+                              "html": html.decode()})
+        expanded = self.site.parent / "expanded"
+        (inbox / "invalid.json").write_text("{")
+        self.assertEqual(unpack(inbox, expanded), {"invalid.json": "invalid_transfer_json"})
+        self.assertEqual(stage(self.site, self.queue, expanded, self.ledger, CONFIG, NOW)[0], [PATH])
+        self.assertTrue(transfer.is_file())
 
     def test_bad_sources_and_daily_limit(self):
         folder, _ = submission(self.drafts, verified_sources=[])
