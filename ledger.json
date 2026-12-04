@@ -38,6 +38,21 @@
       "sent_attempt": 1796341119,
       "created_by_awpe": true,
       "buffer_id": "6b11fd8185b86586cc2eb731"
+    },
+    "news/2026-12-04-orange-county-airport-rename.html": {
+      "row": {
+        "date": "2026-12-04",
+        "category": "政治・選挙・司法",
+        "path": "news/2026-12-04-orange-county-airport-rename.html",
+        "title": "米加州オレンジ郡、ジョン・ウェイン空港の改名を3対2で承認",
+        "summary": "オレンジ郡の監督委員会は12月1日、空港名をオレンジ郡空港に戻すことを承認した。俳優の過去の発言や地域の名称をめぐり賛否が分かれ、郡当局に実施手続きが指示された。"
+      },
+      "story": "orange-county-airport-rename-2026-12-01",
+      "sha256": "28f523833d515b7479aa3fcc3559be88db42ab517166473ecd5d01eb9948b88c",
+      "text": "米加州オレンジ郡、ジョン・ウェイン空港の改名を3対2で承認\n\n詳細・出典はこちら👇\nhttps://america-watch.github.io/America-Watch/news/2026-12-04-orange-county-airport-rename.html",
+      "status": "staged",
+      "updated": 1796414091,
+      "next_check": 0
     }
   },
   "requests": [
