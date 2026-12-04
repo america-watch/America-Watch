@@ -17,6 +17,7 @@ from awpe.buffer import Buffer, BufferError
 
 DAY = 86400
 RUN_LIMIT = 2
+PAGES_RETRY_DELAYS = (15, 30, 45, 60)
 DAILY_LIMIT = 12
 VERSION = 1
 TRACKED = {"in_flight", "unknown", "accepted"}
@@ -156,13 +157,14 @@ def request_pages_build():
 
 
 class Engine:
-    def __init__(self, root, queue, ledger, config, key, clock=time.time):
+    def __init__(self, root, queue, ledger, config, key, clock=time.time, wait=time.sleep):
         self.root = root
         self.queue = queue
         self.ledger = ledger
         self.data = ledger.data
         self.config = config
         self.clock = clock
+        self.wait = wait
         self.buffer = Buffer(config, key, self.reserve_request, self.observe_quota)
 
     def now(self):
@@ -295,7 +297,7 @@ class Engine:
         for record in building:
             self.record(record, "published")
 
-    def verified(self, record):
+    def verified(self, record, *, record_failure=True):
         try:
             if verify_public(self.root, self.config, record):
                 return True
@@ -307,7 +309,8 @@ class Engine:
             reason = f"public_http_{error.code}"
         except (URLError, OSError, HTTPException):
             reason = "public_transport"
-        self.record(record, record["status"], reason, 900)
+        if record_failure:
+            self.record(record, record["status"], reason, 900)
         return False
 
     def accept(self, record, post):
@@ -418,7 +421,7 @@ class Engine:
         paths.extend(self.admissions(room))
         self.publish(paths)
         ready = []
-        needs_build = False
+        waiting_on_pages = []
         for path in paths:
             record = records[path]
             if record["status"] in TRACKED:
@@ -427,15 +430,30 @@ class Engine:
                 if self.verified(record):
                     ready.append(path)
                 elif record["status"] == "published":
-                    needs_build = True
-        if needs_build:
+                    waiting_on_pages.append(path)
+        if waiting_on_pages:
             try:
                 request_pages_build()
             except ArticleError as error:
                 self.data["last_pages_error"] = {"reason": str(error), "at": self.now()}
                 self.ledger.save()
                 alert(str(error), "error")
-        if not ready or now < self.data.get("api_pause_until", 0):
+            else:
+                # Pages builds asynchronously. Recheck the exact public bytes
+                # before falling back to a later scheduled run.
+                for attempt, delay in enumerate(PAGES_RETRY_DELAYS, 1):
+                    self.wait(delay)
+                    pending = []
+                    for path in waiting_on_pages:
+                        record = records[path]
+                        if self.verified(record, record_failure=attempt == len(PAGES_RETRY_DELAYS)):
+                            ready.append(path)
+                        elif record["status"] == "published":
+                            pending.append(path)
+                    waiting_on_pages = pending
+                    if not waiting_on_pages:
+                        break
+        if not ready or self.now() < self.data.get("api_pause_until", 0):
             return
         if all(records[path]["status"] == "published" for path in ready) and self.daily_remaining() <= 0:
             return
