@@ -11,7 +11,7 @@ import time
 from urllib.error import HTTPError, URLError
 from urllib.request import Request, urlopen
 
-from awpe.articles import ArticleError, JST, digest, read_submission, verify_public
+from awpe.articles import ArticleError, JST, digest, read_submission, stock_expiry, verify_public
 from awpe.buffer import Buffer, BufferError
 
 
@@ -19,6 +19,9 @@ DAY = 86400
 RUN_LIMIT = 2
 PAGES_RETRY_DELAYS = (15, 30, 45, 60)
 DAILY_LIMIT = 12
+DELIVERY_HOURS_JST = {7, 10, 12, 17, 20, 22}
+DELIVERY_GRACE_MINUTES = 20
+DELIVERY_CRON = "0 1,3,8,11,13,22 * * *"
 VERSION = 1
 TRACKED = {"in_flight", "unknown", "accepted"}
 TERMINAL = {"sent", "held"}
@@ -202,6 +205,15 @@ class Engine:
         today = jst_date(self.now())
         return DAILY_LIMIT - sum(jst_date(when) == today for when in self.data["attempts"])
 
+    def delivery_slot_available(self, now):
+        if self.config.get("scheduled_delivery_enabled") is not True:
+            return True
+        local = datetime.fromtimestamp(now, JST)
+        if local.hour not in DELIVERY_HOURS_JST or local.minute >= DELIVERY_GRACE_MINUTES:
+            return False
+        start = int(local.replace(minute=0, second=0, microsecond=0).timestamp())
+        return sum(start <= when <= now for when in self.data["attempts"]) < RUN_LIMIT
+
     def expiry_ok(self):
         expiry = date.fromisoformat(self.config["key_expires"])
         days = (expiry - jst_date(self.now())).days
@@ -246,6 +258,9 @@ class Engine:
                     self.root, "log", "-1", "--format=%H", "--", row["path"]
                 ):
                     raise ArticleError("previously_published_path")
+                expires = stock_expiry(json.loads((folder / "article.json").read_text(encoding="utf-8")))
+                if expires is not None and self.now() >= expires:
+                    raise ArticleError("stock_expired")
                 text = post_text(row["title"], self.config["base_url"] + row["path"])
             except (ArticleError, TypeError, ValueError, OSError) as error:
                 reason = str(error) if isinstance(error, ArticleError) else "invalid_submission"
@@ -257,6 +272,8 @@ class Engine:
                 "row": row, "story": story, "sha256": digest(content), "text": text,
                 "status": "staged", "updated": self.now(), "next_check": 0,
             }
+            if expires is not None:
+                ledger_rows[path]["stock_expires_at"] = expires
             self.data["queue_errors"].pop(folder.name, None)
             stories.add(story)
             titles.add(row["title"].strip())
@@ -370,6 +387,12 @@ class Engine:
 
     def dispatch(self, record, retry_id=None):
         now = self.now()
+        expires = record.get("stock_expires_at")
+        if expires is not None and now >= expires:
+            self.record(record, "held", "stock_expired")
+            return
+        if not self.delivery_slot_available(now):
+            return
         policies = self.data.get("policies", {})
         long_window = [policy for policy in policies.values() if policy["30_day"]]
         if not long_window or min(item["remaining"] for item in long_window) <= self.config["shared_quota_reserve"]:
@@ -412,6 +435,10 @@ class Engine:
             return
         now = self.now()
         records = self.data["articles"]
+        for record in records.values():
+            expires = record.get("stock_expires_at")
+            if record["status"] in {"staged", "published"} and expires is not None and now >= expires:
+                self.record(record, "held", "stock_expired")
         due = [path for path, record in records.items()
                if record["status"] not in TERMINAL and record["next_check"] <= now]
         # Recover interrupted sends and pending delivery in the same bounded batch.
@@ -453,7 +480,10 @@ class Engine:
                     waiting_on_pages = pending
                     if not waiting_on_pages:
                         break
-        if not ready or self.now() < self.data.get("api_pause_until", 0):
+        now = self.now()
+        if not ready or now < self.data.get("api_pause_until", 0):
+            return
+        if not self.delivery_slot_available(now) and all(records[path]["status"] not in TRACKED for path in ready):
             return
         if all(records[path]["status"] == "published" for path in ready) and self.daily_remaining() <= 0:
             return
@@ -498,6 +528,8 @@ def main():
                 return
             if not production_enabled(config, os.environ):
                 alert("AWPE HOLD (production disabled)")
+                return
+            if os.environ.get("AWPE_SCHEDULE") == DELIVERY_CRON and config.get("scheduled_delivery_enabled") is not True:
                 return
             checkout_ref(root, state, config["ledger_ref"])
             if remote_ref(root, config["queue_ref"]):

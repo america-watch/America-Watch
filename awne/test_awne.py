@@ -164,7 +164,7 @@ class ProductionTest(unittest.TestCase):
         queue_ref = CONFIG["queue_ref"]
         git(site, "push", "origin", f"HEAD:{queue_ref}")
         (site / "awpe").mkdir()
-        write_json(site / "awpe/config.json", CONFIG)
+        write_json(site / "awpe/config.json", CONFIG | {"stock_expiry_enabled": True})
         editor = site.parent / "editor"
         git(site, "worktree", "add", "--detach", str(editor), "HEAD")
         inbox = editor / "editorial"
@@ -186,5 +186,30 @@ class ProductionTest(unittest.TestCase):
         files = git(site, "ls-tree", "-r", "--name-only", "FETCH_HEAD").splitlines()
         self.assertIn(f"queue/{day}-real-test/article.html", files)
         self.assertIn(f"queue/{day}-real-test/article.json", files)
+        queued = json.loads(git(site, "show", f"FETCH_HEAD:queue/{day}-real-test/article.json"))
+        self.assertIn("stock_saved_at", queued)
         self.assertFalse(any("rehearsal" in path for path in files))
         self.assertTrue((inbox / f"{day}-rehearsal.json").is_file())
+
+class StockExpiryTest(unittest.TestCase):
+    def test_first_git_save_sets_expiry_and_edit_does_not_extend_it(self):
+        from datetime import timedelta
+        from awpe.articles import stock_expiry
+
+        with TemporaryDirectory() as directory:
+            repo = Path(directory)
+            inbox = repo / "editorial"
+            inbox.mkdir()
+            git(repo, "init", "-q")
+            git(repo, "config", "user.name", "Test")
+            git(repo, "config", "user.email", "test@example.org")
+            path = inbox / "stock.json"
+            write_json(path, {"article": {"stock_saved_at": "untrusted"}, "html": "first"})
+            git(repo, "add", ".")
+            git(repo, "commit", "-qm", "first save", env={"GIT_COMMITTER_DATE": NOW.isoformat()})
+            write_json(path, {"article": {}, "html": "edited"})
+            git(repo, "commit", "-qam", "edit", env={"GIT_COMMITTER_DATE": (NOW + timedelta(hours=2)).isoformat()})
+            drafts = repo / "expanded"
+            self.assertEqual(unpack(inbox, drafts, track_stock=True), {})
+            row = json.loads((drafts / "stock" / "article.json").read_text())
+            self.assertEqual(stock_expiry(row), (NOW + timedelta(hours=8)).timestamp())

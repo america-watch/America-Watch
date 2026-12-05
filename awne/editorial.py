@@ -1,15 +1,16 @@
 """Expand a single editorial transfer file into an isolated AWPE draft pair."""
+from datetime import datetime, timezone
 import json
 from pathlib import Path
 import sys
 
 from awpe.articles import SLUG
-from awpe.engine import write_json
+from awpe.engine import git, write_json
 
 MAX_BYTES = 200_000
 
 
-def unpack(inbox, drafts):
+def unpack(inbox, drafts, *, track_stock=False):
     if inbox.is_symlink() or drafts.is_symlink():
         raise ValueError("invalid_inbox")
     drafts.mkdir(exist_ok=True)
@@ -27,6 +28,14 @@ def unpack(inbox, drafts):
             if (not isinstance(item, dict) or set(item) != {"article", "html"}
                     or not isinstance(item["article"], dict) or not isinstance(item["html"], str)):
                 raise ValueError("invalid_transfer_format")
+            if track_stock:
+                history = git(inbox, "log", "--follow", "--diff-filter=A", "--format=%ct", "--", path.name)
+                if not history:
+                    raise ValueError("stock_history_missing")
+                first_saved = min(map(int, history.splitlines()))
+                item["article"]["stock_saved_at"] = datetime.fromtimestamp(first_saved, timezone.utc).isoformat()
+            else:
+                item["article"].pop("stock_saved_at", None)
         except (json.JSONDecodeError, UnicodeDecodeError):
             held[path.name] = "invalid_transfer_json"
             continue
