@@ -58,7 +58,11 @@ def subjects(rows, config):
                                and term not in {"with", "from", "that", "news"})
         if not aliases:
             continue
-        duplicates = [s for s in selected if s["urls"] & urls or s["terms"] == aliases]
+        duplicates = [
+            subject for subject in selected
+            if subject["urls"] & urls or subject["terms"] == aliases
+            or len(subject["terms"] & aliases) >= max(3, min(len(subject["terms"]), len(aliases)) / 2)
+        ]
         if duplicates:
             subject = duplicates[0]
             subject["urls"].update(urls)
