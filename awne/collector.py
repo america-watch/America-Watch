@@ -100,7 +100,11 @@ def feed_items(body, source, base, now):
         if not link or not title:
             continue
         try:
-            url = normalized(urljoin(base, link.strip()))
+            target = urlsplit(urljoin(base, link.strip()))
+            if (target.scheme == "http" and target.netloc == "www.fda.gov"
+                    and urlsplit(base).netloc == target.netloc):
+                target = target._replace(scheme="https")
+            url = normalized(target.geturl())
         except FetchError:
             continue
         if not urlsplit(url).path.startswith(source.get("path_prefix", "/")):
