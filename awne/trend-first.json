@@ -1,7 +1,7 @@
 {
   "max_subjects": 5,
-  "jp_limit": 20,
-  "us_limit": 10,
+  "jp_limit": 100,
+  "us_limit": 20,
   "survey_timezone": "America/Los_Angeles",
   "survey_hours": [0, 8, 16],
   "weights": {
