@@ -1,12 +1,13 @@
 """Read-only Trend First rehearsal against the existing AWNE candidate collector."""
+import argparse
 from concurrent.futures import ThreadPoolExecutor
-from datetime import datetime, timedelta, timezone
+from datetime import datetime, time, timedelta, timezone
 import json
 from pathlib import Path
 import re
-import sys
 import unicodedata
 import xml.etree.ElementTree as ET
+from zoneinfo import ZoneInfo
 
 from awne.collector import FetchError, collect, get, normalized, reason, timestamp
 
@@ -41,40 +42,56 @@ def read_region(geo, now):
         return {"url": FEEDS[geo], "status": reason(error), "items": 0}, []
 
 
+def survey_slot(now, config):
+    zone = ZoneInfo(config["survey_timezone"])
+    local = now.astimezone(zone)
+    hours = config["survey_hours"]
+    day = local.date() if local.hour >= hours[0] else local.date() - timedelta(days=1)
+    hour = max((hour for hour in hours if hour <= local.hour), default=hours[-1])
+    return datetime.combine(day, time(hour), zone)
+
+
+def subject_metadata(row):
+    terms = words(row["name"])
+    urls = {url for url, _ in row["related"]}
+    if not terms:
+        terms = frozenset(
+            term for _, title in row["related"] for term in words(title)
+            if term.isalpha() and len(term) >= 4 and term not in {"with", "from", "that", "news"}
+        )
+    return {"name": row["name"], "regions": [row["geo"]], "terms": set(terms),
+            "urls": urls, "traffic": row["traffic"]}
+
+
+def same_event(left, right):
+    common = left["terms"] & right["terms"]
+    return bool(left["urls"] & right["urls"] or common and (
+        left["terms"] == right["terms"]
+        or len(common) >= max(3, min(len(left["terms"]), len(right["terms"])) / 2)
+    ))
+
+
 def subjects(rows, config):
-    selected = []
     ranked = sorted(rows, key=lambda row: row["traffic"], reverse=True)
-    japan = [row for row in ranked if row["geo"] == "JP"]
-    united_states = [row for row in ranked if row["geo"] == "US"]
-    priority = japan[:3] + united_states[:2] + japan[3:] + united_states[2:]
-    for row in priority:
-        terms = words(row["name"])
-        urls = {url for url, _ in row["related"]}
-        aliases = set(terms)
-        if not terms:
-            for _, title in row["related"]:
-                aliases.update(term for term in words(title)
-                               if term.isalpha() and len(term) >= 4
-                               and term not in {"with", "from", "that", "news"})
-        if not aliases:
-            continue
-        duplicates = [
-            subject for subject in selected
-            if subject["urls"] & urls or subject["terms"] == aliases
-            or len(subject["terms"] & aliases) >= max(3, min(len(subject["terms"]), len(aliases)) / 2)
-        ]
-        if duplicates:
-            subject = duplicates[0]
-            subject["urls"].update(urls)
-            subject["terms"].update(aliases)
-            if row["geo"] not in subject["regions"]:
-                subject["regions"].append(row["geo"])
-            continue
-        if len(selected) < config["max_subjects"]:
-            selected.append({"name": row["name"], "regions": [row["geo"]], "terms": aliases,
-                             "urls": urls, "traffic": row["traffic"],
-                             "reason": "JP priority" if row["geo"] == "JP" else "US search traffic"})
-    return selected
+    japan = [subject_metadata(row) for row in ranked if row["geo"] == "JP"][:config["jp_limit"]]
+    united_states = [subject_metadata(row) for row in ranked if row["geo"] == "US"][:config["us_limit"]]
+    unique = []
+    for subject in united_states:
+        duplicate = next((prior for prior in unique if same_event(prior, subject)), None)
+        if duplicate is None:
+            unique.append(subject)
+        else:
+            duplicate["terms"].update(subject["terms"])
+            duplicate["urls"].update(subject["urls"])
+    for subject in unique:
+        match = next((row for row in japan if same_event(subject, row)), None)
+        subject["reason"] = "US search traffic"
+        if match:
+            subject["regions"].append("JP")
+            subject["terms"].update(match["terms"])
+            subject["urls"].update(match["urls"])
+            subject["reason"] = "US trend with JP overlap"
+    return sorted(unique, key=lambda subject: "JP" not in subject["regions"])[:config["max_subjects"]]
 
 
 def rank(candidates, selected, config, now):
@@ -91,25 +108,45 @@ def rank(candidates, selected, config, now):
     return sorted(ranked, key=lambda row: row["metadata_score"], reverse=True)
 
 
-def run(path):
-    now = datetime.now(timezone.utc)
-    config = json.loads(WEIGHTS.read_text())
+def snapshot(now, config):
     with ThreadPoolExecutor(max_workers=2) as pool:
         results = list(pool.map(lambda geo: read_region(geo, now), FEEDS))
     selected = subjects([row for _, rows in results for row in rows], config)
+    return {
+        "survey_slot": survey_slot(now, config).isoformat(),
+        "surveyed_at": now.isoformat(),
+        "trend_sources": [status for status, _ in results],
+        "subjects": [{**subject, "terms": sorted(subject["terms"]), "urls": sorted(subject["urls"])}
+                     for subject in selected],
+    }
+
+
+def run(path, survey, config, now):
+    selected = survey["subjects"]
     collect("collect", path, Path.cwd())
     report = json.loads(path.read_text())
-    report.update({
-        "mode": "trend_first" if selected else "existing_collection_fallback",
-        "trend_sources": [status for status, _ in results],
-        "subjects": [{**s, "terms": sorted(s["terms"]), "urls": sorted(s["urls"])} for s in selected],
-        "candidates": rank(report["candidates"], selected, config, now) if selected else report["candidates"],
-    })
+    report.update(survey)
+    report["mode"] = "trend_first" if selected else "existing_collection_fallback"
+    if selected:
+        subjects_for_ranking = [{**subject, "terms": set(subject["terms"])} for subject in selected]
+        report["candidates"] = rank(report["candidates"], subjects_for_ranking, config, now)
     path.write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n")
     return report
 
 
 if __name__ == "__main__":
-    result = run(Path(sys.argv[1]))
-    print(json.dumps({key: result[key] for key in ("mode", "trend_sources", "subjects")}, ensure_ascii=False))
-    print("matched_candidates", sum(bool(row.get("trend_subjects")) for row in result["candidates"]))
+    parser = argparse.ArgumentParser()
+    parser.add_argument("output", type=Path)
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument("--survey-only", action="store_true")
+    mode.add_argument("--from-survey", type=Path)
+    args = parser.parse_args()
+    config = json.loads(WEIGHTS.read_text())
+    now = datetime.now(timezone.utc)
+    survey = json.loads(args.from_survey.read_text()) if args.from_survey else snapshot(now, config)
+    if args.survey_only:
+        args.output.write_text(json.dumps(survey, ensure_ascii=False, indent=2) + "\n")
+    else:
+        result = run(args.output, survey, config, now)
+        print("matched_candidates", sum(bool(row.get("trend_subjects")) for row in result["candidates"]))
+    print(json.dumps(survey, ensure_ascii=False))
