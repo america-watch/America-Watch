@@ -70,6 +70,27 @@
 
 ## GitHub在庫と配信枠の検証
 
-- トレンド調査は予定に含めず、既存の日本時間6枠で各2本を目指す。編集開始は各枠の60分前を初期案とし、前の枠に間に合わなかった原稿は、時刻にかかわらず保存を完了して次の枠で利用する。配信処理の開始時刻は別途実機で検証する。既存AWPEは現在、毎時13分・43分とAWNE完了を契機に起動するため、厳密な6枠制御は未実装。
+- トレンド調査は予定に含めず、既存の日本時間6枠で各2本を目指す。編集開始は各枠の60分前を初期案とし、前の枠に間に合わなかった原稿は、時刻にかかわらず保存を完了して次の枠で利用する。配信処理の開始時刻は別途実機で検証する。既存AWPEは現在、毎時13分・43分とAWNE完了を契機に起動するため、本番の6枠制御は切替前のため無効。
 - 新規在庫は原稿の初回Git保存から8時間未満。受付時とBufferへの送信・再試行直前に失効を判定する。送信結果が不明の場合の照合は継続。期限切れは履歴に残す。投稿予定時刻を迎える前にBufferへ予約した状態で期限が経過することを避ける。
 - FRB公式発表を読み、公開禁止の試験稿を専用ブランチに保存して同じSHAとJSONを読み戻した。隔離したAWPE入稿検証で期限前に受理され、初回保存から8時間ちょうどで拒否された。試験コミットは 847686527ebcf665f4d21ddeeae5db1b902986a8。既存本番設定では新規の期限処理を有効にしていない。
+
+
+## 収集の優先リスト
+
+[GitHub Actionsの収集実績](https://github.com/america-watch/America-Watch/actions/runs/47564353252)でフィードの取得に成功した経路。
+
+| 出典 | 主な対象 | 公式取得経路 |
+| --- | --- | --- |
+| CDC EID | 感染症・公衆衛生 | [先行公開RSS](https://wwwnc.cdc.gov/eid/rss/upcoming.xml) |
+| FRB | 金融政策・監督 | [プレスリリースRSS](https://www.federalreserve.gov/feeds/press_all.xml) |
+| Census Bureau | 景気指標 | [経済指標RSS](https://www.census.gov/economic-indicators/indicator.xml) |
+| EIA | エネルギー・経済 | [Today in Energy RSS](https://www.eia.gov/rss/todayinenergy.xml) |
+| DOJ | 司法・執行 | [ニュースRSS](https://www.justice.gov/news/rss) |
+| Federal Register | 連邦規則・移民関連の規則 | [公式API](https://www.federalregister.gov/developers/documentation/api/v1) |
+| NIST | 科学・技術・標準 | [ニュースRSS](https://www.nist.gov/news-events/news/rss.xml) |
+
+開発環境で公式一覧の取得を再確認したのは、[USTR](https://ustr.gov/about-us/policy-offices/press-office/press-releases)、[CDC MMWR](https://www.cdc.gov/mmwr/index2026.html)、[NASA](https://www.nasa.gov/2026-news-releases/)、[FDA](https://www.fda.gov/news-events/fda-newsroom/press-announcements)。一覧の本番定期取得は未検証。USCIS、CBP、在米日本大使館は今回の取得処理で robots.txt が403。民間媒体の18フィードは既存調査表を参照し、利用条件と原文確認が済んだ経路から採用する。
+
+## 送信枠の分離
+
+独立ブランチの新設定では、日本時間07:00、10:00、12:00、17:00、20:00、22:00を定時とし、GitHub Actionsの遅延に備え、各定時から20分未満を許容する。枠外でもキューの検証・サイト公開・公開確認を実行できるが、Bufferの新規送信と再試行は枠内に限る。失敗や再起動を含む送信操作の上限は台帳で各枠2回、1日12回。既存の送信照合は維持。設定は既定で無効。本番の編集開始時刻、配信枠、8時間期限を有効化する切替は別途行う。

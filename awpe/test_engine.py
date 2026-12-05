@@ -94,6 +94,32 @@ class EngineTest(unittest.TestCase):
         self.engine.buffer.send.assert_called_once()
         self.assertEqual(self.ledger.data["articles"][PATH]["status"], "sent")
 
+    def test_prepares_before_slot_and_sends_inside_slot(self):
+        self.engine.config = CONFIG | {"scheduled_delivery_enabled": True}
+        submission(self.queue)
+        self.now = int(datetime(2026, 12, 4, 11, 55, tzinfo=JST).timestamp())
+        self.engine.run()
+        self.assertEqual(self.ledger.data["articles"][PATH]["status"], "published")
+        self.engine.buffer.history.assert_not_called()
+        self.engine.buffer.send.assert_not_called()
+        self.now += 5 * 60
+        self.engine.run()
+        self.engine.buffer.send.assert_called_once()
+        self.assertEqual(self.ledger.data["articles"][PATH]["status"], "sent")
+
+    def test_slot_window_and_cap_persist_across_restarts(self):
+        self.engine.config = CONFIG | {"scheduled_delivery_enabled": True}
+        start = int(datetime(2026, 12, 4, 7, 0, tzinfo=JST).timestamp())
+        self.assertFalse(self.engine.delivery_slot_available(start - 1))
+        self.assertTrue(self.engine.delivery_slot_available(start))
+        self.assertTrue(self.engine.delivery_slot_available(start + 20 * 60 - 1))
+        self.assertFalse(self.engine.delivery_slot_available(start + 20 * 60))
+        self.ledger.data["attempts"] = [start, start + 2]
+        self.ledger.save()
+        reopened = Ledger(self.state, CONFIG["ledger_ref"])
+        restarted = Engine(self.root, self.queue, reopened, self.engine.config, "test-key")
+        self.assertFalse(restarted.delivery_slot_available(start + 13 * 60))
+
     def test_stock_expiry_blocks_new_sends_and_retries_at_boundary(self):
         record = {"row": ROW, "stock_expires_at": self.now, "status": "published"}
         self.engine.dispatch(record)

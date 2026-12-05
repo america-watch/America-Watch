@@ -1,6 +1,8 @@
 {
   "production_enabled": true,
   "legacy_publish_disabled": true,
+  "scheduled_delivery_enabled": false,
+  "stock_expiry_enabled": false,
   "base_url": "https://america-watch.github.io/America-Watch/",
   "site_name": "America Watch",
   "twitter_site": "@watch_americaJP",
