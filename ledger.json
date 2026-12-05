@@ -70,9 +70,10 @@
       "story": "kenya-ghost-student-aid-fraud",
       "sha256": "29b9816d6fc4a7669833fdb3747fbb03172a412c5100d36129818d2afc924e37",
       "text": "米学生支援金の不正受給疑惑、ケニアで5人逮捕　米当局と共同捜査\n\n詳細・出典はこちら👇\nhttps://america-watch.github.io/America-Watch/news/2026-12-05-kenya-ghost-student-aid-fraud.html",
-      "status": "staged",
-      "updated": 1796445434,
-      "next_check": 0
+      "status": "published",
+      "updated": 1796445437,
+      "next_check": 1796445437,
+      "reason": null
     },
     "news/2026-12-05-school-meal-reform-proposal.html": {
       "row": {
