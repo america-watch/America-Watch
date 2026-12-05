@@ -11,7 +11,7 @@ import time
 from urllib.error import HTTPError, URLError
 from urllib.request import Request, urlopen
 
-from awpe.articles import ArticleError, JST, digest, read_submission, verify_public
+from awpe.articles import ArticleError, JST, digest, read_submission, stock_expiry, verify_public
 from awpe.buffer import Buffer, BufferError
 
 
@@ -246,6 +246,9 @@ class Engine:
                     self.root, "log", "-1", "--format=%H", "--", row["path"]
                 ):
                     raise ArticleError("previously_published_path")
+                expires = stock_expiry(json.loads((folder / "article.json").read_text(encoding="utf-8")))
+                if expires is not None and self.now() >= expires:
+                    raise ArticleError("stock_expired")
                 text = post_text(row["title"], self.config["base_url"] + row["path"])
             except (ArticleError, TypeError, ValueError, OSError) as error:
                 reason = str(error) if isinstance(error, ArticleError) else "invalid_submission"
@@ -257,6 +260,8 @@ class Engine:
                 "row": row, "story": story, "sha256": digest(content), "text": text,
                 "status": "staged", "updated": self.now(), "next_check": 0,
             }
+            if expires is not None:
+                ledger_rows[path]["stock_expires_at"] = expires
             self.data["queue_errors"].pop(folder.name, None)
             stories.add(story)
             titles.add(row["title"].strip())
@@ -370,6 +375,10 @@ class Engine:
 
     def dispatch(self, record, retry_id=None):
         now = self.now()
+        expires = record.get("stock_expires_at")
+        if expires is not None and now >= expires:
+            self.record(record, "held", "stock_expired")
+            return
         policies = self.data.get("policies", {})
         long_window = [policy for policy in policies.values() if policy["30_day"]]
         if not long_window or min(item["remaining"] for item in long_window) <= self.config["shared_quota_reserve"]:
@@ -412,6 +421,10 @@ class Engine:
             return
         now = self.now()
         records = self.data["articles"]
+        for record in records.values():
+            expires = record.get("stock_expires_at")
+            if record["status"] in {"staged", "published"} and expires is not None and now >= expires:
+                self.record(record, "held", "stock_expired")
         due = [path for path, record in records.items()
                if record["status"] not in TERMINAL and record["next_check"] <= now]
         # Recover interrupted sends and pending delivery in the same bounded batch.

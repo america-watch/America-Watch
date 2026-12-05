@@ -45,7 +45,7 @@ def receive_drafts(root, workspace):
     checkout_ref(root, editor, EDITOR_REF)
     checkout_ref(root, queue, config["queue_ref"])
     checkout_ref(root, ledger, config["ledger_ref"])
-    unpacked_holds = unpack(editor / "editorial", drafts)
+    unpacked_holds = unpack(editor / "editorial", drafts, track_stock=config.get("stock_expiry_enabled", False))
     records = json.loads((ledger / "ledger.json").read_text(encoding="utf-8"))
     admitted, held = stage(root, queue, drafts, records, config, datetime.now(timezone.utc), production=True)
     print(json.dumps({"staged": admitted, "held": unpacked_holds | held}, ensure_ascii=False))

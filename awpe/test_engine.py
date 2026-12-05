@@ -94,6 +94,14 @@ class EngineTest(unittest.TestCase):
         self.engine.buffer.send.assert_called_once()
         self.assertEqual(self.ledger.data["articles"][PATH]["status"], "sent")
 
+    def test_stock_expiry_blocks_new_sends_and_retries_at_boundary(self):
+        record = {"stock_expires_at": self.now, "status": "published"}
+        self.engine.dispatch(record)
+        self.engine.dispatch(record, retry_id="expired-buffer-id")
+        self.assertEqual(record["status"], "held")
+        self.engine.buffer.send.assert_not_called()
+        self.engine.buffer.retry_post.assert_not_called()
+
     def test_recovers_after_main_push_before_ledger_update(self):
         _, content = submission(self.queue)
         self.assertEqual(self.engine.admissions(2), [PATH])

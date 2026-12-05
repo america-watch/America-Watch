@@ -1,5 +1,5 @@
 """Load editorial submissions, preserve site metadata, and verify publication."""
-from datetime import date, datetime
+from datetime import date, datetime, timedelta
 from hashlib import sha256
 from html.parser import HTMLParser
 import json
@@ -38,6 +38,21 @@ class ArticleHTML(HTMLParser):
             self.canonical.append(attrs.get("href"))
         if tag == "a":
             self.links.add(attrs.get("href"))
+
+
+def stock_expiry(row):
+    saved = row.get("stock_saved_at")
+    if saved is None:
+        return None
+    if not isinstance(saved, str):
+        raise ArticleError("invalid_stock_timestamp")
+    try:
+        saved_at = datetime.fromisoformat(saved)
+    except ValueError as error:
+        raise ArticleError("invalid_stock_timestamp") from error
+    if saved_at.tzinfo is None:
+        raise ArticleError("invalid_stock_timestamp")
+    return (saved_at + timedelta(hours=8)).timestamp()
 
 
 def read_submission(folder, config, today):

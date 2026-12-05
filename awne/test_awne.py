@@ -188,3 +188,26 @@ class ProductionTest(unittest.TestCase):
         self.assertIn(f"queue/{day}-real-test/article.json", files)
         self.assertFalse(any("rehearsal" in path for path in files))
         self.assertTrue((inbox / f"{day}-rehearsal.json").is_file())
+
+class StockExpiryTest(unittest.TestCase):
+    def test_first_git_save_sets_expiry_and_edit_does_not_extend_it(self):
+        from datetime import timedelta
+        from awpe.articles import stock_expiry
+
+        with TemporaryDirectory() as directory:
+            repo = Path(directory)
+            inbox = repo / "editorial"
+            inbox.mkdir()
+            git(repo, "init", "-q")
+            git(repo, "config", "user.name", "Test")
+            git(repo, "config", "user.email", "test@example.org")
+            path = inbox / "stock.json"
+            write_json(path, {"article": {"stock_saved_at": "untrusted"}, "html": "first"})
+            git(repo, "add", ".")
+            git(repo, "commit", "-qm", "first save", env={"GIT_COMMITTER_DATE": NOW.isoformat()})
+            write_json(path, {"article": {}, "html": "edited"})
+            git(repo, "commit", "-qam", "edit", env={"GIT_COMMITTER_DATE": (NOW + timedelta(hours=2)).isoformat()})
+            drafts = repo / "expanded"
+            self.assertEqual(unpack(inbox, drafts, track_stock=True), {})
+            row = json.loads((drafts / "stock" / "article.json").read_text())
+            self.assertEqual(stock_expiry(row), (NOW + timedelta(hours=8)).timestamp())
