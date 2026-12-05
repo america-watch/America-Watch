@@ -1,0 +1,23 @@
+name: AWNE Trend First rehearsal
+on:
+  push:
+    branches: [awne/trend-first]
+    paths: ['awne/**', '.github/workflows/awne-trend-first.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  rehearsal:
+    if: github.ref == 'refs/heads/awne/trend-first'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - run: python3 -m unittest discover -s awne -p 'test_*.py' -v
+      - run: python3 -m unittest discover -s awpe -p 'test_*.py' -v
+      - run: |
+          for attempt in 1 2 3; do
+            python3 -m awne.trend_first "$RUNNER_TEMP/trend-first-$attempt.json"
+          done

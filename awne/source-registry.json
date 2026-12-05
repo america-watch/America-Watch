@@ -1,0 +1,952 @@
+[
+  {
+    "name": "Reuters（英語版のみ）",
+    "site": null,
+    "rss": null,
+    "api": null,
+    "terms": null,
+    "checked_on": null,
+    "routes": {
+      "rss": "HOLD",
+      "discovery": "HOLD",
+      "body": "HOLD",
+      "ai_summary": "HOLD",
+      "publication": "HOLD"
+    },
+    "github_actions": null,
+    "robots": null,
+    "free_body": null,
+    "reason": "Official terms and route verification pending"
+  },
+  {
+    "name": "Associated Press（AP）",
+    "site": null,
+    "rss": null,
+    "api": null,
+    "terms": null,
+    "checked_on": null,
+    "routes": {
+      "rss": "HOLD",
+      "discovery": "HOLD",
+      "body": "HOLD",
+      "ai_summary": "HOLD",
+      "publication": "HOLD"
+    },
+    "github_actions": null,
+    "robots": null,
+    "free_body": null,
+    "reason": "Official terms and route verification pending"
+  },
+  {
+    "name": "CNN",
+    "site": null,
+    "rss": null,
+    "api": null,
+    "terms": null,
+    "checked_on": null,
+    "routes": {
+      "rss": "HOLD",
+      "discovery": "HOLD",
+      "body": "HOLD",
+      "ai_summary": "HOLD",
+      "publication": "HOLD"
+    },
+    "github_actions": null,
+    "robots": null,
+    "free_body": null,
+    "reason": "Official terms and route verification pending"
+  },
+  {
+    "name": "FOX News",
+    "site": null,
+    "rss": null,
+    "api": null,
+    "terms": null,
+    "checked_on": null,
+    "routes": {
+      "rss": "HOLD",
+      "discovery": "HOLD",
+      "body": "HOLD",
+      "ai_summary": "HOLD",
+      "publication": "HOLD"
+    },
+    "github_actions": null,
+    "robots": null,
+    "free_body": null,
+    "reason": "Official terms and route verification pending"
+  },
+  {
+    "name": "ABC News",
+    "site": null,
+    "rss": null,
+    "api": null,
+    "terms": null,
+    "checked_on": null,
+    "routes": {
+      "rss": "HOLD",
+      "discovery": "HOLD",
+      "body": "HOLD",
+      "ai_summary": "HOLD",
+      "publication": "HOLD"
+    },
+    "github_actions": null,
+    "robots": null,
+    "free_body": null,
+    "reason": "Official terms and route verification pending"
+  },
+  {
+    "name": "CBS News",
+    "site": null,
+    "rss": null,
+    "api": null,
+    "terms": null,
+    "checked_on": null,
+    "routes": {
+      "rss": "HOLD",
+      "discovery": "HOLD",
+      "body": "HOLD",
+      "ai_summary": "HOLD",
+      "publication": "HOLD"
+    },
+    "github_actions": null,
+    "robots": null,
+    "free_body": null,
+    "reason": "Official terms and route verification pending"
+  },
+  {
+    "name": "NBC News",
+    "site": null,
+    "rss": null,
+    "api": null,
+    "terms": null,
+    "checked_on": null,
+    "routes": {
+      "rss": "HOLD",
+      "discovery": "HOLD",
+      "body": "HOLD",
+      "ai_summary": "HOLD",
+      "publication": "HOLD"
+    },
+    "github_actions": null,
+    "robots": null,
+    "free_body": null,
+    "reason": "Official terms and route verification pending"
+  },
+  {
+    "name": "New York Times",
+    "site": null,
+    "rss": null,
+    "api": null,
+    "terms": null,
+    "checked_on": null,
+    "routes": {
+      "rss": "HOLD",
+      "discovery": "HOLD",
+      "body": "HOLD",
+      "ai_summary": "HOLD",
+      "publication": "HOLD"
+    },
+    "github_actions": null,
+    "robots": null,
+    "free_body": null,
+    "reason": "Official terms and route verification pending"
+  },
+  {
+    "name": "Washington Post",
+    "site": null,
+    "rss": null,
+    "api": null,
+    "terms": null,
+    "checked_on": null,
+    "routes": {
+      "rss": "HOLD",
+      "discovery": "HOLD",
+      "body": "HOLD",
+      "ai_summary": "HOLD",
+      "publication": "HOLD"
+    },
+    "github_actions": null,
+    "robots": null,
+    "free_body": null,
+    "reason": "Official terms and route verification pending"
+  },
+  {
+    "name": "USA Today",
+    "site": null,
+    "rss": null,
+    "api": null,
+    "terms": null,
+    "checked_on": null,
+    "routes": {
+      "rss": "HOLD",
+      "discovery": "HOLD",
+      "body": "HOLD",
+      "ai_summary": "HOLD",
+      "publication": "HOLD"
+    },
+    "github_actions": null,
+    "robots": null,
+    "free_body": null,
+    "reason": "Official terms and route verification pending"
+  },
+  {
+    "name": "BBC News",
+    "site": null,
+    "rss": null,
+    "api": null,
+    "terms": null,
+    "checked_on": null,
+    "routes": {
+      "rss": "HOLD",
+      "discovery": "HOLD",
+      "body": "HOLD",
+      "ai_summary": "HOLD",
+      "publication": "HOLD"
+    },
+    "github_actions": null,
+    "robots": null,
+    "free_body": null,
+    "reason": "Official terms and route verification pending"
+  },
+  {
+    "name": "The Guardian US",
+    "site": null,
+    "rss": null,
+    "api": null,
+    "terms": null,
+    "checked_on": null,
+    "routes": {
+      "rss": "HOLD",
+      "discovery": "HOLD",
+      "body": "HOLD",
+      "ai_summary": "HOLD",
+      "publication": "HOLD"
+    },
+    "github_actions": null,
+    "robots": null,
+    "free_body": null,
+    "reason": "Official terms and route verification pending"
+  },
+  {
+    "name": "NPR",
+    "site": null,
+    "rss": null,
+    "api": null,
+    "terms": null,
+    "checked_on": null,
+    "routes": {
+      "rss": "HOLD",
+      "discovery": "HOLD",
+      "body": "HOLD",
+      "ai_summary": "HOLD",
+      "publication": "HOLD"
+    },
+    "github_actions": null,
+    "robots": null,
+    "free_body": null,
+    "reason": "Official terms and route verification pending"
+  },
+  {
+    "name": "Politico",
+    "site": null,
+    "rss": null,
+    "api": null,
+    "terms": null,
+    "checked_on": null,
+    "routes": {
+      "rss": "HOLD",
+      "discovery": "HOLD",
+      "body": "HOLD",
+      "ai_summary": "HOLD",
+      "publication": "HOLD"
+    },
+    "github_actions": null,
+    "robots": null,
+    "free_body": null,
+    "reason": "Official terms and route verification pending"
+  },
+  {
+    "name": "The Hill",
+    "site": null,
+    "rss": null,
+    "api": null,
+    "terms": null,
+    "checked_on": null,
+    "routes": {
+      "rss": "HOLD",
+      "discovery": "HOLD",
+      "body": "HOLD",
+      "ai_summary": "HOLD",
+      "publication": "HOLD"
+    },
+    "github_actions": null,
+    "robots": null,
+    "free_body": null,
+    "reason": "Official terms and route verification pending"
+  },
+  {
+    "name": "Washington Examiner",
+    "site": null,
+    "rss": "https://www.washingtonexaminer.com/feed/",
+    "api": null,
+    "terms": null,
+    "checked_on": null,
+    "routes": {
+      "rss": "HOLD",
+      "discovery": "HOLD",
+      "body": "HOLD",
+      "ai_summary": "HOLD",
+      "publication": "HOLD"
+    },
+    "github_actions": null,
+    "robots": null,
+    "free_body": null,
+    "reason": "Official terms and route verification pending"
+  },
+  {
+    "name": "Newsmax",
+    "site": null,
+    "rss": "https://www.newsmax.com/rss/Newsmax-Headline-News/20/",
+    "api": null,
+    "terms": null,
+    "checked_on": null,
+    "routes": {
+      "rss": "HOLD",
+      "discovery": "HOLD",
+      "body": "HOLD",
+      "ai_summary": "HOLD",
+      "publication": "HOLD"
+    },
+    "github_actions": null,
+    "robots": null,
+    "free_body": null,
+    "reason": "Official terms and route verification pending"
+  },
+  {
+    "name": "Breitbart",
+    "site": null,
+    "rss": "https://www.breitbart.com/feed/",
+    "api": null,
+    "terms": null,
+    "checked_on": null,
+    "routes": {
+      "rss": "HOLD",
+      "discovery": "HOLD",
+      "body": "HOLD",
+      "ai_summary": "HOLD",
+      "publication": "HOLD"
+    },
+    "github_actions": null,
+    "robots": null,
+    "free_body": null,
+    "reason": "Official terms and route verification pending"
+  },
+  {
+    "name": "New York Post",
+    "site": null,
+    "rss": "https://nypost.com/feed/",
+    "api": null,
+    "terms": null,
+    "checked_on": null,
+    "routes": {
+      "rss": "HOLD",
+      "discovery": "HOLD",
+      "body": "HOLD",
+      "ai_summary": "HOLD",
+      "publication": "HOLD"
+    },
+    "github_actions": null,
+    "robots": null,
+    "free_body": null,
+    "reason": "Official terms and route verification pending"
+  },
+  {
+    "name": "The Daily Wire",
+    "site": null,
+    "rss": "https://www.dailywire.com/feeds/rss.xml",
+    "api": null,
+    "terms": null,
+    "checked_on": null,
+    "routes": {
+      "rss": "HOLD",
+      "discovery": "HOLD",
+      "body": "HOLD",
+      "ai_summary": "HOLD",
+      "publication": "HOLD"
+    },
+    "github_actions": null,
+    "robots": null,
+    "free_body": null,
+    "reason": "Official terms and route verification pending"
+  },
+  {
+    "name": "The Federalist",
+    "site": null,
+    "rss": "https://thefederalist.com/feed/",
+    "api": null,
+    "terms": null,
+    "checked_on": null,
+    "routes": {
+      "rss": "HOLD",
+      "discovery": "HOLD",
+      "body": "HOLD",
+      "ai_summary": "HOLD",
+      "publication": "HOLD"
+    },
+    "github_actions": null,
+    "robots": null,
+    "free_body": null,
+    "reason": "Official terms and route verification pending"
+  },
+  {
+    "name": "TheBlaze",
+    "site": null,
+    "rss": "https://www.theblaze.com/feeds/feed.rss",
+    "api": null,
+    "terms": null,
+    "checked_on": null,
+    "routes": {
+      "rss": "HOLD",
+      "discovery": "HOLD",
+      "body": "HOLD",
+      "ai_summary": "HOLD",
+      "publication": "HOLD"
+    },
+    "github_actions": null,
+    "robots": null,
+    "free_body": null,
+    "reason": "Official terms and route verification pending"
+  },
+  {
+    "name": "Bloomberg",
+    "site": null,
+    "rss": null,
+    "api": null,
+    "terms": null,
+    "checked_on": null,
+    "routes": {
+      "rss": "HOLD",
+      "discovery": "HOLD",
+      "body": "HOLD",
+      "ai_summary": "HOLD",
+      "publication": "HOLD"
+    },
+    "github_actions": null,
+    "robots": null,
+    "free_body": null,
+    "reason": "Official terms and route verification pending"
+  },
+  {
+    "name": "CNBC",
+    "site": null,
+    "rss": null,
+    "api": null,
+    "terms": null,
+    "checked_on": null,
+    "routes": {
+      "rss": "HOLD",
+      "discovery": "HOLD",
+      "body": "HOLD",
+      "ai_summary": "HOLD",
+      "publication": "HOLD"
+    },
+    "github_actions": null,
+    "robots": null,
+    "free_body": null,
+    "reason": "Official terms and route verification pending"
+  },
+  {
+    "name": "Wall Street Journal",
+    "site": null,
+    "rss": null,
+    "api": null,
+    "terms": null,
+    "checked_on": null,
+    "routes": {
+      "rss": "HOLD",
+      "discovery": "HOLD",
+      "body": "HOLD",
+      "ai_summary": "HOLD",
+      "publication": "HOLD"
+    },
+    "github_actions": null,
+    "robots": null,
+    "free_body": null,
+    "reason": "Official terms and route verification pending"
+  },
+  {
+    "name": "Yahoo Finance",
+    "site": null,
+    "rss": null,
+    "api": null,
+    "terms": null,
+    "checked_on": null,
+    "routes": {
+      "rss": "HOLD",
+      "discovery": "HOLD",
+      "body": "HOLD",
+      "ai_summary": "HOLD",
+      "publication": "HOLD"
+    },
+    "github_actions": null,
+    "robots": null,
+    "free_body": null,
+    "reason": "Official terms and route verification pending"
+  },
+  {
+    "name": "MarketWatch",
+    "site": null,
+    "rss": null,
+    "api": null,
+    "terms": null,
+    "checked_on": null,
+    "routes": {
+      "rss": "HOLD",
+      "discovery": "HOLD",
+      "body": "HOLD",
+      "ai_summary": "HOLD",
+      "publication": "HOLD"
+    },
+    "github_actions": null,
+    "robots": null,
+    "free_body": null,
+    "reason": "Official terms and route verification pending"
+  },
+  {
+    "name": "Financial Times",
+    "site": null,
+    "rss": null,
+    "api": null,
+    "terms": null,
+    "checked_on": null,
+    "routes": {
+      "rss": "HOLD",
+      "discovery": "HOLD",
+      "body": "HOLD",
+      "ai_summary": "HOLD",
+      "publication": "HOLD"
+    },
+    "github_actions": null,
+    "robots": null,
+    "free_body": null,
+    "reason": "Official terms and route verification pending"
+  },
+  {
+    "name": "Forbes",
+    "site": null,
+    "rss": null,
+    "api": null,
+    "terms": null,
+    "checked_on": null,
+    "routes": {
+      "rss": "HOLD",
+      "discovery": "HOLD",
+      "body": "HOLD",
+      "ai_summary": "HOLD",
+      "publication": "HOLD"
+    },
+    "github_actions": null,
+    "robots": null,
+    "free_body": null,
+    "reason": "Official terms and route verification pending"
+  },
+  {
+    "name": "Fortune",
+    "site": null,
+    "rss": null,
+    "api": null,
+    "terms": null,
+    "checked_on": null,
+    "routes": {
+      "rss": "HOLD",
+      "discovery": "HOLD",
+      "body": "HOLD",
+      "ai_summary": "HOLD",
+      "publication": "HOLD"
+    },
+    "github_actions": null,
+    "robots": null,
+    "free_body": null,
+    "reason": "Official terms and route verification pending"
+  },
+  {
+    "name": "Business Insider",
+    "site": null,
+    "rss": null,
+    "api": null,
+    "terms": null,
+    "checked_on": null,
+    "routes": {
+      "rss": "HOLD",
+      "discovery": "HOLD",
+      "body": "HOLD",
+      "ai_summary": "HOLD",
+      "publication": "HOLD"
+    },
+    "github_actions": null,
+    "robots": null,
+    "free_body": null,
+    "reason": "Official terms and route verification pending"
+  },
+  {
+    "name": "The Economist",
+    "site": null,
+    "rss": null,
+    "api": null,
+    "terms": null,
+    "checked_on": null,
+    "routes": {
+      "rss": "HOLD",
+      "discovery": "HOLD",
+      "body": "HOLD",
+      "ai_summary": "HOLD",
+      "publication": "HOLD"
+    },
+    "github_actions": null,
+    "robots": null,
+    "free_body": null,
+    "reason": "Official terms and route verification pending"
+  },
+  {
+    "name": "Barron's",
+    "site": null,
+    "rss": null,
+    "api": null,
+    "terms": null,
+    "checked_on": null,
+    "routes": {
+      "rss": "HOLD",
+      "discovery": "HOLD",
+      "body": "HOLD",
+      "ai_summary": "HOLD",
+      "publication": "HOLD"
+    },
+    "github_actions": null,
+    "robots": null,
+    "free_body": null,
+    "reason": "Official terms and route verification pending"
+  },
+  {
+    "name": "Investing.com",
+    "site": null,
+    "rss": null,
+    "api": null,
+    "terms": null,
+    "checked_on": null,
+    "routes": {
+      "rss": "HOLD",
+      "discovery": "HOLD",
+      "body": "HOLD",
+      "ai_summary": "HOLD",
+      "publication": "HOLD"
+    },
+    "github_actions": null,
+    "robots": null,
+    "free_body": null,
+    "reason": "Official terms and route verification pending"
+  },
+  {
+    "name": "The Texas Tribune",
+    "site": null,
+    "rss": null,
+    "api": null,
+    "terms": null,
+    "checked_on": null,
+    "routes": {
+      "rss": "HOLD",
+      "discovery": "HOLD",
+      "body": "HOLD",
+      "ai_summary": "HOLD",
+      "publication": "HOLD"
+    },
+    "github_actions": null,
+    "robots": null,
+    "free_body": null,
+    "reason": "Official terms and route verification pending"
+  },
+  {
+    "name": "Stateline",
+    "site": null,
+    "rss": null,
+    "api": null,
+    "terms": null,
+    "checked_on": null,
+    "routes": {
+      "rss": "HOLD",
+      "discovery": "HOLD",
+      "body": "HOLD",
+      "ai_summary": "HOLD",
+      "publication": "HOLD"
+    },
+    "github_actions": null,
+    "robots": null,
+    "free_body": null,
+    "reason": "Official terms and route verification pending"
+  },
+  {
+    "name": "ProPublica",
+    "site": null,
+    "rss": null,
+    "api": null,
+    "terms": null,
+    "checked_on": null,
+    "routes": {
+      "rss": "HOLD",
+      "discovery": "HOLD",
+      "body": "HOLD",
+      "ai_summary": "HOLD",
+      "publication": "HOLD"
+    },
+    "github_actions": null,
+    "robots": null,
+    "free_body": null,
+    "reason": "Official terms and route verification pending"
+  },
+  {
+    "name": "CalMatters",
+    "site": null,
+    "rss": null,
+    "api": null,
+    "terms": null,
+    "checked_on": null,
+    "routes": {
+      "rss": "HOLD",
+      "discovery": "HOLD",
+      "body": "HOLD",
+      "ai_summary": "HOLD",
+      "publication": "HOLD"
+    },
+    "github_actions": null,
+    "robots": null,
+    "free_body": null,
+    "reason": "Official terms and route verification pending"
+  },
+  {
+    "name": "The Conversation",
+    "site": null,
+    "rss": null,
+    "api": null,
+    "terms": null,
+    "checked_on": null,
+    "routes": {
+      "rss": "HOLD",
+      "discovery": "HOLD",
+      "body": "HOLD",
+      "ai_summary": "HOLD",
+      "publication": "HOLD"
+    },
+    "github_actions": null,
+    "robots": null,
+    "free_body": null,
+    "reason": "Official terms and route verification pending"
+  },
+  {
+    "name": "360info",
+    "site": null,
+    "rss": null,
+    "api": null,
+    "terms": null,
+    "checked_on": null,
+    "routes": {
+      "rss": "HOLD",
+      "discovery": "HOLD",
+      "body": "HOLD",
+      "ai_summary": "HOLD",
+      "publication": "HOLD"
+    },
+    "github_actions": null,
+    "robots": null,
+    "free_body": null,
+    "reason": "Official terms and route verification pending"
+  },
+  {
+    "name": "Global Voices",
+    "site": null,
+    "rss": null,
+    "api": null,
+    "terms": null,
+    "checked_on": null,
+    "routes": {
+      "rss": "HOLD",
+      "discovery": "HOLD",
+      "body": "HOLD",
+      "ai_summary": "HOLD",
+      "publication": "HOLD"
+    },
+    "github_actions": null,
+    "robots": null,
+    "free_body": null,
+    "reason": "Official terms and route verification pending"
+  },
+  {
+    "name": "Axios",
+    "site": null,
+    "rss": null,
+    "api": null,
+    "terms": null,
+    "checked_on": null,
+    "routes": {
+      "rss": "HOLD",
+      "discovery": "HOLD",
+      "body": "HOLD",
+      "ai_summary": "HOLD",
+      "publication": "HOLD"
+    },
+    "github_actions": null,
+    "robots": null,
+    "free_body": null,
+    "reason": "Official terms and route verification pending"
+  },
+  {
+    "name": "MIT News",
+    "site": null,
+    "rss": null,
+    "api": null,
+    "terms": null,
+    "checked_on": null,
+    "routes": {
+      "rss": "HOLD",
+      "discovery": "HOLD",
+      "body": "HOLD",
+      "ai_summary": "HOLD",
+      "publication": "HOLD"
+    },
+    "github_actions": null,
+    "robots": null,
+    "free_body": null,
+    "reason": "Official terms and route verification pending"
+  },
+  {
+    "name": "NASA News",
+    "site": null,
+    "rss": null,
+    "api": null,
+    "terms": null,
+    "checked_on": null,
+    "routes": {
+      "rss": "HOLD",
+      "discovery": "HOLD",
+      "body": "HOLD",
+      "ai_summary": "HOLD",
+      "publication": "HOLD"
+    },
+    "github_actions": null,
+    "robots": null,
+    "free_body": null,
+    "reason": "Official terms and route verification pending"
+  },
+  {
+    "name": "PLOS",
+    "site": null,
+    "rss": null,
+    "api": null,
+    "terms": null,
+    "checked_on": null,
+    "routes": {
+      "rss": "HOLD",
+      "discovery": "HOLD",
+      "body": "HOLD",
+      "ai_summary": "HOLD",
+      "publication": "HOLD"
+    },
+    "github_actions": null,
+    "robots": null,
+    "free_body": null,
+    "reason": "Official terms and route verification pending"
+  },
+  {
+    "name": "Grist",
+    "site": null,
+    "rss": null,
+    "api": null,
+    "terms": null,
+    "checked_on": null,
+    "routes": {
+      "rss": "HOLD",
+      "discovery": "HOLD",
+      "body": "HOLD",
+      "ai_summary": "HOLD",
+      "publication": "HOLD"
+    },
+    "github_actions": null,
+    "robots": null,
+    "free_body": null,
+    "reason": "Official terms and route verification pending"
+  },
+  {
+    "name": "Inside Climate News",
+    "site": null,
+    "rss": null,
+    "api": null,
+    "terms": null,
+    "checked_on": null,
+    "routes": {
+      "rss": "HOLD",
+      "discovery": "HOLD",
+      "body": "HOLD",
+      "ai_summary": "HOLD",
+      "publication": "HOLD"
+    },
+    "github_actions": null,
+    "robots": null,
+    "free_body": null,
+    "reason": "Official terms and route verification pending"
+  },
+  {
+    "name": "Mongabay",
+    "site": null,
+    "rss": null,
+    "api": null,
+    "terms": null,
+    "checked_on": null,
+    "routes": {
+      "rss": "HOLD",
+      "discovery": "HOLD",
+      "body": "HOLD",
+      "ai_summary": "HOLD",
+      "publication": "HOLD"
+    },
+    "github_actions": null,
+    "robots": null,
+    "free_body": null,
+    "reason": "Official terms and route verification pending"
+  },
+  {
+    "name": "The Markup",
+    "site": null,
+    "rss": null,
+    "api": null,
+    "terms": null,
+    "checked_on": null,
+    "routes": {
+      "rss": "HOLD",
+      "discovery": "HOLD",
+      "body": "HOLD",
+      "ai_summary": "HOLD",
+      "publication": "HOLD"
+    },
+    "github_actions": null,
+    "robots": null,
+    "free_body": null,
+    "reason": "Official terms and route verification pending"
+  },
+  {
+    "name": "Rest of World",
+    "site": null,
+    "rss": null,
+    "api": null,
+    "terms": null,
+    "checked_on": null,
+    "routes": {
+      "rss": "HOLD",
+      "discovery": "HOLD",
+      "body": "HOLD",
+      "ai_summary": "HOLD",
+      "publication": "HOLD"
+    },
+    "github_actions": null,
+    "robots": null,
+    "free_body": null,
+    "reason": "Official terms and route verification pending"
+  }
+]

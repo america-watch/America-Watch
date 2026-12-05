@@ -1,0 +1,10 @@
+{
+  "max_subjects": 5,
+  "weights": {
+    "trend": 40,
+    "specificity": 25,
+    "japan_relevance": 20,
+    "freshness": 10,
+    "diversity": 5
+  }
+}
