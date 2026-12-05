@@ -1,0 +1,68 @@
+[
+  {
+    "name": "CDC EID",
+    "feed": "https://wwwnc.cdc.gov/eid/rss/upcoming.xml",
+    "category": "健康・公衆衛生",
+    "mode": "collect"
+  },
+  {
+    "name": "FDA Press Releases",
+    "feed": "https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/press-releases/rss.xml",
+    "category": "健康・公衆衛生",
+    "mode": "collect"
+  },
+  {
+    "name": "FDA Food Safety Recalls",
+    "feed": "https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/food-safety-recalls/rss.xml",
+    "category": "健康・公衆衛生",
+    "mode": "collect"
+  },
+  {
+    "name": "Census Economic Indicators",
+    "feed": "https://www.census.gov/economic-indicators/indicator.xml",
+    "category": "経済・金融・生活",
+    "mode": "collect"
+  },
+  {
+    "name": "EIA Today in Energy",
+    "feed": "https://www.eia.gov/rss/todayinenergy.xml",
+    "category": "経済・金融・生活",
+    "mode": "collect"
+  },
+  {
+    "name": "CFPB",
+    "feed": "https://www.consumerfinance.gov/about-us/newsroom/feed/",
+    "category": "経済・金融・生活",
+    "mode": "collect"
+  },
+  {
+    "name": "FTC",
+    "feed": "https://www.ftc.gov/feeds/press-release.xml",
+    "category": "政治・選挙・司法",
+    "mode": "collect"
+  },
+  {
+    "name": "GAO",
+    "feed": "https://www.gao.gov/rss/reports.xml",
+    "category": "政治・選挙・司法",
+    "mode": "collect"
+  },
+  {
+    "name": "NASA News",
+    "feed": "https://www.nasa.gov/news-release/feed/",
+    "category": "AI・技術",
+    "mode": "collect"
+  },
+  {
+    "name": "NASA JPL",
+    "feed": "https://www.jpl.nasa.gov/feeds/news/",
+    "category": "AI・技術",
+    "mode": "collect"
+  },
+  {
+    "name": "NIST",
+    "feed": "https://www.nist.gov/news-events/news/rss.xml",
+    "category": "AI・技術",
+    "mode": "collect"
+  }
+]

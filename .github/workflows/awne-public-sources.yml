@@ -1,0 +1,20 @@
+name: AWNE public-source rehearsal
+on:
+  push:
+    branches: [awne/trend-first]
+    paths: [awne/collector.py, awne/public-sources.json, .github/workflows/awne-public-sources.yml]
+permissions:
+  contents: read
+jobs:
+  collect:
+    if: github.ref == 'refs/heads/awne/trend-first'
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - run: python3 -m unittest discover -s awne -q
+      - run: |
+          python3 -m awne.collector collect "$RUNNER_TEMP/public-sources.json" . --additional-sources awne/public-sources.json
+          jq -c '[.candidates[].source] | group_by(.) | map({source: .[0], count: length})' "$RUNNER_TEMP/public-sources.json"

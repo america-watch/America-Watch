@@ -4,11 +4,11 @@ from datetime import date, datetime, time, timedelta, timezone
 from email.utils import parsedate_to_datetime
 from html.parser import HTMLParser
 from http.client import HTTPException
+import argparse
 import json
 from pathlib import Path
 import re
 import re
-import sys
 from urllib.error import HTTPError, URLError
 from urllib.parse import parse_qsl, urlencode, urljoin, urlsplit, urlunsplit
 from urllib.request import HTTPRedirectHandler, Request, build_opener
@@ -277,5 +277,11 @@ def collect(action, path, site=None, *, additional_sources=()):
 
 
 if __name__ == "__main__":
-    action, output, *inputs = sys.argv[1:]
-    collect(action, Path(output), Path(inputs[0]) if inputs else None)
+    parser = argparse.ArgumentParser()
+    parser.add_argument("action", choices=("collect", "probe"))
+    parser.add_argument("output", type=Path)
+    parser.add_argument("site", type=Path, nargs="?")
+    parser.add_argument("--additional-sources", type=Path)
+    args = parser.parse_args()
+    additional = json.loads(args.additional_sources.read_text()) if args.additional_sources else ()
+    collect(args.action, args.output, args.site, additional_sources=additional)
