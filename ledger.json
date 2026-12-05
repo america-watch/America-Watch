@@ -58,6 +58,36 @@
       "sent_attempt": 1796421975,
       "created_by_awpe": true,
       "buffer_id": "6b133959e6d8f4e4b9b45778"
+    },
+    "news/2026-12-05-kenya-ghost-student-aid-fraud.html": {
+      "row": {
+        "date": "2026-12-05",
+        "category": "政治・選挙・司法",
+        "path": "news/2026-12-05-kenya-ghost-student-aid-fraud.html",
+        "title": "米学生支援金の不正受給疑惑、ケニアで5人逮捕　米当局と共同捜査",
+        "summary": "米司法省は12月4日、米国の学生支援制度を悪用して約180万ドルを不正取得した疑いのあるネットワークを対象に、ケニア当局が5人を逮捕したと発表した。"
+      },
+      "story": "kenya-ghost-student-aid-fraud",
+      "sha256": "29b9816d6fc4a7669833fdb3747fbb03172a412c5100d36129818d2afc924e37",
+      "text": "米学生支援金の不正受給疑惑、ケニアで5人逮捕　米当局と共同捜査\n\n詳細・出典はこちら👇\nhttps://america-watch.github.io/America-Watch/news/2026-12-05-kenya-ghost-student-aid-fraud.html",
+      "status": "staged",
+      "updated": 1796445434,
+      "next_check": 0
+    },
+    "news/2026-12-05-school-meal-reform-proposal.html": {
+      "row": {
+        "date": "2026-12-05",
+        "category": "健康・公衆衛生",
+        "path": "news/2026-12-05-school-meal-reform-proposal.html",
+        "title": "米学校給食の改革案、揚げ物を禁止し全粒穀物を段階的に拡大",
+        "summary": "米農務省と保健福祉省が学校給食の新たな規則案を公表した。The Daily Wireの解説によると、揚げ物や一部添加物を制限し、たんぱく質を重視する内容で、まだ最終決定ではない。"
+      },
+      "story": "school-meal-reform-proposal",
+      "sha256": "a38d13742d05e696c934d69c9794f8e8efdbf2b248ad048764a8dd09581eeb4e",
+      "text": "米学校給食の改革案、揚げ物を禁止し全粒穀物を段階的に拡大\n\n詳細・出典はこちら👇\nhttps://america-watch.github.io/America-Watch/news/2026-12-05-school-meal-reform-proposal.html",
+      "status": "staged",
+      "updated": 1796445434,
+      "next_check": 0
     }
   },
   "requests": [
