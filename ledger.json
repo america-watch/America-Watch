@@ -90,10 +90,12 @@
       "story": "school-meal-reform-proposal",
       "sha256": "a38d13742d05e696c934d69c9794f8e8efdbf2b248ad048764a8dd09581eeb4e",
       "text": "米学校給食の改革案、揚げ物を禁止し全粒穀物を段階的に拡大\n\n詳細・出典はこちら👇\nhttps://america-watch.github.io/America-Watch/news/2026-12-05-school-meal-reform-proposal.html",
-      "status": "published",
-      "updated": 1796445440,
-      "next_check": 1796446340,
-      "reason": "public_bytes_differ"
+      "status": "in_flight",
+      "updated": 1796445497,
+      "next_check": 1796445497,
+      "reason": null,
+      "first_attempt": 1796445497,
+      "sent_attempt": 1796445497
     }
   },
   "requests": [
@@ -110,7 +112,8 @@
     1796338396,
     1796341119,
     1796421975,
-    1796445491
+    1796445491,
+    1796445497
   ],
   "queue_errors": {},
   "policies": {
