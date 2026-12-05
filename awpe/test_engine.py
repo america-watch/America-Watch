@@ -95,7 +95,7 @@ class EngineTest(unittest.TestCase):
         self.assertEqual(self.ledger.data["articles"][PATH]["status"], "sent")
 
     def test_stock_expiry_blocks_new_sends_and_retries_at_boundary(self):
-        record = {"stock_expires_at": self.now, "status": "published"}
+        record = {"row": ROW, "stock_expires_at": self.now, "status": "published"}
         self.engine.dispatch(record)
         self.engine.dispatch(record, retry_id="expired-buffer-id")
         self.assertEqual(record["status"], "held")
