@@ -52,7 +52,7 @@ def survey_slot(now, config):
 
 
 def subject_metadata(row):
-    terms = words(row["name"])
+    terms = words(row["name"]) - {"de", "vs", "the", "and", "for", "with", "from"}
     urls = {url for url, _ in row["related"]}
     if not terms:
         terms = frozenset(
@@ -66,7 +66,8 @@ def subject_metadata(row):
 def same_event(left, right):
     common = left["terms"] & right["terms"]
     return bool(left["urls"] & right["urls"] or common and (
-        left["terms"] == right["terms"]
+        len(common) >= 2 and (common == left["terms"] or common == right["terms"])
+        or left["terms"] == right["terms"]
         or len(common) >= max(3, min(len(left["terms"]), len(right["terms"])) / 2)
     ))
 
