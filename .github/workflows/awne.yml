@@ -2,7 +2,7 @@ name: AWNE production
 on:
   pull_request:
     branches: [main]
-    paths: ['awne/**', '.github/workflows/awne.yml']
+    paths: ['awne/**', 'awpe/**', '.github/workflows/awne.yml', '.github/workflows/awpe.yml']
   workflow_dispatch:
   schedule:
     - cron: '7 * * * *'
@@ -20,6 +20,11 @@ jobs:
           persist-credentials: false
       - run: python3 -m unittest discover -s awne -p 'test_*.py' -v
       - run: python3 -m unittest discover -s awpe -p 'test_*.py' -v
+      - name: Check public-source candidate collection without publication
+        run: |
+          python3 -m awne.collector collect "$RUNNER_TEMP/public-sources.json" . --additional-sources awne/public-sources.json
+          jq -e '.candidates | length > 0' "$RUNNER_TEMP/public-sources.json"
+
   collect:
     if: github.ref == 'refs/heads/main' && (github.event_name == 'workflow_dispatch' || github.event.schedule == '7 * * * *')
     runs-on: ubuntu-latest

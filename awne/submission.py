@@ -4,7 +4,7 @@ import json
 from pathlib import Path
 import sys
 
-from awpe.articles import ArticleError, JST, read_submission
+from awpe.articles import ArticleError, JST, read_submission, stock_expiry
 from awpe.engine import DAILY_LIMIT, RUN_LIMIT, git, index_rows, write_json
 
 from awne.collector import published_sources, source_identity
@@ -53,6 +53,12 @@ def stage(site, queue, draft_root, ledger, config, now, *, production=False):
             ):
                 raise ArticleError("rehearsal_draft")
             draft = manifest(folder)
+            expires = stock_expiry(draft)
+            if expires is not None:
+                if now.timestamp() < expires - 8 * 3600:
+                    raise ArticleError("stock_timestamp_in_future")
+                if now.timestamp() >= expires:
+                    raise ArticleError("stock_expired")
             verified = datetime.fromisoformat(draft["verified_at"])
             if verified > now or verified < now - timedelta(days=3):
                 raise ArticleError("verification_outside_recent_window")
