@@ -3,7 +3,7 @@ import unittest
 from unittest.mock import patch
 
 from awne.collector import FetchError
-from awne.trend_first import rank, read_region, subjects, survey_slot
+from awne.trend_first import rank, read_region, read_trends24, subjects, survey_region, survey_slot
 
 
 class TrendFirstTest(unittest.TestCase):
@@ -51,3 +51,23 @@ class TrendFirstTest(unittest.TestCase):
                                              tzinfo=timezone.utc), config)
                 self.assertEqual(local.hour, hour)
                 self.assertEqual(local.astimezone(timezone.utc).hour, (hour + offset) % 24)
+
+    def test_trends24_only_reads_latest_card_and_rejects_it_when_stale(self):
+        now = datetime(2026, 12, 5, 20, tzinfo=timezone.utc)
+        body = f"""<h3 data-timestamp="{now.timestamp()}">latest</h3>
+        <ol class="trend-card__list"><li><a class="trend-link">News &amp; Policy</a></li></ol>
+        <ol class="trend-card__list"><li><a class="trend-link">Old story</a></li></ol>""".encode()
+        with patch("awne.trend_first.get", return_value=(body, "https://trends24.in/japan/")):
+            status, rows = read_trends24("JP", now)
+            self.assertEqual(status["items"], 1)
+            self.assertEqual(rows[0]["name"], "News & Policy")
+            status, rows = read_trends24("JP", now.replace(day=6))
+            self.assertEqual(status["status"], "stale_or_future_trend_card")
+            self.assertEqual(rows, [])
+
+    def test_trends24_failure_keeps_rss_fallback_and_both_statuses(self):
+        with patch("awne.trend_first.read_trends24", return_value=({"status": "failed"}, [])):
+            with patch("awne.trend_first.read_region", return_value=({"status": "ok"}, [{"geo": "US"}])):
+                statuses, rows = survey_region("US", datetime.now(timezone.utc), "trends24")
+        self.assertEqual([status["status"] for status in statuses], ["failed", "ok"])
+        self.assertEqual(rows, [{"geo": "US"}])

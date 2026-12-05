@@ -2,6 +2,7 @@
 import argparse
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, time, timedelta, timezone
+from html import unescape
 import json
 from pathlib import Path
 import re
@@ -12,6 +13,7 @@ from zoneinfo import ZoneInfo
 from awne.collector import FetchError, collect, get, normalized, reason, timestamp
 
 FEEDS = {geo: f"https://trends.google.com/trending/rss?geo={geo}" for geo in ("JP", "US")}
+TRENDS24 = {"JP": "https://trends24.in/japan/", "US": "https://trends24.in/united-states/"}
 WEIGHTS = Path(__file__).with_name("trend-first.json")
 
 
@@ -42,6 +44,44 @@ def read_region(geo, now):
         return {"url": FEEDS[geo], "status": reason(error), "items": 0}, []
 
 
+def read_trends24(geo, now):
+    url = TRENDS24[geo]
+    status = {"url": url, "items": 0}
+    try:
+        body, _ = get(url)
+        page = body.decode("utf-8")
+        card = re.search(
+            r'<h3\b[^>]*\bdata-timestamp=["\']?([0-9.]+)[^>]*>[^<]*</h3>'
+            r'(?:(?!<h3\b).)*?<ol\s+class=["\']?trend-card__list["\']?[^>]*>(.*?)</ol>',
+            page, re.S,
+        )
+        if not card:
+            raise FetchError("missing_trend_card")
+        observed = datetime.fromtimestamp(float(card[1]), timezone.utc)
+        if not now - timedelta(hours=3) <= observed <= now:
+            raise FetchError("stale_or_future_trend_card")
+        names = re.findall(r'<a\b[^>]*\bclass=["\']?trend-link["\']?[^>]*>([^<]+)</a>', card[2])
+        rows = [{"name": unescape(name).strip(), "geo": geo, "traffic": None,
+                 "position": index, "related": []}
+                for index, name in enumerate(names, 1) if name.strip()]
+        if not rows:
+            raise FetchError("empty_trend_card")
+        return status | {"status": "ok", "items": len(rows), "observed_at": observed.isoformat()}, rows
+    except (FetchError, OSError, ValueError, OverflowError) as error:
+        return status | {"status": reason(error)}, []
+
+
+def survey_region(geo, now, provider):
+    if provider == "trends24":
+        lookup, rows = read_trends24(geo, now)
+        if rows:
+            return [lookup], rows
+        fallback, rows = read_region(geo, now)
+        return [lookup, fallback], rows
+    status, rows = read_region(geo, now)
+    return [status], rows
+
+
 def survey_slot(now, config):
     zone = ZoneInfo(config["survey_timezone"])
     local = now.astimezone(zone)
@@ -60,7 +100,7 @@ def subject_metadata(row):
             if term.isalpha() and len(term) >= 4 and term not in {"with", "from", "that", "news"}
         )
     return {"name": row["name"], "regions": [row["geo"]], "terms": set(terms),
-            "urls": urls, "traffic": row["traffic"]}
+            "urls": urls, "traffic": row["traffic"], "position": row.get("position")}
 
 
 def same_event(left, right):
@@ -73,7 +113,7 @@ def same_event(left, right):
 
 
 def subjects(rows, config):
-    ranked = sorted(rows, key=lambda row: row["traffic"], reverse=True)
+    ranked = sorted(rows, key=lambda row: -row["position"] if "position" in row else row["traffic"], reverse=True)
     japan = [subject_metadata(row) for row in ranked if row["geo"] == "JP"][:config["jp_limit"]]
     united_states = [subject_metadata(row) for row in ranked if row["geo"] == "US"][:config["us_limit"]]
     unique = []
@@ -86,7 +126,7 @@ def subjects(rows, config):
             duplicate["urls"].update(subject["urls"])
     for subject in unique:
         match = next((row for row in japan if same_event(subject, row)), None)
-        subject["reason"] = "US search traffic"
+        subject["reason"] = "US source ranking"
         if match:
             subject["regions"].append("JP")
             subject["terms"].update(match["terms"])
@@ -111,12 +151,12 @@ def rank(candidates, selected, config, now):
 
 def snapshot(now, config):
     with ThreadPoolExecutor(max_workers=2) as pool:
-        results = list(pool.map(lambda geo: read_region(geo, now), FEEDS))
+        results = list(pool.map(lambda geo: survey_region(geo, now, config["trend_provider"]), FEEDS))
     selected = subjects([row for _, rows in results for row in rows], config)
     return {
         "survey_slot": survey_slot(now, config).isoformat(),
         "surveyed_at": now.isoformat(),
-        "trend_sources": [status for status, _ in results],
+        "trend_sources": [status for statuses, _ in results for status in statuses],
         "subjects": [{**subject, "terms": sorted(subject["terms"]), "urls": sorted(subject["urls"])}
                      for subject in selected],
     }
