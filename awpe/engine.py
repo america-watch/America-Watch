@@ -1,5 +1,5 @@
 """AWPE scheduled runner. Git pushes are the durable transaction boundaries."""
-from datetime import date, datetime
+from datetime import date, datetime, timedelta
 from http.client import HTTPException
 import json
 import os
@@ -21,6 +21,7 @@ PAGES_RETRY_DELAYS = (15, 30, 45, 60)
 DAILY_LIMIT = 12
 DELIVERY_HOURS_JST = {7, 10, 12, 17, 20, 22}
 DELIVERY_GRACE_MINUTES = 20
+STOCK_TARGET = 4
 DELIVERY_CRON = "0 1,3,8,11,13,22 * * *"
 VERSION = 1
 TRACKED = {"in_flight", "unknown", "accepted"}
@@ -214,6 +215,28 @@ class Engine:
         start = int(local.replace(minute=0, second=0, microsecond=0).timestamp())
         return sum(start <= when <= now for when in self.data["attempts"]) < RUN_LIMIT
 
+    def stock_report(self, now):
+        local = datetime.fromtimestamp(now, JST)
+        starts = [local.replace(hour=hour, minute=0, second=0, microsecond=0) + timedelta(days=day)
+                  for day in (0, 1) for hour in sorted(DELIVERY_HOURS_JST)]
+        slot = next(int(start.timestamp()) for start in starts
+                    if start + timedelta(minutes=DELIVERY_GRACE_MINUTES) > local
+                    and sum(int(start.timestamp()) <= when <= now for when in self.data["attempts"]) < RUN_LIMIT)
+        eligible_at = max(now, slot)
+        ready = sorted(path for path, record in self.data["articles"].items()
+                       if record["status"] == "published" and record.get("public_verified_at") is not None
+                       and record["next_check"] <= eligible_at
+                       and record.get("stock_expires_at", 0) > eligible_at)
+        return {"checked_at": now, "slot_starts_at": slot, "ready_paths": ready,
+                "ready_count": len(ready), "shortfall": max(0, RUN_LIMIT - len(ready)),
+                "target_gap": max(0, STOCK_TARGET - len(ready))}
+
+    def save_stock_report(self):
+        report = self.stock_report(self.now())
+        self.data["stock"] = report
+        self.ledger.save()
+        alert(f"Next delivery window: {report['ready_count']} ready; {report['shortfall']} short of two", "notice")
+
     def expiry_ok(self):
         expiry = date.fromisoformat(self.config["key_expires"])
         days = (expiry - jst_date(self.now())).days
@@ -317,6 +340,8 @@ class Engine:
     def verified(self, record, *, record_failure=True):
         try:
             if verify_public(self.root, self.config, record):
+                if self.config.get("scheduled_delivery_enabled") is True and record["status"] == "published":
+                    record["public_verified_at"] = self.now()
                 return True
             reason = "public_bytes_differ"
         except ArticleError as error:
@@ -326,6 +351,7 @@ class Engine:
             reason = f"public_http_{error.code}"
         except (URLError, OSError, HTTPException):
             reason = "public_transport"
+        record.pop("public_verified_at", None)
         if record_failure:
             self.record(record, record["status"], reason, 900)
         return False
@@ -433,6 +459,13 @@ class Engine:
     def run(self):
         if not self.expiry_ok():
             return
+        try:
+            self.process_queue()
+        finally:
+            if self.config.get("scheduled_delivery_enabled") is True:
+                self.save_stock_report()
+
+    def process_queue(self):
         now = self.now()
         records = self.data["articles"]
         for record in records.values():
@@ -445,7 +478,16 @@ class Engine:
         due.sort(key=lambda path: (records[path]["status"] not in TRACKED, records[path]["updated"], path))
         paths = due[:RUN_LIMIT]
         room = max(0, min(RUN_LIMIT - len(paths), self.daily_remaining()))
-        paths.extend(self.admissions(room))
+        if self.config.get("scheduled_delivery_enabled") is True:
+            # Waiting-for-Pages records must not consume the whole preparation batch.
+            tracked = [path for path in due if records[path]["status"] in TRACKED][:RUN_LIMIT]
+            published = [path for path in due if records[path]["status"] == "published"][:STOCK_TARGET]
+            staged = [path for path in due if records[path]["status"] == "staged"][:RUN_LIMIT]
+            gap = self.stock_report(now)["target_gap"]
+            staged.extend(self.admissions(max(0, min(RUN_LIMIT - len(staged), gap))))
+            paths = tracked + published + staged
+        else:
+            paths.extend(self.admissions(room))
         self.publish(paths)
         ready = []
         waiting_on_pages = []

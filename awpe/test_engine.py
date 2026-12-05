@@ -110,6 +110,24 @@ class EngineTest(unittest.TestCase):
         self.engine.buffer.send.assert_called_once()
         self.assertEqual(self.ledger.data["articles"][PATH]["status"], "sent")
 
+    def test_stock_only_counts_verified_articles_that_survive_next_slot(self):
+        self.now = int(datetime(2026, 12, 4, 11, 0, tzinfo=JST).timestamp())
+        slot = self.now + 3600
+        fresh = {"status": "published", "public_verified_at": self.now,
+                 "stock_expires_at": slot + 60, "next_check": self.now}
+        self.ledger.data["articles"].update({
+            "ready": fresh,
+            "waiting": fresh | {"public_verified_at": None},
+            "expired_at_slot": fresh | {"stock_expires_at": slot},
+            "already_sent": fresh | {"status": "sent"},
+            "retry_after_slot": fresh | {"next_check": slot + 100},
+        })
+        stock = self.engine.stock_report(self.now)
+        self.assertEqual(stock["slot_starts_at"], slot)
+        self.assertEqual(stock["ready_paths"], ["ready"])
+        self.assertEqual(stock["shortfall"], 1)
+        self.assertEqual(stock["target_gap"], 3)
+
     def test_slot_window_and_cap_persist_across_restarts(self):
         self.engine.config = CONFIG | {"scheduled_delivery_enabled": True}
         start = int(datetime(2026, 12, 4, 7, 0, tzinfo=JST).timestamp())
