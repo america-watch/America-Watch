@@ -124,7 +124,7 @@ def snapshot(now, config):
 
 def run(path, survey, config, now):
     selected = survey["subjects"]
-    collect("collect", path, Path.cwd())
+    collect("collect", path, Path.cwd(), additional_sources=config["additional_sources"])
     report = json.loads(path.read_text())
     report.update(survey)
     report["mode"] = "trend_first" if selected else "existing_collection_fallback"

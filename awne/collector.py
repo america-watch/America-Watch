@@ -250,11 +250,11 @@ def consolidate(items, now):
     return sorted(unique.values(), key=lambda item: (item["published_at"], item["url"]), reverse=True)
 
 
-def collect(action, path, site=None):
+def collect(action, path, site=None, *, additional_sources=()):
     if action not in {"probe", "collect"}:
         raise SystemExit("expected probe or collect")
     now = datetime.now(timezone.utc)
-    sources = json.loads(Path("awne/sources.json").read_text())
+    sources = json.loads(Path("awne/sources.json").read_text()) + list(additional_sources)
     with ThreadPoolExecutor(max_workers=5) as pool:
         results = list(pool.map(lambda source: inspect(source, now, action == "probe"), sources))
     all_items = [item for _, items in results for item in items]

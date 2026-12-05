@@ -799,14 +799,14 @@
   },
   {
     "name": "MIT News",
-    "site": null,
-    "rss": null,
+    "site": "https://news.mit.edu/",
+    "rss": "https://news.mit.edu/rss/feed",
     "api": null,
-    "terms": null,
-    "checked_on": null,
+    "terms": "https://news.mit.edu/terms-of-use",
+    "checked_on": "2026-12-05",
     "routes": {
-      "rss": "HOLD",
-      "discovery": "HOLD",
+      "rss": "CONDITIONAL GO",
+      "discovery": "CONDITIONAL GO",
       "body": "HOLD",
       "ai_summary": "HOLD",
       "publication": "HOLD"
@@ -814,18 +814,18 @@
     "github_actions": null,
     "robots": null,
     "free_body": null,
-    "reason": "Official terms and route verification pending"
+    "reason": "Official RSS metadata discovery tested. Article-body automation and publication remain on hold."
   },
   {
     "name": "NASA News",
-    "site": null,
-    "rss": null,
+    "site": "https://www.nasa.gov/",
+    "rss": "https://www.nasa.gov/news-release/feed/",
     "api": null,
-    "terms": null,
-    "checked_on": null,
+    "terms": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "checked_on": "2026-12-05",
     "routes": {
-      "rss": "HOLD",
-      "discovery": "HOLD",
+      "rss": "CONDITIONAL GO",
+      "discovery": "CONDITIONAL GO",
       "body": "HOLD",
       "ai_summary": "HOLD",
       "publication": "HOLD"
@@ -833,7 +833,7 @@
     "github_actions": null,
     "robots": null,
     "free_body": null,
-    "reason": "Official terms and route verification pending"
+    "reason": "Official RSS metadata discovery tested. Article-body automation and publication remain on hold."
   },
   {
     "name": "PLOS",
