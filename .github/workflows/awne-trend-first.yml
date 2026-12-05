@@ -1,8 +1,5 @@
 name: AWNE Trend First rehearsal
 on:
-  push:
-    branches: [awne/trend-first]
-    paths: ['awne/**', '.github/workflows/awne-trend-first.yml']
   workflow_dispatch:
 permissions:
   contents: read
