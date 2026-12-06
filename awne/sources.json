@@ -1,46 +1,5 @@
 [
   {
-    "name": "Breitbart",
-    "feed": "https://www.breitbart.com/feed/",
-    "policy": "https://www.breitbart.com/policy-information/",
-    "mode": "policy-hold"
-  },
-  {
-    "name": "New York Post",
-    "feed": "https://nypost.com/feed/",
-    "policy": "https://nypost.com/terms/",
-    "mode": "policy-hold"
-  },
-  {
-    "name": "The Daily Wire",
-    "feed": "https://www.dailywire.com/feeds/rss.xml",
-    "home": "https://www.dailywire.com/",
-    "mode": "probe"
-  },
-  {
-    "name": "Newsmax",
-    "feed": "https://www.newsmax.com/rss/Newsmax-Headline-News/20/",
-    "policy": "https://www.newsmax.com/rss/",
-    "mode": "policy-hold"
-  },
-  {
-    "name": "The Federalist",
-    "feed": "https://thefederalist.com/feed/",
-    "mode": "probe"
-  },
-  {
-    "name": "TheBlaze",
-    "feed": "https://www.theblaze.com/feeds/feed.rss",
-    "policy": "https://www.theblaze.com/terms",
-    "mode": "policy-hold"
-  },
-  {
-    "name": "Washington Examiner",
-    "feed": "https://www.washingtonexaminer.com/feed/",
-    "policy": "https://www.washingtonexaminer.com/rss-page/",
-    "mode": "probe"
-  },
-  {
     "name": "Federal Reserve",
     "feed": "https://www.federalreserve.gov/feeds/press_all.xml",
     "category": "経済・金融・生活",
