@@ -35,7 +35,7 @@ jobs:
           ref: main
       - run: python3 -m awne.production collect "$GITHUB_REF"
   intake:
-    if: github.ref == 'refs/heads/main' && (github.event_name == 'workflow_dispatch' || github.event.schedule == '23,53 * * * *')
+    if: github.ref == 'refs/heads/main' && (github.event_name == 'workflow_dispatch' || github.event_name == 'schedule')
     runs-on: ubuntu-latest
     timeout-minutes: 6
     permissions:
