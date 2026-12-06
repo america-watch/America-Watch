@@ -16,7 +16,6 @@ on:
     types: [completed]
   schedule:
     - cron: '7 * * * *'
-    - cron: '23,53 * * * *'
 permissions:
   contents: read
 jobs:
