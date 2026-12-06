@@ -94,6 +94,19 @@ class EngineTest(unittest.TestCase):
         self.engine.buffer.send.assert_called_once()
         self.assertEqual(self.ledger.data["articles"][PATH]["status"], "sent")
 
+    def test_two_publications_share_one_ledger_checkpoint(self):
+        submission(self.queue)
+        submission(self.queue, slug=SLUG + "-second", title="別の記事")
+        paths = self.engine.admissions(2)
+        self.assertEqual(len(paths), 2)
+        before = git(self.state, "rev-parse", "HEAD")
+        self.engine.publish(paths)
+        self.assertEqual(git(self.state, "rev-list", "--count", before + "..HEAD"), "1")
+        snapshot = json.loads(git(self.state, "show", "HEAD:ledger.json"))
+        self.assertEqual([snapshot["articles"][path]["status"] for path in paths],
+                         ["published", "published"])
+        self.engine.buffer.send.assert_not_called()
+
     def test_recovers_after_main_push_before_ledger_update(self):
         _, content = submission(self.queue)
         self.assertEqual(self.engine.admissions(2), [PATH])
