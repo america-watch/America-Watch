@@ -242,9 +242,11 @@ class Engine:
             alert(f"Buffer API key expiry {expiry} ({days} JST days remaining)")
         return days > 0
 
-    def record(self, record, status, reason=None, delay=0):
-        record.update(status=status, reason=reason, updated=self.now(), next_check=self.now() + delay)
-        self.ledger.save()
+    def record(self, record, status, reason=None, delay=0, *, persist=True):
+        now = self.now()
+        record.update(status=status, reason=reason, updated=now, next_check=now + delay)
+        if persist:
+            self.ledger.save()
         if reason:
             alert(f"{record['row']['path']} {status} {reason}")
 
@@ -300,7 +302,7 @@ class Engine:
     def publish(self, paths):
         index = index_rows(self.root)
         entries = []
-        building = []
+        published = []
         for path in paths:
             record = self.data["articles"][path]
             if record["status"] != "staged":
@@ -312,7 +314,7 @@ class Engine:
                 if (indexed == [record["row"]] and local.is_file()
                         and digest(local.read_bytes()) == record["sha256"]
                         and git(self.root, "log", "-1", "--format=%s", "--", path) == "AWPE: publish queued articles"):
-                    self.record(record, "published")
+                    published.append(record)
                 else:
                     self.record(record, "held", "publication_conflict")
                 continue
@@ -325,10 +327,12 @@ class Engine:
                 self.record(record, "staged", "staged_submission_unavailable", 3600)
                 continue
             entries.append((row, content))
-            building.append(record)
+            published.append(record)
         stage_publication(self.root, entries)
-        for record in building:
-            self.record(record, "published")
+        if published:
+            for record in published:
+                self.record(record, "published", persist=False)
+            self.ledger.save()
 
     def verified(self, record, *, record_failure=True):
         try:

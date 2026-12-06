@@ -1,0 +1,14 @@
+# Install on the editorial inbox branch only after rollout approval.
+name: AWNE editorial inbox signal
+on:
+  push:
+    branches: [awne/editorial-inbox]
+    paths: ['editorial/*.json']
+permissions: {}
+jobs:
+  signal:
+    if: github.repository == 'america-watch/America-Watch' && github.ref == 'refs/heads/awne/editorial-inbox'
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - run: echo 'Editorial inbox changed'
