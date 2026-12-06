@@ -7,7 +7,6 @@ from http.client import HTTPException
 import json
 from pathlib import Path
 import re
-import re
 import sys
 from urllib.error import HTTPError, URLError
 from urllib.parse import parse_qsl, urlencode, urljoin, urlsplit, urlunsplit
@@ -160,6 +159,72 @@ class Paragraphs(HTMLParser):
             self.inside = False
 
 
+class BeaReleasePage(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.links = {}
+        self.title = []
+        self.date_parts = []
+        self.in_title = False
+        self.in_date = False
+
+    def handle_starttag(self, tag, attrs):
+        attributes = dict(attrs)
+        if tag == "a" and attributes.get("href"):
+            self.links[attributes["href"]] = None
+        if tag == "title":
+            self.in_title = True
+        if tag == "div" and "field--name-field-release-date" in (attributes.get("class") or "").split():
+            self.in_date = True
+
+    def handle_endtag(self, tag):
+        if tag == "title":
+            self.in_title = False
+        if tag == "div":
+            self.in_date = False
+
+    def handle_data(self, data):
+        if self.in_title:
+            self.title.append(data)
+        if self.in_date:
+            self.date_parts.append(data)
+
+
+def bea_items(body, source, base, now, status):
+    index = BeaReleasePage()
+    index.feed(body.decode("utf-8", errors="replace"))
+    urls = {}
+    for href in index.links:
+        target = urlsplit(urljoin(base, href))
+        if (target.scheme == "https" and target.netloc == urlsplit(base).netloc
+                and re.fullmatch(r"/news/20\d{2}/[a-z0-9-]+", target.path)):
+            urls[target._replace(query="", fragment="").geturl()] = None
+    if not urls:
+        raise FetchError("bea_release_links_missing")
+    items = []
+    errors = []
+    for url in list(urls)[:4]:
+        try:
+            raw, _ = get(url)
+            page = BeaReleasePage()
+            page.feed(raw.decode("utf-8", errors="replace"))
+            match = re.search(r"[A-Z][a-z]+ \d{1,2}, 20\d{2}", "".join(page.date_parts))
+            title = "".join(page.title).partition(" | ")[0].strip()
+            if not match or not title:
+                raise FetchError("bea_release_metadata_missing")
+            published = datetime.strptime(match[0], "%B %d, %Y").replace(tzinfo=ZoneInfo("America/New_York"))
+            items.append({"url": url, "source": source["name"], "title": title,
+                          "published_at": published.astimezone(timezone.utc).isoformat(),
+                          "publication_precision": "date", "fetched_at": now.isoformat(),
+                          "category": source["category"], "status": "unverified"})
+        except (FetchError, OSError, ValueError, HTTPException) as error:
+            errors.append(reason(error))
+    status.update(index_links=len(urls), article_errors=errors)
+    if not items:
+        raise FetchError("bea_no_dated_releases")
+    return items
+
+
 def sample(url):
     body, _ = get(url)
     page = Paragraphs()
@@ -181,7 +246,10 @@ def inspect(source, now, probe):
     mode = source["mode"]
     status = {"source": source["name"], "mode": mode, "feed_url": source["feed"]}
     if mode not in {"collect", "probe"}:
-        return status | {"feed": mode, "article": "not_requested"}, []
+        status.update(feed=mode, article="not_requested")
+        if source.get("hold_reason"):
+            status["hold_reason"] = source["hold_reason"]
+        return status, []
     if mode == "probe" and not probe:
         return status | {"feed": "policy_review_pending", "article": "not_requested"}, []
     attempts = 2 if mode == "collect" else 1
@@ -190,6 +258,8 @@ def inspect(source, now, probe):
             body, url = get(source["feed"])
             if source.get("format") == "federal-register":
                 items = federal_register_items(body, source, now)
+            elif source.get("format") == "bea-html":
+                items = bea_items(body, source, url, now, status)
             else:
                 items = feed_items(body, source, url, now)
             break

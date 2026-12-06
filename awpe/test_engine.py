@@ -8,7 +8,7 @@ from unittest.mock import Mock, patch
 
 from awpe.articles import ArticleError, JST, digest, read_submission, verify_public
 from awpe.buffer import Buffer, BufferError, read_policies, retry_after
-from awpe.engine import Engine, Ledger, git, initial_ledger, initialize, jst_date, post_text, production_enabled, stage_publication, write_json
+from awpe.engine import GitFailure, push_checkpoint, Engine, Ledger, git, initial_ledger, initialize, jst_date, post_text, production_enabled, stage_publication, write_json
 
 
 CONFIG = json.loads(Path("awpe/config.json").read_text(encoding="utf-8"))
@@ -93,6 +93,19 @@ class EngineTest(unittest.TestCase):
         self.engine.run()
         self.engine.buffer.send.assert_called_once()
         self.assertEqual(self.ledger.data["articles"][PATH]["status"], "sent")
+
+    def test_two_publications_share_one_ledger_checkpoint(self):
+        submission(self.queue)
+        submission(self.queue, slug=SLUG + "-second", title="別の記事")
+        paths = self.engine.admissions(2)
+        self.assertEqual(len(paths), 2)
+        before = git(self.state, "rev-parse", "HEAD")
+        self.engine.publish(paths)
+        self.assertEqual(git(self.state, "rev-list", "--count", before + "..HEAD"), "1")
+        snapshot = json.loads(git(self.state, "show", "HEAD:ledger.json"))
+        self.assertEqual([snapshot["articles"][path]["status"] for path in paths],
+                         ["published", "published"])
+        self.engine.buffer.send.assert_not_called()
 
     def test_recovers_after_main_push_before_ledger_update(self):
         _, content = submission(self.queue)
@@ -316,6 +329,34 @@ class BufferTest(unittest.TestCase):
         }}):
             with self.assertRaisesRegex(BufferError, "^buffer_mutation_MutationError$"):
                 buffer.send("test text")
+
+
+
+
+
+class CheckpointTest(unittest.TestCase):
+    def test_conflict_does_not_overwrite_newer_remote(self):
+        failure = GitFailure("push", "non-fast-forward https://user:SECRET@example.org/")
+        with patch("awpe.engine.git", side_effect=["head", "parent", failure]) as git_call:
+            with patch("awpe.engine.remote_ref", return_value="other"):
+                with self.assertRaisesRegex(GitFailure, "^git_push_failed_conflict$"):
+                    push_checkpoint(Path("."), "refs/heads/data/awpe")
+        self.assertEqual(git_call.call_count, 3)
+
+    def test_transport_retry_only_when_remote_still_at_parent(self):
+        failure = GitFailure("push", "connection reset")
+        with patch("awpe.engine.git", side_effect=["head", "parent", failure, ""]) as git_call:
+            with patch("awpe.engine.remote_ref", return_value="parent"):
+                push_checkpoint(Path("."), "refs/heads/data/awpe")
+        self.assertEqual(git_call.call_count, 4)
+        self.assertEqual(git_call.call_args.args[1:], ("push", "origin", "HEAD:refs/heads/data/awpe"))
+
+    def test_ambiguous_push_with_checkpoint_already_present_is_success(self):
+        failure = GitFailure("push", "remote end hung up")
+        with patch("awpe.engine.git", side_effect=["head", "parent", failure]) as git_call:
+            with patch("awpe.engine.remote_ref", return_value="head"):
+                push_checkpoint(Path("."), "refs/heads/data/awpe")
+        self.assertEqual(git_call.call_count, 3)
 
 
 if __name__ == "__main__":

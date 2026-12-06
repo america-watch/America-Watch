@@ -25,13 +25,28 @@ TERMINAL = {"sent", "held"}
 URL_PROMPT = "詳細・出典はこちら👇"
 
 
+class GitFailure(RuntimeError):
+    def __init__(self, operation, stderr):
+        details = stderr.lower()
+        categories = (
+            ("conflict", ("non-fast-forward", "fetch first", "stale info", "cannot lock ref", "failed to update ref")),
+            ("authorization", ("permission denied", "authentication failed", "could not read username", "403", "401")),
+            ("remote_policy", ("protected branch", "repository rule", "hook declined", "gh006", "gh013")),
+            ("transient", ("timed out", "connection reset", "could not resolve host",
+                           "remote end hung up", "unexpected disconnect", "502", "503", "504")),
+        )
+        self.category = next((name for name, phrases in categories
+                              if any(phrase in details for phrase in phrases)), "unclassified")
+        super().__init__(f"git_{operation}_failed_{self.category}")
+
+
 def git(root, *args, env=None, stdin=None):
     result = subprocess.run(
         ["git", *args], cwd=root, env=env, input=stdin,
         text=True, stdout=subprocess.PIPE, stderr=subprocess.PIPE, check=False
     )
     if result.returncode:
-        raise RuntimeError(f"git_{args[0]}_failed")
+        raise GitFailure(args[0], result.stderr)
     return result.stdout.strip()
 
 
@@ -42,6 +57,24 @@ def write_json(path, value):
 def remote_ref(root, ref):
     result = git(root, "ls-remote", "--refs", "origin", ref)
     return result.split()[0] if result else None
+
+
+def push_checkpoint(root, ref):
+    head = git(root, "rev-parse", "HEAD")
+    parent = git(root, "rev-parse", "HEAD^")
+    try:
+        git(root, "push", "origin", f"HEAD:{ref}")
+    except GitFailure as error:
+        try:
+            observed = remote_ref(root, ref)
+        except GitFailure:
+            raise error from None
+        if observed == head:
+            return
+        if error.category == "transient" and observed == parent:
+            git(root, "push", "origin", f"HEAD:{ref}")
+        else:
+            raise
 
 
 def checkout_ref(root, path, ref):
@@ -67,7 +100,7 @@ class Ledger:
         git(self.root, "add", "ledger.json")
         if git(self.root, "status", "--porcelain", "--", "ledger.json"):
             git(self.root, "commit", "-m", "AWPE: update delivery ledger")
-            git(self.root, "push", "origin", f"HEAD:{self.ref}")
+            push_checkpoint(self.root, self.ref)
 
 
 def initialize(root, state, config):
@@ -209,9 +242,11 @@ class Engine:
             alert(f"Buffer API key expiry {expiry} ({days} JST days remaining)")
         return days > 0
 
-    def record(self, record, status, reason=None, delay=0):
-        record.update(status=status, reason=reason, updated=self.now(), next_check=self.now() + delay)
-        self.ledger.save()
+    def record(self, record, status, reason=None, delay=0, *, persist=True):
+        now = self.now()
+        record.update(status=status, reason=reason, updated=now, next_check=now + delay)
+        if persist:
+            self.ledger.save()
         if reason:
             alert(f"{record['row']['path']} {status} {reason}")
 
@@ -267,7 +302,7 @@ class Engine:
     def publish(self, paths):
         index = index_rows(self.root)
         entries = []
-        building = []
+        published = []
         for path in paths:
             record = self.data["articles"][path]
             if record["status"] != "staged":
@@ -279,7 +314,7 @@ class Engine:
                 if (indexed == [record["row"]] and local.is_file()
                         and digest(local.read_bytes()) == record["sha256"]
                         and git(self.root, "log", "-1", "--format=%s", "--", path) == "AWPE: publish queued articles"):
-                    self.record(record, "published")
+                    published.append(record)
                 else:
                     self.record(record, "held", "publication_conflict")
                 continue
@@ -292,10 +327,12 @@ class Engine:
                 self.record(record, "staged", "staged_submission_unavailable", 3600)
                 continue
             entries.append((row, content))
-            building.append(record)
+            published.append(record)
         stage_publication(self.root, entries)
-        for record in building:
-            self.record(record, "published")
+        if published:
+            for record in published:
+                self.record(record, "published", persist=False)
+            self.ledger.save()
 
     def verified(self, record, *, record_failure=True):
         try:

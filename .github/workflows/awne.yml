@@ -2,11 +2,20 @@ name: AWNE production
 on:
   pull_request:
     branches: [main]
-    paths: ['awne/**', '.github/workflows/awne.yml']
+    paths: ['awne/**', 'awpe/**', '.github/workflows/awne.yml']
   workflow_dispatch:
+    inputs:
+      mode:
+        description: 'Run collection and intake, or accept new editorial drafts only'
+        type: choice
+        options: [all, intake]
+        default: all
+  workflow_run:
+    workflows: ['AWNE editorial inbox signal']
+    branches: [awne/editorial-inbox]
+    types: [completed]
   schedule:
     - cron: '7 * * * *'
-    - cron: '23,53 * * * *'
 permissions:
   contents: read
 jobs:
@@ -20,8 +29,13 @@ jobs:
           persist-credentials: false
       - run: python3 -m unittest discover -s awne -p 'test_*.py' -v
       - run: python3 -m unittest discover -s awpe -p 'test_*.py' -v
+      - name: Rehearse source collection without publishing
+        run: |
+          python3 -m awne.collector collect "$RUNNER_TEMP/awne-candidates.json" .
+          jq -c '{working: [.sources[] | select(.feed == "ok") | .source], held: [.sources[] | select(.feed == "access-hold") | .source], candidates: (.candidates | length)}' "$RUNNER_TEMP/awne-candidates.json"
+
   collect:
-    if: github.ref == 'refs/heads/main' && (github.event_name == 'workflow_dispatch' || github.event.schedule == '7 * * * *')
+    if: github.ref == 'refs/heads/main' && ((github.event_name == 'workflow_dispatch' && inputs.mode != 'intake') || github.event.schedule == '7 * * * *')
     runs-on: ubuntu-latest
     timeout-minutes: 6
     permissions:
@@ -35,7 +49,16 @@ jobs:
           ref: main
       - run: python3 -m awne.production collect "$GITHUB_REF"
   intake:
-    if: github.ref == 'refs/heads/main' && (github.event_name == 'workflow_dispatch' || github.event_name == 'schedule')
+    if: >-
+      github.ref == 'refs/heads/main' &&
+      (github.event_name == 'workflow_dispatch' || github.event_name == 'schedule' ||
+       (github.event_name == 'workflow_run' &&
+        vars.AWNE_INBOX_EVENTS_ENABLED == 'true' &&
+        github.event.workflow_run.conclusion == 'success' &&
+        github.event.workflow_run.event == 'push' &&
+        github.event.workflow_run.head_repository.full_name == github.repository &&
+        github.event.workflow_run.head_branch == 'awne/editorial-inbox' &&
+        github.event.workflow_run.path == '.github/workflows/awne-editorial-inbox.yml'))
     runs-on: ubuntu-latest
     timeout-minutes: 6
     permissions:

@@ -50,13 +50,15 @@
     "name": "Bureau of Labor Statistics",
     "feed": "https://www.bls.gov/feed/bls_latest.rss",
     "category": "経済・金融・生活",
-    "mode": "collect"
+    "mode": "access-hold",
+    "hold_reason": "robots_http_403"
   },
   {
     "name": "Bureau of Economic Analysis",
     "feed": "https://apps.bea.gov/rss/rss.xml",
     "category": "経済・金融・生活",
-    "mode": "collect"
+    "mode": "access-hold",
+    "hold_reason": "robots_disallow"
   },
   {
     "name": "FDA",
@@ -74,20 +76,23 @@
   {
     "name": "Department of State",
     "feed": "https://www.state.gov/rss-feed/press-releases/feed/",
-    "mode": "collect",
-    "category": "日米関係"
+    "mode": "access-hold",
+    "category": "日米関係",
+    "hold_reason": "robots_http_403"
   },
   {
     "name": "Department of Health and Human Services",
     "feed": "https://www.hhs.gov/rss/news.xml",
-    "mode": "collect",
-    "category": "健康・公衆衛生"
+    "mode": "access-hold",
+    "category": "健康・公衆衛生",
+    "hold_reason": "robots_http_403"
   },
   {
     "name": "SEC",
     "feed": "https://www.sec.gov/news/pressreleases.rss",
-    "mode": "collect",
-    "category": "経済・金融・生活"
+    "mode": "access-hold",
+    "category": "経済・金融・生活",
+    "hold_reason": "robots_http_403"
   },
   {
     "name": "Government Accountability Office",
@@ -98,13 +103,45 @@
   {
     "name": "Department of Labor",
     "feed": "https://www.dol.gov/rss/releases.xml",
-    "mode": "collect",
-    "category": "経済・金融・生活"
+    "mode": "access-hold",
+    "category": "経済・金融・生活",
+    "hold_reason": "robots_http_403"
   },
   {
     "name": "Federal Register",
     "feed": "https://www.federalregister.gov/api/v1/articles.json?per_page=25&order=newest&conditions%5Btype%5D%5B%5D=RULE",
     "mode": "collect",
     "format": "federal-register"
+  },
+  {
+    "name": "CDC EID",
+    "feed": "https://wwwnc.cdc.gov/eid/rss/upcoming.xml",
+    "category": "健康・公衆衛生",
+    "mode": "collect"
+  },
+  {
+    "name": "Census Economic Indicators",
+    "feed": "https://www.census.gov/economic-indicators/indicator.xml",
+    "category": "経済・金融・生活",
+    "mode": "collect"
+  },
+  {
+    "name": "EIA Today in Energy",
+    "feed": "https://www.eia.gov/rss/todayinenergy.xml",
+    "category": "経済・金融・生活",
+    "mode": "collect"
+  },
+  {
+    "name": "NIST",
+    "feed": "https://www.nist.gov/news-events/news/rss.xml",
+    "category": "AI・技術",
+    "mode": "collect"
+  },
+  {
+    "name": "BEA official release index",
+    "feed": "https://www.bea.gov/news/current-releases",
+    "category": "経済・金融・生活",
+    "mode": "collect",
+    "format": "bea-html"
   }
 ]

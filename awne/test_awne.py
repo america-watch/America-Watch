@@ -51,6 +51,17 @@ class CollectorTest(unittest.TestCase):
         self.assertTrue(items[0]["requires_document_hunter_check"])
         self.assertEqual(items[0]["status"], "unverified")
 
+    @patch("awne.collector.get")
+    def test_access_hold_stays_off_network_in_collection_and_probe(self, get):
+        source = {"name": "Agency", "mode": "access-hold", "feed": "https://example.org/feed",
+                  "hold_reason": "robots_disallow"}
+        for probe in (False, True):
+            status, rows = inspect(source, NOW, probe)
+            self.assertEqual(status["feed"], "access-hold")
+            self.assertEqual(status["hold_reason"], "robots_disallow")
+            self.assertEqual(rows, [])
+        get.assert_not_called()
+
     @patch("awne.collector.get", side_effect=TimeoutError)
     def test_feed_timeout_is_isolated_and_retried(self, get):
         state, rows = inspect({"name": "Agency", "mode": "collect", "feed": "https://example.org/feed"}, NOW, False)
@@ -96,6 +107,14 @@ class IntakeTest(unittest.TestCase):
         self.assertEqual(unpack(inbox, expanded), {"invalid.json": "invalid_transfer_json"})
         self.assertEqual(stage(self.site, self.queue, expanded, self.ledger, CONFIG, NOW)[0], [PATH])
         self.assertTrue(transfer.is_file())
+
+    def test_processed_transfer_is_skipped_before_parsing(self):
+        inbox = self.site.parent / "editorial"
+        inbox.mkdir()
+        (inbox / "already-sent.json").write_text("intentionally unreadable")
+        (inbox / "new-draft.json").write_text("intentionally unreadable")
+        held = unpack(inbox, self.site.parent / "expanded", processed={"already-sent"})
+        self.assertEqual(held, {"new-draft.json": "invalid_transfer_json"})
 
     def test_bad_sources_and_daily_limit(self):
         folder, _ = submission(self.drafts, verified_sources=[])
@@ -156,6 +175,30 @@ class ProductionTest(unittest.TestCase):
         self.assertEqual(json.loads(git(helper.root, "show", "FETCH_HEAD:candidates.json")),
                          {"candidates": ["new", "new"]})
 
+    def test_no_candidate_push_for_timestamp_only_changes(self):
+        helper = fixtures.EngineTest()
+        helper.setUp()
+        self.addCleanup(helper.doCleanups)
+        reports = [
+            ("03:00", "ok", ["one"]),
+            ("04:00", "ok", ["one"]),
+            ("05:00", "http_503", ["one"]),
+            ("06:00", "http_503", []),
+            ("09:00", "http_503", []),
+        ]
+        heads = []
+        for at, status, titles in reports:
+            checked = f"2026-12-06T{at}:00+00:00"
+            report = {"checked_at": checked, "sources": [{"feed": status}],
+                      "candidates": [{"title": title, "fetched_at": checked} for title in titles]}
+            with patch("awne.production.collect", side_effect=lambda action, path, site: write_json(path, report)):
+                with TemporaryDirectory() as work:
+                    collect_and_save(helper.root, Path(work))
+            git(helper.root, "fetch", "origin", CANDIDATE_REF)
+            heads.append(git(helper.root, "rev-parse", "FETCH_HEAD"))
+        self.assertEqual(heads[0], heads[1])
+        self.assertEqual(len(set(heads)), 4)
+
     def test_production_intake_reads_only_the_new_inbox_and_preserves_trial(self):
         helper = fixtures.EngineTest()
         helper.setUp()
@@ -188,3 +231,31 @@ class ProductionTest(unittest.TestCase):
         self.assertIn(f"queue/{day}-real-test/article.json", files)
         self.assertFalse(any("rehearsal" in path for path in files))
         self.assertTrue((inbox / f"{day}-rehearsal.json").is_file())
+        accepted_head = git(site, "rev-parse", "FETCH_HEAD")
+        # A later recovery scan sees the same inbox, even if the event was delivered twice.
+        with TemporaryDirectory() as work:
+            receive_drafts(site, Path(work))
+        git(site, "fetch", "origin", queue_ref)
+        self.assertEqual(git(site, "rev-parse", "FETCH_HEAD"), accepted_head)
+        # A later inbox commit has no corresponding event handler invocation.
+        # The next recovery scan discovers it directly from the saved inbox.
+        missed = day + "-missed-event"
+        source = "https://www.example.gov/recovery-source"
+        draft, html = submission(helper.queue, slug=missed, date=day, title="定期回復試験",
+                                 verified_at=now.isoformat())
+        manifest = json.loads((draft / "article.json").read_text())
+        for original in manifest["verified_sources"]:
+            html = html.replace(original.encode(), source.encode())
+        manifest["verified_sources"] = [source]
+        write_json(inbox / f"{missed}.json", {"article": manifest, "html": html.decode()})
+        git(editor, "add", "editorial")
+        git(editor, "commit", "-m", "Save without invoking the event handler")
+        git(editor, "push", "origin", "HEAD:refs/heads/awne/editorial-inbox")
+        git(site, "fetch", "origin", queue_ref)
+        self.assertEqual(git(site, "rev-parse", "FETCH_HEAD"), accepted_head)
+        with TemporaryDirectory() as work:
+            receive_drafts(site, Path(work))
+        git(site, "fetch", "origin", queue_ref)
+        recovered = git(site, "ls-tree", "-r", "--name-only", "FETCH_HEAD").splitlines()
+        self.assertIn(f"queue/{missed}/article.json", recovered)
+        self.assertIn(f"queue/{missed}/article.html", recovered)
