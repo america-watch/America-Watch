@@ -136,5 +136,12 @@
     "feed": "https://www.nist.gov/news-events/news/rss.xml",
     "category": "AI・技術",
     "mode": "collect"
+  },
+  {
+    "name": "BEA official release index",
+    "feed": "https://www.bea.gov/news/current-releases",
+    "category": "経済・金融・生活",
+    "mode": "collect",
+    "format": "bea-html"
   }
 ]
