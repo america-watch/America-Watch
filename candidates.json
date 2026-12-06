@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-06T13:12:01.056469+00:00",
+  "checked_at": "2026-12-06T21:44:42.995901+00:00",
   "sources": [
     {
       "source": "Breitbart",
@@ -62,17 +62,19 @@
     },
     {
       "source": "Bureau of Labor Statistics",
-      "mode": "collect",
+      "mode": "access-hold",
       "feed_url": "https://www.bls.gov/feed/bls_latest.rss",
-      "feed": "robots_http_403",
-      "article": "not_requested"
+      "feed": "access-hold",
+      "article": "not_requested",
+      "hold_reason": "robots_http_403"
     },
     {
       "source": "Bureau of Economic Analysis",
-      "mode": "collect",
+      "mode": "access-hold",
       "feed_url": "https://apps.bea.gov/rss/rss.xml",
-      "feed": "robots_disallow",
-      "article": "not_requested"
+      "feed": "access-hold",
+      "article": "not_requested",
+      "hold_reason": "robots_disallow"
     },
     {
       "source": "FDA",
@@ -93,24 +95,27 @@
     },
     {
       "source": "Department of State",
-      "mode": "collect",
+      "mode": "access-hold",
       "feed_url": "https://www.state.gov/rss-feed/press-releases/feed/",
-      "feed": "robots_http_403",
-      "article": "not_requested"
+      "feed": "access-hold",
+      "article": "not_requested",
+      "hold_reason": "robots_http_403"
     },
     {
       "source": "Department of Health and Human Services",
-      "mode": "collect",
+      "mode": "access-hold",
       "feed_url": "https://www.hhs.gov/rss/news.xml",
-      "feed": "robots_http_403",
-      "article": "not_requested"
+      "feed": "access-hold",
+      "article": "not_requested",
+      "hold_reason": "robots_http_403"
     },
     {
       "source": "SEC",
-      "mode": "collect",
+      "mode": "access-hold",
       "feed_url": "https://www.sec.gov/news/pressreleases.rss",
-      "feed": "robots_http_403",
-      "article": "not_requested"
+      "feed": "access-hold",
+      "article": "not_requested",
+      "hold_reason": "robots_http_403"
     },
     {
       "source": "Government Accountability Office",
@@ -121,10 +126,11 @@
     },
     {
       "source": "Department of Labor",
-      "mode": "collect",
+      "mode": "access-hold",
       "feed_url": "https://www.dol.gov/rss/releases.xml",
-      "feed": "robots_http_403",
-      "article": "not_requested"
+      "feed": "access-hold",
+      "article": "not_requested",
+      "hold_reason": "robots_http_403"
     },
     {
       "source": "Federal Register",
@@ -135,10 +141,71 @@
       "dated_entries": 25,
       "oldest": "2026-12-04T05:00:00+00:00",
       "newest": "2026-12-07T05:00:00+00:00"
+    },
+    {
+      "source": "CDC EID",
+      "mode": "collect",
+      "feed_url": "https://wwwnc.cdc.gov/eid/rss/upcoming.xml",
+      "feed": "ok",
+      "entries": 13,
+      "dated_entries": 13,
+      "oldest": "2026-11-05T05:00:00+00:00",
+      "newest": "2026-12-04T17:41:23+00:00"
+    },
+    {
+      "source": "Census Economic Indicators",
+      "mode": "collect",
+      "feed_url": "https://www.census.gov/economic-indicators/indicator.xml",
+      "feed": "ok",
+      "entries": 18,
+      "dated_entries": 18,
+      "oldest": "2026-09-08T14:00:00+00:00",
+      "newest": "2026-12-03T15:00:00+00:00"
+    },
+    {
+      "source": "EIA Today in Energy",
+      "mode": "collect",
+      "feed_url": "https://www.eia.gov/rss/todayinenergy.xml",
+      "feed": "ok",
+      "entries": 15,
+      "dated_entries": 15,
+      "oldest": "2026-11-03T14:00:00+00:00",
+      "newest": "2026-12-03T14:00:00+00:00"
+    },
+    {
+      "source": "NIST",
+      "mode": "collect",
+      "feed_url": "https://www.nist.gov/news-events/news/rss.xml",
+      "feed": "ok",
+      "entries": 40,
+      "dated_entries": 40,
+      "oldest": "2026-02-17T12:00:00+00:00",
+      "newest": "2026-12-02T12:00:00+00:00"
+    },
+    {
+      "source": "BEA official release index",
+      "mode": "collect",
+      "feed_url": "https://www.bea.gov/news/current-releases",
+      "index_links": 11,
+      "article_errors": [],
+      "feed": "ok",
+      "entries": 4,
+      "dated_entries": 4,
+      "oldest": "2026-11-20T05:00:00+00:00",
+      "newest": "2026-12-02T05:00:00+00:00"
     }
   ],
   "excluded_published_source": 1,
   "candidates": [
+    {
+      "url": "https://wwwnc.cdc.gov/eid/article/32/14/26-1646_article",
+      "source": "CDC EID",
+      "title": "New Science, Collaborations, and Infrastructure to Prevent and Control Vector-Borne Diseases in the United States",
+      "published_at": "2026-12-04T17:41:23+00:00",
+      "fetched_at": "2026-12-06T21:44:42.995901+00:00",
+      "category": "健康・公衆衛生",
+      "status": "unverified"
+    },
     {
       "url": "https://www.justice.gov/opa/pr/south-florida-resident-sentenced-smuggling-firearms-florida-haiti-part-homeland-security",
       "source": "Department of Justice",
@@ -153,7 +220,7 @@
       "source": "Department of Justice",
       "title": "Michigan Man Arrested for Sexual Exploitation of a Minor",
       "published_at": "2026-12-04T12:00:00+00:00",
-      "fetched_at": "2026-12-06T13:12:01.056469+00:00",
+      "fetched_at": "2026-12-06T21:44:42.995901+00:00",
       "category": "政治・選挙・司法",
       "status": "unverified"
     },
@@ -189,7 +256,7 @@
       "source": "Department of Justice",
       "title": "DOJ, HHS Announce Temporary Schedule I Controls for Enhanced 7-OH and Related Opioids",
       "published_at": "2026-12-04T12:00:00+00:00",
-      "fetched_at": "2026-12-06T13:12:01.056469+00:00",
+      "fetched_at": "2026-12-06T21:44:42.995901+00:00",
       "category": "政治・選挙・司法",
       "status": "unverified"
     },
@@ -198,7 +265,7 @@
       "source": "Department of Justice",
       "title": "Contractor Pleads Guilty to Conspiracy Involving Wire Fraud, Money Laundering, Bribery, and Bid Rigging Related to Information Technology Contracts for the U.S. Air Force",
       "published_at": "2026-12-04T12:00:00+00:00",
-      "fetched_at": "2026-12-06T13:12:01.056469+00:00",
+      "fetched_at": "2026-12-06T21:44:42.995901+00:00",
       "category": "政治・選挙・司法",
       "status": "unverified"
     },
@@ -209,7 +276,7 @@
       "published_at": "2026-12-04T05:00:00+00:00",
       "publication_date": "2026-12-04",
       "publication_precision": "date",
-      "fetched_at": "2026-12-06T13:12:01.056469+00:00",
+      "fetched_at": "2026-12-06T21:44:42.995901+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -221,7 +288,7 @@
       "published_at": "2026-12-04T05:00:00+00:00",
       "publication_date": "2026-12-04",
       "publication_precision": "date",
-      "fetched_at": "2026-12-06T13:12:01.056469+00:00",
+      "fetched_at": "2026-12-06T21:44:42.995901+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -233,7 +300,7 @@
       "published_at": "2026-12-04T05:00:00+00:00",
       "publication_date": "2026-12-04",
       "publication_precision": "date",
-      "fetched_at": "2026-12-06T13:12:01.056469+00:00",
+      "fetched_at": "2026-12-06T21:44:42.995901+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -245,7 +312,7 @@
       "published_at": "2026-12-04T05:00:00+00:00",
       "publication_date": "2026-12-04",
       "publication_precision": "date",
-      "fetched_at": "2026-12-06T13:12:01.056469+00:00",
+      "fetched_at": "2026-12-06T21:44:42.995901+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -257,7 +324,7 @@
       "published_at": "2026-12-04T05:00:00+00:00",
       "publication_date": "2026-12-04",
       "publication_precision": "date",
-      "fetched_at": "2026-12-06T13:12:01.056469+00:00",
+      "fetched_at": "2026-12-06T21:44:42.995901+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -269,7 +336,7 @@
       "published_at": "2026-12-04T05:00:00+00:00",
       "publication_date": "2026-12-04",
       "publication_precision": "date",
-      "fetched_at": "2026-12-06T13:12:01.056469+00:00",
+      "fetched_at": "2026-12-06T21:44:42.995901+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -281,7 +348,7 @@
       "published_at": "2026-12-04T05:00:00+00:00",
       "publication_date": "2026-12-04",
       "publication_precision": "date",
-      "fetched_at": "2026-12-06T13:12:01.056469+00:00",
+      "fetched_at": "2026-12-06T21:44:42.995901+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -293,7 +360,7 @@
       "published_at": "2026-12-04T05:00:00+00:00",
       "publication_date": "2026-12-04",
       "publication_precision": "date",
-      "fetched_at": "2026-12-06T13:12:01.056469+00:00",
+      "fetched_at": "2026-12-06T21:44:42.995901+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -305,7 +372,7 @@
       "published_at": "2026-12-04T05:00:00+00:00",
       "publication_date": "2026-12-04",
       "publication_precision": "date",
-      "fetched_at": "2026-12-06T13:12:01.056469+00:00",
+      "fetched_at": "2026-12-06T21:44:42.995901+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -317,7 +384,7 @@
       "published_at": "2026-12-04T05:00:00+00:00",
       "publication_date": "2026-12-04",
       "publication_precision": "date",
-      "fetched_at": "2026-12-06T13:12:01.056469+00:00",
+      "fetched_at": "2026-12-06T21:44:42.995901+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -329,7 +396,7 @@
       "published_at": "2026-12-04T05:00:00+00:00",
       "publication_date": "2026-12-04",
       "publication_precision": "date",
-      "fetched_at": "2026-12-06T13:12:01.056469+00:00",
+      "fetched_at": "2026-12-06T21:44:42.995901+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -341,7 +408,7 @@
       "published_at": "2026-12-04T05:00:00+00:00",
       "publication_date": "2026-12-04",
       "publication_precision": "date",
-      "fetched_at": "2026-12-06T13:12:01.056469+00:00",
+      "fetched_at": "2026-12-06T21:44:42.995901+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -353,7 +420,7 @@
       "published_at": "2026-12-04T05:00:00+00:00",
       "publication_date": "2026-12-04",
       "publication_precision": "date",
-      "fetched_at": "2026-12-06T13:12:01.056469+00:00",
+      "fetched_at": "2026-12-06T21:44:42.995901+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -365,7 +432,7 @@
       "published_at": "2026-12-04T05:00:00+00:00",
       "publication_date": "2026-12-04",
       "publication_precision": "date",
-      "fetched_at": "2026-12-06T13:12:01.056469+00:00",
+      "fetched_at": "2026-12-06T21:44:42.995901+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -377,7 +444,7 @@
       "published_at": "2026-12-04T05:00:00+00:00",
       "publication_date": "2026-12-04",
       "publication_precision": "date",
-      "fetched_at": "2026-12-06T13:12:01.056469+00:00",
+      "fetched_at": "2026-12-06T21:44:42.995901+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
