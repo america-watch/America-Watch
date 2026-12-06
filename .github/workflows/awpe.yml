@@ -8,6 +8,7 @@ on:
       - '.github/workflows/awpe.yml'
   schedule:
     - cron: '13,43 * * * *'
+    - cron: '0 1,3,8,11,13,22 * * *'
   workflow_run:
     workflows: ['AWNE production']
     branches: [main]
@@ -75,6 +76,7 @@ jobs:
       - name: Process queue
         env:
           AWPE_MODE: ${{ inputs.mode || 'run' }}
+          AWPE_SCHEDULE: ${{ github.event.schedule }}
           AWPE_ENABLED: ${{ vars.AWPE_ENABLED }}
           AWPE_GITHUB_TOKEN: ${{ github.token }}
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}

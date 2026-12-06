@@ -27,7 +27,12 @@ def collect_and_save(root, workspace):
         tree = git(root, "mktree", stdin="")
         commit = git(root, "commit-tree", tree, stdin="AWNE: initialize candidate store\n")
         git(root, "worktree", "add", "--detach", str(data), commit)
-    collect("collect", data / "candidates.json", root)
+    sources = root / "awne/public-sources.json"
+    if sources.is_file():
+        collect("collect", data / "candidates.json", root,
+                additional_sources=json.loads(sources.read_text(encoding="utf-8")))
+    else:
+        collect("collect", data / "candidates.json", root)
     git(data, "add", "candidates.json")
     git(data, "commit", "-m", "AWNE: update editorial candidates")
     git(data, "push", "origin", f"HEAD:{CANDIDATE_REF}")
@@ -45,7 +50,7 @@ def receive_drafts(root, workspace):
     checkout_ref(root, editor, EDITOR_REF)
     checkout_ref(root, queue, config["queue_ref"])
     checkout_ref(root, ledger, config["ledger_ref"])
-    unpacked_holds = unpack(editor / "editorial", drafts)
+    unpacked_holds = unpack(editor / "editorial", drafts, track_stock=config.get("stock_expiry_enabled", False))
     records = json.loads((ledger / "ledger.json").read_text(encoding="utf-8"))
     admitted, held = stage(root, queue, drafts, records, config, datetime.now(timezone.utc), production=True)
     print(json.dumps({"staged": admitted, "held": unpacked_holds | held}, ensure_ascii=False))

@@ -4,11 +4,11 @@ from datetime import date, datetime, time, timedelta, timezone
 from email.utils import parsedate_to_datetime
 from html.parser import HTMLParser
 from http.client import HTTPException
+import argparse
 import json
 from pathlib import Path
 import re
 import re
-import sys
 from urllib.error import HTTPError, URLError
 from urllib.parse import parse_qsl, urlencode, urljoin, urlsplit, urlunsplit
 from urllib.request import HTTPRedirectHandler, Request, build_opener
@@ -100,7 +100,11 @@ def feed_items(body, source, base, now):
         if not link or not title:
             continue
         try:
-            url = normalized(urljoin(base, link.strip()))
+            target = urlsplit(urljoin(base, link.strip()))
+            if (target.scheme == "http" and target.netloc == "www.fda.gov"
+                    and urlsplit(base).netloc == target.netloc):
+                target = target._replace(scheme="https")
+            url = normalized(target.geturl())
         except FetchError:
             continue
         if not urlsplit(url).path.startswith(source.get("path_prefix", "/")):
@@ -250,11 +254,11 @@ def consolidate(items, now):
     return sorted(unique.values(), key=lambda item: (item["published_at"], item["url"]), reverse=True)
 
 
-def collect(action, path, site=None):
+def collect(action, path, site=None, *, additional_sources=()):
     if action not in {"probe", "collect"}:
         raise SystemExit("expected probe or collect")
     now = datetime.now(timezone.utc)
-    sources = json.loads(Path("awne/sources.json").read_text())
+    sources = json.loads(Path("awne/sources.json").read_text()) + list(additional_sources)
     with ThreadPoolExecutor(max_workers=5) as pool:
         results = list(pool.map(lambda source: inspect(source, now, action == "probe"), sources))
     all_items = [item for _, items in results for item in items]
@@ -273,5 +277,11 @@ def collect(action, path, site=None):
 
 
 if __name__ == "__main__":
-    action, output, *inputs = sys.argv[1:]
-    collect(action, Path(output), Path(inputs[0]) if inputs else None)
+    parser = argparse.ArgumentParser()
+    parser.add_argument("action", choices=("collect", "probe"))
+    parser.add_argument("output", type=Path)
+    parser.add_argument("site", type=Path, nargs="?")
+    parser.add_argument("--additional-sources", type=Path)
+    args = parser.parse_args()
+    additional = json.loads(args.additional_sources.read_text()) if args.additional_sources else ()
+    collect(args.action, args.output, args.site, additional_sources=additional)

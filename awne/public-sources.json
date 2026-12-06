@@ -1,0 +1,26 @@
+[
+  {
+    "name": "CDC EID",
+    "feed": "https://wwwnc.cdc.gov/eid/rss/upcoming.xml",
+    "category": "健康・公衆衛生",
+    "mode": "collect"
+  },
+  {
+    "name": "Census Economic Indicators",
+    "feed": "https://www.census.gov/economic-indicators/indicator.xml",
+    "category": "経済・金融・生活",
+    "mode": "collect"
+  },
+  {
+    "name": "EIA Today in Energy",
+    "feed": "https://www.eia.gov/rss/todayinenergy.xml",
+    "category": "経済・金融・生活",
+    "mode": "collect"
+  },
+  {
+    "name": "NIST",
+    "feed": "https://www.nist.gov/news-events/news/rss.xml",
+    "category": "AI・技術",
+    "mode": "collect"
+  }
+]
