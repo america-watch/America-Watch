@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-05T23:00:15.204790+00:00",
+  "checked_at": "2026-12-06T03:48:38.301679+00:00",
   "sources": [
     {
       "source": "Breitbart",
@@ -86,8 +86,8 @@
       "mode": "collect",
       "feed_url": "https://www.justice.gov/news/rss",
       "feed": "ok",
-      "entries": 4,
-      "dated_entries": 4,
+      "entries": 3,
+      "dated_entries": 3,
       "oldest": "2026-12-04T12:00:00+00:00",
       "newest": "2026-12-04T12:00:00+00:00"
     },
@@ -140,15 +140,6 @@
   "excluded_published_source": 1,
   "candidates": [
     {
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
-      "source": "Federal Reserve",
-      "title": "Federal Reserve Board announces approval of application by First Bancorp",
-      "published_at": "2026-12-04T21:30:00+00:00",
-      "fetched_at": "2026-12-05T23:00:15.204790+00:00",
-      "category": "経済・金融・生活",
-      "status": "unverified"
-    },
-    {
       "url": "https://www.justice.gov/opa/pr/south-florida-resident-sentenced-smuggling-firearms-florida-haiti-part-homeland-security",
       "source": "Department of Justice",
       "title": "South Florida Resident Sentenced for Smuggling Firearms from Florida to Haiti as Part of Homeland Security Task Force Initiative",
@@ -162,7 +153,7 @@
       "source": "Department of Justice",
       "title": "Michigan Man Arrested for Sexual Exploitation of a Minor",
       "published_at": "2026-12-04T12:00:00+00:00",
-      "fetched_at": "2026-12-05T23:00:15.204790+00:00",
+      "fetched_at": "2026-12-06T03:48:38.301679+00:00",
       "category": "政治・選挙・司法",
       "status": "unverified"
     },
@@ -198,7 +189,7 @@
       "source": "Department of Justice",
       "title": "DOJ, HHS Announce Temporary Schedule I Controls for Enhanced 7-OH and Related Opioids",
       "published_at": "2026-12-04T12:00:00+00:00",
-      "fetched_at": "2026-12-05T23:00:15.204790+00:00",
+      "fetched_at": "2026-12-06T03:48:38.301679+00:00",
       "category": "政治・選挙・司法",
       "status": "unverified"
     },
@@ -207,7 +198,7 @@
       "source": "Department of Justice",
       "title": "Contractor Pleads Guilty to Conspiracy Involving Wire Fraud, Money Laundering, Bribery, and Bid Rigging Related to Information Technology Contracts for the U.S. Air Force",
       "published_at": "2026-12-04T12:00:00+00:00",
-      "fetched_at": "2026-12-05T23:00:15.204790+00:00",
+      "fetched_at": "2026-12-06T03:48:38.301679+00:00",
       "category": "政治・選挙・司法",
       "status": "unverified"
     },
@@ -218,7 +209,7 @@
       "published_at": "2026-12-04T05:00:00+00:00",
       "publication_date": "2026-12-04",
       "publication_precision": "date",
-      "fetched_at": "2026-12-05T23:00:15.204790+00:00",
+      "fetched_at": "2026-12-06T03:48:38.301679+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -230,7 +221,7 @@
       "published_at": "2026-12-04T05:00:00+00:00",
       "publication_date": "2026-12-04",
       "publication_precision": "date",
-      "fetched_at": "2026-12-05T23:00:15.204790+00:00",
+      "fetched_at": "2026-12-06T03:48:38.301679+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -242,7 +233,7 @@
       "published_at": "2026-12-04T05:00:00+00:00",
       "publication_date": "2026-12-04",
       "publication_precision": "date",
-      "fetched_at": "2026-12-05T23:00:15.204790+00:00",
+      "fetched_at": "2026-12-06T03:48:38.301679+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -254,7 +245,7 @@
       "published_at": "2026-12-04T05:00:00+00:00",
       "publication_date": "2026-12-04",
       "publication_precision": "date",
-      "fetched_at": "2026-12-05T23:00:15.204790+00:00",
+      "fetched_at": "2026-12-06T03:48:38.301679+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -266,7 +257,7 @@
       "published_at": "2026-12-04T05:00:00+00:00",
       "publication_date": "2026-12-04",
       "publication_precision": "date",
-      "fetched_at": "2026-12-05T23:00:15.204790+00:00",
+      "fetched_at": "2026-12-06T03:48:38.301679+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -278,7 +269,7 @@
       "published_at": "2026-12-04T05:00:00+00:00",
       "publication_date": "2026-12-04",
       "publication_precision": "date",
-      "fetched_at": "2026-12-05T23:00:15.204790+00:00",
+      "fetched_at": "2026-12-06T03:48:38.301679+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -290,7 +281,7 @@
       "published_at": "2026-12-04T05:00:00+00:00",
       "publication_date": "2026-12-04",
       "publication_precision": "date",
-      "fetched_at": "2026-12-05T23:00:15.204790+00:00",
+      "fetched_at": "2026-12-06T03:48:38.301679+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -302,7 +293,7 @@
       "published_at": "2026-12-04T05:00:00+00:00",
       "publication_date": "2026-12-04",
       "publication_precision": "date",
-      "fetched_at": "2026-12-05T23:00:15.204790+00:00",
+      "fetched_at": "2026-12-06T03:48:38.301679+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -314,7 +305,7 @@
       "published_at": "2026-12-04T05:00:00+00:00",
       "publication_date": "2026-12-04",
       "publication_precision": "date",
-      "fetched_at": "2026-12-05T23:00:15.204790+00:00",
+      "fetched_at": "2026-12-06T03:48:38.301679+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -326,7 +317,7 @@
       "published_at": "2026-12-04T05:00:00+00:00",
       "publication_date": "2026-12-04",
       "publication_precision": "date",
-      "fetched_at": "2026-12-05T23:00:15.204790+00:00",
+      "fetched_at": "2026-12-06T03:48:38.301679+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -338,7 +329,7 @@
       "published_at": "2026-12-04T05:00:00+00:00",
       "publication_date": "2026-12-04",
       "publication_precision": "date",
-      "fetched_at": "2026-12-05T23:00:15.204790+00:00",
+      "fetched_at": "2026-12-06T03:48:38.301679+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -350,7 +341,7 @@
       "published_at": "2026-12-04T05:00:00+00:00",
       "publication_date": "2026-12-04",
       "publication_precision": "date",
-      "fetched_at": "2026-12-05T23:00:15.204790+00:00",
+      "fetched_at": "2026-12-06T03:48:38.301679+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -362,7 +353,7 @@
       "published_at": "2026-12-04T05:00:00+00:00",
       "publication_date": "2026-12-04",
       "publication_precision": "date",
-      "fetched_at": "2026-12-05T23:00:15.204790+00:00",
+      "fetched_at": "2026-12-06T03:48:38.301679+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -374,7 +365,7 @@
       "published_at": "2026-12-04T05:00:00+00:00",
       "publication_date": "2026-12-04",
       "publication_precision": "date",
-      "fetched_at": "2026-12-05T23:00:15.204790+00:00",
+      "fetched_at": "2026-12-06T03:48:38.301679+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -386,7 +377,7 @@
       "published_at": "2026-12-04T05:00:00+00:00",
       "publication_date": "2026-12-04",
       "publication_precision": "date",
-      "fetched_at": "2026-12-05T23:00:15.204790+00:00",
+      "fetched_at": "2026-12-06T03:48:38.301679+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
