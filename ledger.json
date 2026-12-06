@@ -127,9 +127,9 @@
       "sha256": "6847212366431fdbe5ee5cdbb7098f461676a34b6258ff3031f0b75211322fb1",
       "text": "FRB、First Bancorpの銀行合併申請を承認\n\n詳細・出典はこちら👇\nhttps://america-watch.github.io/America-Watch/news/2026-12-06-frb-first-bancorp-merger.html",
       "status": "published",
-      "updated": 1796527272,
-      "next_check": 1796527272,
-      "reason": null
+      "updated": 1796527275,
+      "next_check": 1796528175,
+      "reason": "public_bytes_differ"
     }
   },
   "requests": [
