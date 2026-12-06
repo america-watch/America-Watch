@@ -166,16 +166,16 @@
   "policies": {
     "15m": {
       "remaining": 149,
-      "until": 1796560491,
+      "until": 1796581833,
       "30_day": false
     },
     "24h": {
-      "remaining": 589,
+      "remaining": 586,
       "until": 1796600762,
       "30_day": false
     },
     "30d": {
-      "remaining": 890,
+      "remaining": 887,
       "until": 1798619715,
       "30_day": true
     }
