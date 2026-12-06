@@ -202,3 +202,25 @@ class ProductionTest(unittest.TestCase):
             receive_drafts(site, Path(work))
         git(site, "fetch", "origin", queue_ref)
         self.assertEqual(git(site, "rev-parse", "FETCH_HEAD"), accepted_head)
+        # A later inbox commit has no corresponding event handler invocation.
+        # The next recovery scan discovers it directly from the saved inbox.
+        missed = day + "-missed-event"
+        source = "https://www.example.gov/recovery-source"
+        draft, html = submission(helper.queue, slug=missed, date=day, title="定期回復試験",
+                                 verified_at=now.isoformat())
+        manifest = json.loads((draft / "article.json").read_text())
+        for original in manifest["verified_sources"]:
+            html = html.replace(original.encode(), source.encode())
+        manifest["verified_sources"] = [source]
+        write_json(inbox / f"{missed}.json", {"article": manifest, "html": html.decode()})
+        git(editor, "add", "editorial")
+        git(editor, "commit", "-m", "Save without invoking the event handler")
+        git(editor, "push", "origin", "HEAD:refs/heads/awne/editorial-inbox")
+        git(site, "fetch", "origin", queue_ref)
+        self.assertEqual(git(site, "rev-parse", "FETCH_HEAD"), accepted_head)
+        with TemporaryDirectory() as work:
+            receive_drafts(site, Path(work))
+        git(site, "fetch", "origin", queue_ref)
+        recovered = git(site, "ls-tree", "-r", "--name-only", "FETCH_HEAD").splitlines()
+        self.assertIn(f"queue/{missed}/article.json", recovered)
+        self.assertIn(f"queue/{missed}/article.html", recovered)
