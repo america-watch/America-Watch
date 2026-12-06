@@ -97,6 +97,14 @@ class IntakeTest(unittest.TestCase):
         self.assertEqual(stage(self.site, self.queue, expanded, self.ledger, CONFIG, NOW)[0], [PATH])
         self.assertTrue(transfer.is_file())
 
+    def test_processed_transfer_is_skipped_before_parsing(self):
+        inbox = self.site.parent / "editorial"
+        inbox.mkdir()
+        (inbox / "already-sent.json").write_text("intentionally unreadable")
+        (inbox / "new-draft.json").write_text("intentionally unreadable")
+        held = unpack(inbox, self.site.parent / "expanded", processed={"already-sent"})
+        self.assertEqual(held, {"new-draft.json": "invalid_transfer_json"})
+
     def test_bad_sources_and_daily_limit(self):
         folder, _ = submission(self.drafts, verified_sources=[])
         accepted, held = stage(self.site, self.queue, folder.parent, self.ledger, CONFIG, NOW)

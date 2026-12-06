@@ -9,12 +9,14 @@ from awpe.engine import write_json
 MAX_BYTES = 200_000
 
 
-def unpack(inbox, drafts):
+def unpack(inbox, drafts, *, processed=()):
     if inbox.is_symlink() or drafts.is_symlink():
         raise ValueError("invalid_inbox")
     drafts.mkdir(exist_ok=True)
     held = {}
     for path in sorted(inbox.glob("*.json")):
+        if path.stem in processed:
+            continue
         if path.is_symlink() or not path.is_file() or not SLUG.fullmatch(path.stem):
             held[path.name] = "invalid_transfer_path"
             continue

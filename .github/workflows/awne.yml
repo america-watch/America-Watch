@@ -2,8 +2,14 @@ name: AWNE production
 on:
   pull_request:
     branches: [main]
-    paths: ['awne/**', '.github/workflows/awne.yml']
+    paths: ['awne/**', 'awpe/**', '.github/workflows/awne.yml']
   workflow_dispatch:
+    inputs:
+      mode:
+        description: 'Run collection and intake, or accept new editorial drafts only'
+        type: choice
+        options: [all, intake]
+        default: all
   schedule:
     - cron: '7 * * * *'
     - cron: '23,53 * * * *'
@@ -21,7 +27,7 @@ jobs:
       - run: python3 -m unittest discover -s awne -p 'test_*.py' -v
       - run: python3 -m unittest discover -s awpe -p 'test_*.py' -v
   collect:
-    if: github.ref == 'refs/heads/main' && (github.event_name == 'workflow_dispatch' || github.event.schedule == '7 * * * *')
+    if: github.ref == 'refs/heads/main' && ((github.event_name == 'workflow_dispatch' && inputs.mode != 'intake') || github.event.schedule == '7 * * * *')
     runs-on: ubuntu-latest
     timeout-minutes: 6
     permissions:
