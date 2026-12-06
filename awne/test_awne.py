@@ -164,6 +164,30 @@ class ProductionTest(unittest.TestCase):
         self.assertEqual(json.loads(git(helper.root, "show", "FETCH_HEAD:candidates.json")),
                          {"candidates": ["new", "new"]})
 
+    def test_no_candidate_push_for_timestamp_only_changes(self):
+        helper = fixtures.EngineTest()
+        helper.setUp()
+        self.addCleanup(helper.doCleanups)
+        reports = [
+            ("03:00", "ok", ["one"]),
+            ("04:00", "ok", ["one"]),
+            ("05:00", "http_503", ["one"]),
+            ("06:00", "http_503", []),
+            ("09:00", "http_503", []),
+        ]
+        heads = []
+        for at, status, titles in reports:
+            checked = f"2026-12-06T{at}:00+00:00"
+            report = {"checked_at": checked, "sources": [{"feed": status}],
+                      "candidates": [{"title": title, "fetched_at": checked} for title in titles]}
+            with patch("awne.production.collect", side_effect=lambda action, path, site: write_json(path, report)):
+                with TemporaryDirectory() as work:
+                    collect_and_save(helper.root, Path(work))
+            git(helper.root, "fetch", "origin", CANDIDATE_REF)
+            heads.append(git(helper.root, "rev-parse", "FETCH_HEAD"))
+        self.assertEqual(heads[0], heads[1])
+        self.assertEqual(len(set(heads)), 4)
+
     def test_production_intake_reads_only_the_new_inbox_and_preserves_trial(self):
         helper = fixtures.EngineTest()
         helper.setUp()

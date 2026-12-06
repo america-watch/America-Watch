@@ -1,5 +1,5 @@
 """AWNE production jobs, opt-in through the reviewed main-branch configuration."""
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 import json
 from pathlib import Path
 from tempfile import TemporaryDirectory
@@ -19,6 +19,22 @@ def enabled(mode, flags, branch):
     return branch == "refs/heads/main" and flags.get(PRODUCTION_FLAGS[mode]) is True
 
 
+def candidate_content(snapshot):
+    content = {key: value for key, value in snapshot.items() if key != "checked_at"}
+    content["candidates"] = [
+        {key: value for key, value in candidate.items() if key != "fetched_at"}
+        for candidate in snapshot["candidates"]
+    ]
+    return content
+
+
+def unchanged_recent_snapshot(previous, current):
+    if not previous or not previous.get("checked_at") or not current.get("checked_at"):
+        return False
+    age = datetime.fromisoformat(current["checked_at"]) - datetime.fromisoformat(previous["checked_at"])
+    return timedelta(0) <= age < timedelta(hours=3) and candidate_content(previous) == candidate_content(current)
+
+
 def collect_and_save(root, workspace):
     data = workspace / "data"
     if remote_ref(root, CANDIDATE_REF):
@@ -27,7 +43,13 @@ def collect_and_save(root, workspace):
         tree = git(root, "mktree", stdin="")
         commit = git(root, "commit-tree", tree, stdin="AWNE: initialize candidate store\n")
         git(root, "worktree", "add", "--detach", str(data), commit)
-    collect("collect", data / "candidates.json", root)
+    path = data / "candidates.json"
+    previous = path.read_bytes() if path.is_file() else None
+    collect("collect", path, root)
+    if previous and unchanged_recent_snapshot(json.loads(previous), json.loads(path.read_bytes())):
+        path.write_bytes(previous)
+        print("AWNE: candidate snapshot unchanged; no Git update")
+        return
     git(data, "add", "candidates.json")
     git(data, "commit", "-m", "AWNE: update editorial candidates")
     git(data, "push", "origin", f"HEAD:{CANDIDATE_REF}")
