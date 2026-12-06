@@ -1,0 +1,13 @@
+name: AWNE live inbox proof signal
+on:
+  push:
+    branches: [awne/editorial-inbox]
+    paths: ['editorial/probes/live-relay-proof.json']
+permissions: {}
+jobs:
+  signal:
+    if: github.repository == 'america-watch/America-Watch' && github.ref == 'refs/heads/awne/editorial-inbox'
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - run: echo 'Live inbox proof marker saved'

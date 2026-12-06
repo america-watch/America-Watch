@@ -1,0 +1,33 @@
+name: AWNE live relay proof
+on:
+  workflow_run:
+    workflows: ['AWNE live inbox proof signal']
+    branches: [awne/editorial-inbox]
+    types: [completed]
+permissions:
+  contents: read
+jobs:
+  verify:
+    if: >-
+      github.ref == 'refs/heads/main' &&
+      github.repository == 'america-watch/America-Watch' &&
+      github.event.workflow_run.conclusion == 'success' &&
+      github.event.workflow_run.event == 'push' &&
+      github.event.workflow_run.head_repository.full_name == github.repository &&
+      github.event.workflow_run.head_branch == 'awne/editorial-inbox' &&
+      github.event.workflow_run.path == '.github/workflows/awne-live-relay-proof-signal.yml'
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+          persist-credentials: false
+      - name: Verify the saved marker and run isolated intake
+        env:
+          SIGNAL_SHA: ${{ github.event.workflow_run.head_sha }}
+        run: |
+          [[ "$SIGNAL_SHA" =~ ^[0-9a-f]{40}$ ]]
+          git fetch --no-tags origin "$SIGNAL_SHA"
+          git show 'FETCH_HEAD:editorial/probes/live-relay-proof.json' | jq -e '. == {"kind":"awne-live-relay-proof"}'
+          python3 -m unittest awne.test_awne.ProductionTest.test_production_intake_reads_only_the_new_inbox_and_preserves_trial -v
