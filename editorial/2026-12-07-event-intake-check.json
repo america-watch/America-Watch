@@ -1,0 +1,15 @@
+{
+  "article": {
+    "date": "2026-12-07",
+    "category": "経済",
+    "path": "news/2026-12-07-event-intake-check.html",
+    "title": "自動受付の合成データ",
+    "summary": "隔離環境で原稿の受付を確認するための合成データです。",
+    "story_id": "event-intake-check",
+    "verified_at": "2026-12-06T19:43:57+00:00",
+    "verified_sources": [
+      "https://example.org/isolated-intake-fixture"
+    ]
+  },
+  "html": "<!doctype html><html><head><meta charset=\"utf-8\"><link rel=\"canonical\" href=\"https://america-watch.github.io/America-Watch/news/2026-12-07-event-intake-check.html\"><meta name=\"og:type\" content=\"article\"><meta name=\"og:url\" content=\"https://america-watch.github.io/America-Watch/news/2026-12-07-event-intake-check.html\"><meta name=\"og:site_name\" content=\"America Watch\"><meta name=\"og:title\" content=\"自動受付の合成データ\"><meta name=\"og:description\" content=\"隔離環境で原稿の受付を確認するための合成データです。\"><meta name=\"twitter:site\" content=\"@watch_americaJP\"><meta name=\"twitter:title\" content=\"自動受付の合成データ\"><meta name=\"twitter:description\" content=\"隔離環境で原稿の受付を確認するための合成データです。\"><meta name=\"twitter:card\" content=\"summary\"></head><body><p>隔離環境で原稿の受付を確認するための合成データです。</p><a href=\"https://example.org/isolated-intake-fixture\">試験用出典</a></body></html>"
+}
