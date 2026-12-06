@@ -51,6 +51,17 @@ class CollectorTest(unittest.TestCase):
         self.assertTrue(items[0]["requires_document_hunter_check"])
         self.assertEqual(items[0]["status"], "unverified")
 
+    @patch("awne.collector.get")
+    def test_access_hold_stays_off_network_in_collection_and_probe(self, get):
+        source = {"name": "Agency", "mode": "access-hold", "feed": "https://example.org/feed",
+                  "hold_reason": "robots_disallow"}
+        for probe in (False, True):
+            status, rows = inspect(source, NOW, probe)
+            self.assertEqual(status["feed"], "access-hold")
+            self.assertEqual(status["hold_reason"], "robots_disallow")
+            self.assertEqual(rows, [])
+        get.assert_not_called()
+
     @patch("awne.collector.get", side_effect=TimeoutError)
     def test_feed_timeout_is_isolated_and_retried(self, get):
         state, rows = inspect({"name": "Agency", "mode": "collect", "feed": "https://example.org/feed"}, NOW, False)

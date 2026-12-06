@@ -181,7 +181,10 @@ def inspect(source, now, probe):
     mode = source["mode"]
     status = {"source": source["name"], "mode": mode, "feed_url": source["feed"]}
     if mode not in {"collect", "probe"}:
-        return status | {"feed": mode, "article": "not_requested"}, []
+        status.update(feed=mode, article="not_requested")
+        if source.get("hold_reason"):
+            status["hold_reason"] = source["hold_reason"]
+        return status, []
     if mode == "probe" and not probe:
         return status | {"feed": "policy_review_pending", "article": "not_requested"}, []
     attempts = 2 if mode == "collect" else 1

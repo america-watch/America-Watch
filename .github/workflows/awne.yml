@@ -30,6 +30,11 @@ jobs:
           persist-credentials: false
       - run: python3 -m unittest discover -s awne -p 'test_*.py' -v
       - run: python3 -m unittest discover -s awpe -p 'test_*.py' -v
+      - name: Rehearse source collection without publishing
+        run: |
+          python3 -m awne.collector collect "$RUNNER_TEMP/awne-candidates.json" .
+          jq -c '{working: [.sources[] | select(.feed == "ok") | .source], held: [.sources[] | select(.feed == "access-hold") | .source], candidates: (.candidates | length)}' "$RUNNER_TEMP/awne-candidates.json"
+
   collect:
     if: github.ref == 'refs/heads/main' && ((github.event_name == 'workflow_dispatch' && inputs.mode != 'intake') || github.event.schedule == '7 * * * *')
     runs-on: ubuntu-latest
