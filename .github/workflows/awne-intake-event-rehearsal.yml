@@ -1,0 +1,20 @@
+name: AWNE isolated intake event
+on:
+  push:
+    branches: [awne/intake-event-rehearsal]
+    paths: ['editorial/rehearsal-event.json']
+permissions:
+  contents: read
+jobs:
+  verify:
+    if: github.repository == 'america-watch/America-Watch' && github.ref == 'refs/heads/awne/intake-event-rehearsal'
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - name: Verify the synthetic editorial event
+        run: |
+          python3 -c 'import json; from pathlib import Path; assert json.loads(Path("editorial/rehearsal-event.json").read_text()) == {"kind": "isolated-intake-event"}'
+          python3 -m unittest discover -s awne -p 'test_*.py' -q
