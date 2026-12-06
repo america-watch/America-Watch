@@ -110,12 +110,14 @@
       "story": "fda-augason-vegetable-medley-recall",
       "sha256": "e9ed5ceb5d917eb504a9c946d1d9600f5b6673140397d6fae69266c36819c2ee",
       "text": "米ブルーチップ・グループ、未表示の小麦で缶入り野菜を回収\n\n詳細・出典はこちら👇\nhttps://america-watch.github.io/America-Watch/news/2026-12-06-fda-augason-vegetable-medley-recall.html",
-      "status": "in_flight",
-      "updated": 1796528933,
-      "next_check": 1796528933,
+      "status": "sent",
+      "updated": 1796528937,
+      "next_check": 1796528937,
       "reason": null,
       "first_attempt": 1796528933,
-      "sent_attempt": 1796528933
+      "sent_attempt": 1796528933,
+      "created_by_awpe": true,
+      "buffer_id": "6b14db27917a597feb85b92b"
     },
     "news/2026-12-06-frb-first-bancorp-merger.html": {
       "row": {
