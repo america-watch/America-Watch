@@ -49,3 +49,16 @@ PRのAWNEに workflow_run の受信を追加した。切替時には awne/templa
 同じ公開処理で確定した記事は、従来の1記事1回から、公開バッチ全体で1回の配信台帳更新にまとめた。2記事の隔離試験で、実際の台帳コミット数が2回から1回に減る構成であることと、両記事の状態が保存され、Buffer送信が発生しないことを確認した。送信前のin_flight、API使用量、送信結果の保存は従来どおり。
 
 候補収集の公開日時・記事内容・収集エラー等に差がなく、前回保存から3時間未満なら、checked_at と fetched_at の変化だけを理由にデータブランチを更新しない。観測状況は毎回のActionsログに残し、変更がなくても3時間に達した次の実行で保存する。隔離Gitで、時刻のみ更新は同じ先端、収集エラーの変化・候補の除外・3時間経過は新規コミットになることを確認した。
+
+## 取得保留6経路の代替確認
+
+| 機関 | 別の公式経路と実測 | 判断 |
+| --- | --- | --- |
+| BLS | [公開データAPI](https://www.bls.gov/developers/)の失業率系列テストは収集器の robots 判定で保留 | 設定変更なし |
+| BEA | [公表一覧](https://www.bea.gov/news/current-releases)と[郡別GDP・個人所得](https://www.bea.gov/news/2026/gdp-county-and-personal-income-county-2025)のHTMLを取得。[データAPI](https://apps.bea.gov/API/docs/index.htm)は登録IDが必要 | 公式HTMLを取得候補にする |
+| HHS | [公式報道室](https://www.hhs.gov/press-room/index.html)と[司法省との共同発表](https://www.hhs.gov/press-room/doj-hhs-announce-temporary-schedule-i-controls-enhanced-7-oh-related-opioids.html)のHTMLを取得 | 公式HTMLを取得候補にする |
+| DOL | [公式ニュース一覧](https://www.dol.gov/newsroom/releases)は403。[Federal Register API](https://www.federalregister.gov/developers/documentation/api/v1)のDOL規則クエリは3件取得 | 既存Federal Register経路を規則情報に活用 |
+| 国務省 | 試した広報経路は robots.txt の確認が403 | 保留 |
+| SEC | [EDGARデータAPI案内](https://data.sec.gov/)のHTMLを取得。提出書類のデータ経路で、広報フィードの代替としては未確認 | 保留 |
+
+BEAとHHSのHTML取得は開発環境の実測。GitHub Actionsでの定期取得や候補抽出は未検証で、収集設定には追加していない。
