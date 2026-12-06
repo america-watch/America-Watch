@@ -196,3 +196,9 @@ class ProductionTest(unittest.TestCase):
         self.assertIn(f"queue/{day}-real-test/article.json", files)
         self.assertFalse(any("rehearsal" in path for path in files))
         self.assertTrue((inbox / f"{day}-rehearsal.json").is_file())
+        accepted_head = git(site, "rev-parse", "FETCH_HEAD")
+        # A later recovery scan sees the same inbox, even if the event was delivered twice.
+        with TemporaryDirectory() as work:
+            receive_drafts(site, Path(work))
+        git(site, "fetch", "origin", queue_ref)
+        self.assertEqual(git(site, "rev-parse", "FETCH_HEAD"), accepted_head)
