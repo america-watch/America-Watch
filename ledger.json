@@ -111,9 +111,9 @@
       "sha256": "e9ed5ceb5d917eb504a9c946d1d9600f5b6673140397d6fae69266c36819c2ee",
       "text": "米ブルーチップ・グループ、未表示の小麦で缶入り野菜を回収\n\n詳細・出典はこちら👇\nhttps://america-watch.github.io/America-Watch/news/2026-12-06-fda-augason-vegetable-medley-recall.html",
       "status": "published",
-      "updated": 1796527271,
-      "next_check": 1796527271,
-      "reason": null
+      "updated": 1796527273,
+      "next_check": 1796528173,
+      "reason": "public_bytes_differ"
     },
     "news/2026-12-06-frb-first-bancorp-merger.html": {
       "row": {
