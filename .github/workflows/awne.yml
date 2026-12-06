@@ -35,6 +35,8 @@ jobs:
           python3 -m awne.collector collect "$RUNNER_TEMP/awne-candidates.json" .
           jq -c '{working: [.sources[] | select(.feed == "ok") | .source], held: [.sources[] | select(.feed == "access-hold") | .source], candidates: (.candidates | length)}' "$RUNNER_TEMP/awne-candidates.json"
 
+      - name: Probe official HTML alternatives
+        run: python3 -m awne.probe_official_html
   collect:
     if: github.ref == 'refs/heads/main' && ((github.event_name == 'workflow_dispatch' && inputs.mode != 'intake') || github.event.schedule == '7 * * * *')
     runs-on: ubuntu-latest
