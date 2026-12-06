@@ -10,6 +10,10 @@ on:
         type: choice
         options: [all, intake]
         default: all
+  workflow_run:
+    workflows: ['AWNE editorial inbox signal']
+    branches: [awne/editorial-inbox]
+    types: [completed]
   schedule:
     - cron: '7 * * * *'
     - cron: '23,53 * * * *'
@@ -41,7 +45,16 @@ jobs:
           ref: main
       - run: python3 -m awne.production collect "$GITHUB_REF"
   intake:
-    if: github.ref == 'refs/heads/main' && (github.event_name == 'workflow_dispatch' || github.event_name == 'schedule')
+    if: >-
+      github.ref == 'refs/heads/main' &&
+      (github.event_name == 'workflow_dispatch' || github.event_name == 'schedule' ||
+       (github.event_name == 'workflow_run' &&
+        vars.AWNE_INBOX_EVENTS_ENABLED == 'true' &&
+        github.event.workflow_run.conclusion == 'success' &&
+        github.event.workflow_run.event == 'push' &&
+        github.event.workflow_run.head_repository.full_name == github.repository &&
+        github.event.workflow_run.head_branch == 'awne/editorial-inbox' &&
+        github.event.workflow_run.path == '.github/workflows/awne-editorial-inbox.yml'))
     runs-on: ubuntu-latest
     timeout-minutes: 6
     permissions:
