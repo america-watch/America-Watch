@@ -2,7 +2,7 @@ name: AWNE isolated intake event
 on:
   push:
     branches: [awne/intake-event-rehearsal]
-    paths: ['editorial/rehearsal-event.json']
+    paths: ['editorial/2026-12-07-event-intake-check.json']
 permissions:
   contents: read
 jobs:
@@ -14,7 +14,5 @@ jobs:
       - uses: actions/checkout@v5
         with:
           persist-credentials: false
-      - name: Verify the synthetic editorial event
-        run: |
-          python3 -c 'import json; from pathlib import Path; assert json.loads(Path("editorial/rehearsal-event.json").read_text()) == {"kind": "isolated-intake-event"}'
-          python3 -m unittest discover -s awne -p 'test_*.py' -q
+      - name: Accept the exact saved envelope using a runner-local Git remote
+        run: python3 -m awne.event_intake_rehearsal
