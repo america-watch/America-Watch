@@ -128,22 +128,52 @@ def alert(message, level="warning"):
             print(f"- {message}", file=output)
 
 
-def post_text(title, url):
-    # X treats a shortened URL as 23 characters. Counting non-Latin text as
-    # two units is conservative and keeps the title plus fixed suffix below 280.
+# X/twitter-text v3: standard posts allow 280 weighted units and the
+# canonical article link consumes 23. Counting individual emoji codepoints
+# is deliberately conservative for multi-codepoint emoji.
+X_LIMIT = 280
+X_URL_WEIGHT = 23
+_X_SINGLE = ((0, 4351), (8192, 8205), (8208, 8223), (8242, 8247))
+_X_LINK_LIKE = re.compile(r"[a-z0-9-]+(?:\.[a-z0-9-]+)*\.[a-z]{2,}", re.I)
+
+
+def x_weight(text):
+    def units(value):
+        return sum(1 if any(low <= ord(c) <= high for low, high in _X_SINGLE) else 2 for c in value)
+    # Guard against X recognizing a short bare domain in otherwise plain text.
+    return units(text) + sum(max(0, X_URL_WEIGHT - units(m[0])) for m in _X_LINK_LIKE.finditer(text))
+
+
+def fit_x_text(text, limit):
+    if x_weight(text) <= limit:
+        return text
+    end = 0
+    for i in range(1, len(text) + 1):
+        if x_weight(text[:i].rstrip() + "…") > limit:
+            break
+        end = i
+    prefix = text[:end].rstrip()
+    # Prefer a complete sentence if doing so leaves little unused space.
+    boundary = max(prefix.rfind(c) for c in "。！？") + 1
+    if boundary and x_weight(prefix[:boundary]) >= limit - 12:
+        return prefix[:boundary]
+    return prefix + "…"
+
+
+def post_text(title, url, summary=""):
     if any(ord(character) < 32 for character in title) or "http" in title.lower():
         raise ArticleError("invalid_x_title")
+    title = title.strip()
+    summary = " ".join(re.sub(r"https?://\S+", "", summary, flags=re.I).split())
     suffix = "\n\n" + URL_PROMPT + "\n"
-    limit = 280 - 23 - sum(1 if ord(character) <= 0x7F else 2 for character in suffix) - 2
-    shortened = ""
-    for character in title:
-        limit -= 1 if ord(character) <= 0x7F else 2
-        if limit < 0:
-            break
-        shortened += character
-    if shortened != title:
-        shortened = shortened.rstrip() + "…"
-    return shortened + suffix + url
+    budget = X_LIMIT - X_URL_WEIGHT - x_weight(suffix)
+    if not summary or title.rstrip("。") == summary.rstrip("。"):
+        return fit_x_text(title, budget) + suffix + url
+    if x_weight(title + "\n" + summary) > budget:
+        # Preserve room for the article's verified context, not just its headline.
+        title = fit_x_text(title, min(budget // 2, max(56, budget - 1 - x_weight(summary))))
+    summary = fit_x_text(summary, budget - 1 - x_weight(title))
+    return title + "\n" + summary + suffix + url
 
 
 def index_rows(root):
@@ -281,7 +311,7 @@ class Engine:
                     self.root, "log", "-1", "--format=%H", "--", row["path"]
                 ):
                     raise ArticleError("previously_published_path")
-                text = post_text(row["title"], self.config["base_url"] + row["path"])
+                text = post_text(row["title"], self.config["base_url"] + row["path"], row["summary"])
             except (ArticleError, TypeError, ValueError, OSError) as error:
                 reason = str(error) if isinstance(error, ArticleError) else "invalid_submission"
                 if self.data["queue_errors"].get(folder.name) != reason:
