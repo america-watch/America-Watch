@@ -136,6 +136,21 @@
       "reason": "buffer_history_no_match",
       "first_attempt": 1796528938,
       "sent_attempt": 1796528938
+    },
+    "news/2026-12-07-pacaf-it-contract-fraud.html": {
+      "row": {
+        "date": "2026-12-07",
+        "category": "政治・選挙・司法",
+        "path": "news/2026-12-07-pacaf-it-contract-fraud.html",
+        "title": "米太平洋空軍のIT調達で1400万ドル以上の過払い、契約業者が有罪答弁",
+        "summary": "米司法省は12月4日、太平洋空軍のIT契約を巡る詐欺や贈賄、入札談合などでテキサス州の契約業者が有罪答弁したと発表した。"
+      },
+      "story": "pacaf-it-contract-fraud",
+      "sha256": "df918380f643c5273bab1275893ff91303e0379279d670919330281a41452704",
+      "text": "米太平洋空軍のIT調達で1400万ドル以上の過払い、契約業者が有罪答弁\n\n詳細・出典はこちら👇\nhttps://america-watch.github.io/America-Watch/news/2026-12-07-pacaf-it-contract-fraud.html",
+      "status": "staged",
+      "updated": 1796603978,
+      "next_check": 0
     }
   },
   "requests": [
