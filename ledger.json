@@ -148,12 +148,14 @@
       "story": "pacaf-it-contract-fraud",
       "sha256": "df918380f643c5273bab1275893ff91303e0379279d670919330281a41452704",
       "text": "米太平洋空軍のIT調達で1400万ドル以上の過払い、契約業者が有罪答弁\n\n詳細・出典はこちら👇\nhttps://america-watch.github.io/America-Watch/news/2026-12-07-pacaf-it-contract-fraud.html",
-      "status": "in_flight",
-      "updated": 1796613377,
-      "next_check": 1796613377,
+      "status": "sent",
+      "updated": 1796613382,
+      "next_check": 1796613382,
       "reason": null,
       "first_attempt": 1796613377,
-      "sent_attempt": 1796613377
+      "sent_attempt": 1796613377,
+      "created_by_awpe": true,
+      "buffer_id": "6b162503c54b0ff2c97cb21b"
     }
   },
   "requests": [
