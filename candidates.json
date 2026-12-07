@@ -1,55 +1,6 @@
 {
-  "checked_at": "2026-12-06T21:44:42.995901+00:00",
+  "checked_at": "2026-12-07T03:15:53.601282+00:00",
   "sources": [
-    {
-      "source": "Breitbart",
-      "mode": "policy-hold",
-      "feed_url": "https://www.breitbart.com/feed/",
-      "feed": "policy-hold",
-      "article": "not_requested"
-    },
-    {
-      "source": "New York Post",
-      "mode": "policy-hold",
-      "feed_url": "https://nypost.com/feed/",
-      "feed": "policy-hold",
-      "article": "not_requested"
-    },
-    {
-      "source": "The Daily Wire",
-      "mode": "probe",
-      "feed_url": "https://www.dailywire.com/feeds/rss.xml",
-      "feed": "policy_review_pending",
-      "article": "not_requested"
-    },
-    {
-      "source": "Newsmax",
-      "mode": "policy-hold",
-      "feed_url": "https://www.newsmax.com/rss/Newsmax-Headline-News/20/",
-      "feed": "policy-hold",
-      "article": "not_requested"
-    },
-    {
-      "source": "The Federalist",
-      "mode": "probe",
-      "feed_url": "https://thefederalist.com/feed/",
-      "feed": "policy_review_pending",
-      "article": "not_requested"
-    },
-    {
-      "source": "TheBlaze",
-      "mode": "policy-hold",
-      "feed_url": "https://www.theblaze.com/feeds/feed.rss",
-      "feed": "policy-hold",
-      "article": "not_requested"
-    },
-    {
-      "source": "Washington Examiner",
-      "mode": "probe",
-      "feed_url": "https://www.washingtonexaminer.com/feed/",
-      "feed": "policy_review_pending",
-      "article": "not_requested"
-    },
     {
       "source": "Federal Reserve",
       "mode": "collect",
@@ -195,14 +146,14 @@
       "newest": "2026-12-02T05:00:00+00:00"
     }
   ],
-  "excluded_published_source": 1,
+  "excluded_published_source": 2,
   "candidates": [
     {
       "url": "https://wwwnc.cdc.gov/eid/article/32/14/26-1646_article",
       "source": "CDC EID",
       "title": "New Science, Collaborations, and Infrastructure to Prevent and Control Vector-Borne Diseases in the United States",
       "published_at": "2026-12-04T17:41:23+00:00",
-      "fetched_at": "2026-12-06T21:44:42.995901+00:00",
+      "fetched_at": "2026-12-07T03:15:53.601282+00:00",
       "category": "健康・公衆衛生",
       "status": "unverified"
     },
@@ -220,7 +171,7 @@
       "source": "Department of Justice",
       "title": "Michigan Man Arrested for Sexual Exploitation of a Minor",
       "published_at": "2026-12-04T12:00:00+00:00",
-      "fetched_at": "2026-12-06T21:44:42.995901+00:00",
+      "fetched_at": "2026-12-07T03:15:53.601282+00:00",
       "category": "政治・選挙・司法",
       "status": "unverified"
     },
@@ -256,16 +207,7 @@
       "source": "Department of Justice",
       "title": "DOJ, HHS Announce Temporary Schedule I Controls for Enhanced 7-OH and Related Opioids",
       "published_at": "2026-12-04T12:00:00+00:00",
-      "fetched_at": "2026-12-06T21:44:42.995901+00:00",
-      "category": "政治・選挙・司法",
-      "status": "unverified"
-    },
-    {
-      "url": "https://www.justice.gov/opa/pr/contractor-pleads-guilty-conspiracy-involving-wire-fraud-money-laundering-bribery-and-bid",
-      "source": "Department of Justice",
-      "title": "Contractor Pleads Guilty to Conspiracy Involving Wire Fraud, Money Laundering, Bribery, and Bid Rigging Related to Information Technology Contracts for the U.S. Air Force",
-      "published_at": "2026-12-04T12:00:00+00:00",
-      "fetched_at": "2026-12-06T21:44:42.995901+00:00",
+      "fetched_at": "2026-12-07T03:15:53.601282+00:00",
       "category": "政治・選挙・司法",
       "status": "unverified"
     },
@@ -276,7 +218,7 @@
       "published_at": "2026-12-04T05:00:00+00:00",
       "publication_date": "2026-12-04",
       "publication_precision": "date",
-      "fetched_at": "2026-12-06T21:44:42.995901+00:00",
+      "fetched_at": "2026-12-07T03:15:53.601282+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -288,7 +230,7 @@
       "published_at": "2026-12-04T05:00:00+00:00",
       "publication_date": "2026-12-04",
       "publication_precision": "date",
-      "fetched_at": "2026-12-06T21:44:42.995901+00:00",
+      "fetched_at": "2026-12-07T03:15:53.601282+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -300,7 +242,7 @@
       "published_at": "2026-12-04T05:00:00+00:00",
       "publication_date": "2026-12-04",
       "publication_precision": "date",
-      "fetched_at": "2026-12-06T21:44:42.995901+00:00",
+      "fetched_at": "2026-12-07T03:15:53.601282+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -312,7 +254,7 @@
       "published_at": "2026-12-04T05:00:00+00:00",
       "publication_date": "2026-12-04",
       "publication_precision": "date",
-      "fetched_at": "2026-12-06T21:44:42.995901+00:00",
+      "fetched_at": "2026-12-07T03:15:53.601282+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -324,7 +266,7 @@
       "published_at": "2026-12-04T05:00:00+00:00",
       "publication_date": "2026-12-04",
       "publication_precision": "date",
-      "fetched_at": "2026-12-06T21:44:42.995901+00:00",
+      "fetched_at": "2026-12-07T03:15:53.601282+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -336,7 +278,7 @@
       "published_at": "2026-12-04T05:00:00+00:00",
       "publication_date": "2026-12-04",
       "publication_precision": "date",
-      "fetched_at": "2026-12-06T21:44:42.995901+00:00",
+      "fetched_at": "2026-12-07T03:15:53.601282+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -348,7 +290,7 @@
       "published_at": "2026-12-04T05:00:00+00:00",
       "publication_date": "2026-12-04",
       "publication_precision": "date",
-      "fetched_at": "2026-12-06T21:44:42.995901+00:00",
+      "fetched_at": "2026-12-07T03:15:53.601282+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -360,7 +302,7 @@
       "published_at": "2026-12-04T05:00:00+00:00",
       "publication_date": "2026-12-04",
       "publication_precision": "date",
-      "fetched_at": "2026-12-06T21:44:42.995901+00:00",
+      "fetched_at": "2026-12-07T03:15:53.601282+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -372,7 +314,7 @@
       "published_at": "2026-12-04T05:00:00+00:00",
       "publication_date": "2026-12-04",
       "publication_precision": "date",
-      "fetched_at": "2026-12-06T21:44:42.995901+00:00",
+      "fetched_at": "2026-12-07T03:15:53.601282+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -384,7 +326,7 @@
       "published_at": "2026-12-04T05:00:00+00:00",
       "publication_date": "2026-12-04",
       "publication_precision": "date",
-      "fetched_at": "2026-12-06T21:44:42.995901+00:00",
+      "fetched_at": "2026-12-07T03:15:53.601282+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -396,7 +338,7 @@
       "published_at": "2026-12-04T05:00:00+00:00",
       "publication_date": "2026-12-04",
       "publication_precision": "date",
-      "fetched_at": "2026-12-06T21:44:42.995901+00:00",
+      "fetched_at": "2026-12-07T03:15:53.601282+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -408,7 +350,7 @@
       "published_at": "2026-12-04T05:00:00+00:00",
       "publication_date": "2026-12-04",
       "publication_precision": "date",
-      "fetched_at": "2026-12-06T21:44:42.995901+00:00",
+      "fetched_at": "2026-12-07T03:15:53.601282+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -420,7 +362,7 @@
       "published_at": "2026-12-04T05:00:00+00:00",
       "publication_date": "2026-12-04",
       "publication_precision": "date",
-      "fetched_at": "2026-12-06T21:44:42.995901+00:00",
+      "fetched_at": "2026-12-07T03:15:53.601282+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -432,7 +374,7 @@
       "published_at": "2026-12-04T05:00:00+00:00",
       "publication_date": "2026-12-04",
       "publication_precision": "date",
-      "fetched_at": "2026-12-06T21:44:42.995901+00:00",
+      "fetched_at": "2026-12-07T03:15:53.601282+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -444,7 +386,7 @@
       "published_at": "2026-12-04T05:00:00+00:00",
       "publication_date": "2026-12-04",
       "publication_precision": "date",
-      "fetched_at": "2026-12-06T21:44:42.995901+00:00",
+      "fetched_at": "2026-12-07T03:15:53.601282+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
