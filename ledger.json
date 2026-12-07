@@ -168,9 +168,10 @@
       "story": "bolton-espionage-sentence",
       "sha256": "a4c558e2dc202d5a622c110e3f1ed212417a59cbec9618db722eb8ca557839ee",
       "text": "ボルトン元米大統領補佐官に禁錮6カ月、機密情報の送信・保管で\n\n詳細・出典はこちら👇\nhttps://america-watch.github.io/America-Watch/news/2026-12-07-bolton-espionage-sentence.html",
-      "status": "staged",
-      "updated": 1796633883,
-      "next_check": 0
+      "status": "published",
+      "updated": 1796655595,
+      "next_check": 1796655595,
+      "reason": null
     }
   },
   "requests": [
