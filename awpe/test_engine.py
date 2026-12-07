@@ -8,7 +8,7 @@ from unittest.mock import Mock, patch
 
 from awpe.articles import ArticleError, JST, digest, read_submission, verify_public
 from awpe.buffer import Buffer, BufferError, read_policies, retry_after
-from awpe.engine import GitFailure, push_checkpoint, Engine, Ledger, git, initial_ledger, initialize, jst_date, post_text, production_enabled, stage_publication, write_json
+from awpe.engine import GitFailure, push_checkpoint, Engine, Ledger, git, initial_ledger, initialize, jst_date, post_text, production_enabled, stage_publication, write_json, x_weight
 
 
 CONFIG = json.loads(Path("awpe/config.json").read_text(encoding="utf-8"))
@@ -151,6 +151,34 @@ class EngineTest(unittest.TestCase):
         self.engine.buffer.send.assert_not_called()
         self.assertEqual(self.ledger.data["articles"][PATH]["next_check"], self.now + 900)
 
+    def test_x_post_sends_article_summary_with_link(self):
+        submission(self.queue)
+        self.engine.run()
+        text, = self.engine.buffer.send.call_args.args
+        self.assertIn(ROW["title"] + "\n" + ROW["summary"], text)
+        self.assertTrue(text.endswith(BASE + PATH))
+        self.assertLessEqual(x_weight(text.removesuffix(BASE + PATH)) + 23, 280)
+
+    def test_x_budget_with_long_japanese_and_ascii(self):
+        url = BASE + PATH
+        text = post_text("米国の動き" * 100, url, "新制度は preliminary rule で、来月から見直し。" * 100)
+        self.assertIn("\n新制度", text)
+        self.assertTrue(text.endswith(url))
+        self.assertIn("…", text)
+        self.assertLessEqual(x_weight(text.removesuffix(url)) + 23, 280)
+        exact = post_text("朝のニュース", url, "続" * 300)
+        self.assertLessEqual(x_weight(exact.removesuffix(url)) + 23, 280)
+        self.assertGreaterEqual(x_weight(exact.removesuffix(url)) + 23, 279)
+
+    def test_x_formatter_avoids_duplicate_text_and_extra_link(self):
+        url = BASE + PATH
+        text = post_text("当局が調査を発表", url, "当局が調査を発表。")
+        self.assertEqual(text.count("当局が調査を発表"), 1)
+        text = post_text("短い見出し", url, "原文の要点 https://example.com/source")
+        self.assertIn("原文の要点", text)
+        self.assertNotIn("example.com/source", text)
+        self.assertTrue(text.endswith(url))
+
     def test_unknown_response_is_reconciled_without_resend(self):
         submission(self.queue)
         self.engine.buffer.send.side_effect = BufferError("buffer_transport_or_json")
@@ -162,7 +190,7 @@ class EngineTest(unittest.TestCase):
         self.engine.buffer.history.side_effect = None
         self.engine.buffer.history.return_value = {
             "edges": [{"node": {"id": "delivered", "channelId": CONFIG["channel"], "status": "sent",
-                                "text": post_text(ROW["title"], BASE + PATH)}}],
+                                "text": post_text(ROW["title"], BASE + PATH, ROW["summary"])}}],
             "pageInfo": {"hasNextPage": False},
         }
         self.engine.run()
