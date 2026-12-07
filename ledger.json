@@ -176,6 +176,21 @@
       "sent_attempt": 1796655650,
       "created_by_awpe": true,
       "buffer_id": "6b16ca26d4e0b52ed991ead7"
+    },
+    "news/2026-12-07-cdc-vector-borne-disease-review.html": {
+      "row": {
+        "date": "2026-12-07",
+        "category": "健康・公衆衛生",
+        "path": "news/2026-12-07-cdc-vector-borne-disease-review.html",
+        "title": "米国の媒介感染症、10年間で報告100万件超　実態はさらに多いと専門家",
+        "summary": "CDCの学術誌に12月4日掲載された早期公開の論考は、蚊やマダニなどが媒介する感染症の報告件数と実際の患者数に大きな隔たりがあると指摘した。"
+      },
+      "story": "cdc-vector-borne-disease-review",
+      "sha256": "ee8a41a22ee83c154051f0c59d32fe490df2586e93689d1b1b6a0d1078b74145",
+      "text": "米国の媒介感染症、10年間で報告100万件超　実態はさらに多いと専門家\nCDCの学術誌に12月4日掲載された早期公開の論考は、蚊やマダニなどが媒介する感染症の報告件数と実際の患者数に大きな隔たりがあると指摘した。\n\n詳細・出典はこちら👇\nhttps://america-watch.github.io/America-Watch/news/2026-12-07-cdc-vector-borne-disease-review.html",
+      "status": "staged",
+      "updated": 1796683788,
+      "next_check": 0
     }
   },
   "requests": [
