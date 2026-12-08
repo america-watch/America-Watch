@@ -268,12 +268,14 @@
       "story": "census-qfr-2026-q3-manufacturing",
       "sha256": "468ff486ed1486248a3ba681d66a390e60f6eb7fa1112fde3170e9b1c6f8465f",
       "text": "米製造業の税引き後利益、前年同期比約90％増　2026年第3四半期\n米国勢調査局が12月7日に発表した企業財務統計によると、米製造業の税引き後利益は季節調整済みで4,554億ドルとなった。\n\n詳細・出典はこちら👇\nhttps://america-watch.github.io/America-Watch/news/2026-12-08-census-qfr-2026-q3-manufacturing.html",
-      "status": "in_flight",
-      "updated": 1796747512,
-      "next_check": 1796747512,
+      "status": "sent",
+      "updated": 1796747517,
+      "next_check": 1796747517,
       "reason": null,
       "first_attempt": 1796747512,
-      "sent_attempt": 1796747512
+      "sent_attempt": 1796747512,
+      "created_by_awpe": true,
+      "buffer_id": "6b1830fa55ae989b3c7b8e91"
     },
     "news/2026-12-08-doj-united-cartels-superseding-indictment.html": {
       "row": {
