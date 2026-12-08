@@ -336,18 +336,18 @@
   "queue_errors": {},
   "policies": {
     "15m": {
-      "remaining": 149,
-      "until": 1796748410,
+      "remaining": 148,
+      "until": 1796748413,
       "30_day": false
     },
     "24h": {
-      "remaining": 506,
-      "until": 1796777410,
+      "remaining": 505,
+      "until": 1796777412,
       "30_day": false
     },
     "30d": {
-      "remaining": 2735,
-      "until": 1798619714,
+      "remaining": 2734,
+      "until": 1798619717,
       "30_day": true
     }
   }
