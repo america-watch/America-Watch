@@ -248,10 +248,12 @@
       "story": "eia-pacific-northwest-fuel-supply",
       "sha256": "670a62c49afba8a1cd5d62b0ed282568701db5a537105f060685dc122acad2e3",
       "text": "米西海岸の燃料供給、ワシントン州の5製油所が支える　精製能力の27％\n米エネルギー情報局（EIA）は12月7日、ワシントン州の製油所が地域内の需要を上回る燃料を生産し、カリフォルニア州やアラスカ州にも供給していると解説した。\n\n詳細・出典はこちら👇\nhttps://america-watch.github.io/America-Watch/news/2026-12-08-eia-pacific-northwest-fuel-supply.html",
-      "status": "published",
-      "updated": 1796717461,
-      "next_check": 1796718361,
-      "reason": "public_bytes_differ"
+      "status": "in_flight",
+      "updated": 1796717517,
+      "next_check": 1796717517,
+      "reason": null,
+      "first_attempt": 1796717517,
+      "sent_attempt": 1796717517
     }
   },
   "requests": [
@@ -288,7 +290,8 @@
     1796655650,
     1796683843,
     1796703269,
-    1796717511
+    1796717511,
+    1796717517
   ],
   "queue_errors": {},
   "policies": {
