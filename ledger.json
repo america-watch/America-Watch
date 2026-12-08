@@ -228,12 +228,14 @@
       "story": "medicare-genetic-testing-fraud",
       "sha256": "0786df6ed64fdaccaef6f28dd78146566569ca5cafb7cc1b188600d0e74f5c26",
       "text": "米メディケアに1億4200万ドルの不正請求疑惑、元検査会社経営者が米国に移送\n米司法省は12月4日、遺伝子検査を巡る医療保険不正請求事件で起訴された元検査会社経営者がベトナムから米国に戻されたと発表した。\n\n詳細・出典はこちら👇\nhttps://america-watch.github.io/America-Watch/news/2026-12-07-medicare-genetic-testing-fraud.html",
-      "status": "in_flight",
-      "updated": 1796717511,
-      "next_check": 1796717511,
+      "status": "sent",
+      "updated": 1796717516,
+      "next_check": 1796717516,
       "reason": null,
       "first_attempt": 1796717511,
-      "sent_attempt": 1796717511
+      "sent_attempt": 1796717511,
+      "created_by_awpe": true,
+      "buffer_id": "6b17bbcac8c88b0e286418b1"
     },
     "news/2026-12-08-eia-pacific-northwest-fuel-supply.html": {
       "row": {
