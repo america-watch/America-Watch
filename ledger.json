@@ -288,12 +288,14 @@
       "story": "doj-united-cartels-superseding-indictment",
       "sha256": "75eeb3e66460a499a8c7e7a034204f296467501d7e76022509743281deb4a839",
       "text": "米司法省、メキシコのカルテル幹部2人を追加起訴　米墨当局が協力\n米司法省は12月7日、メキシコの犯罪組織「Cárteles Unidos」の幹部2人に対する追加起訴を発表した。うち1人はメキシコ当局の拘束下にある。\n\n詳細・出典はこちら👇\nhttps://america-watch.github.io/America-Watch/news/2026-12-08-doj-united-cartels-superseding-indictment.html",
-      "status": "in_flight",
-      "updated": 1796747518,
-      "next_check": 1796747518,
+      "status": "sent",
+      "updated": 1796747523,
+      "next_check": 1796747523,
       "reason": null,
       "first_attempt": 1796747518,
-      "sent_attempt": 1796747518
+      "sent_attempt": 1796747518,
+      "created_by_awpe": true,
+      "buffer_id": "6b1831010dbb5bc166abf01e"
     }
   },
   "requests": [
