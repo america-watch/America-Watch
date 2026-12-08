@@ -297,17 +297,17 @@
   "queue_errors": {},
   "policies": {
     "15m": {
-      "remaining": 148,
+      "remaining": 147,
       "until": 1796718412,
       "30_day": false
     },
     "24h": {
-      "remaining": 513,
-      "until": 1796777411,
+      "remaining": 512,
+      "until": 1796777412,
       "30_day": false
     },
     "30d": {
-      "remaining": 2742,
+      "remaining": 2741,
       "until": 1798619716,
       "30_day": true
     }
