@@ -256,6 +256,36 @@
       "sent_attempt": 1796717517,
       "created_by_awpe": true,
       "buffer_id": "6b17bbcf6c663397ef2b8a4b"
+    },
+    "news/2026-12-08-census-qfr-2026-q3-manufacturing.html": {
+      "row": {
+        "date": "2026-12-08",
+        "category": "経済・金融・生活",
+        "path": "news/2026-12-08-census-qfr-2026-q3-manufacturing.html",
+        "title": "米製造業の税引き後利益、前年同期比約90％増　2026年第3四半期",
+        "summary": "米国勢調査局が12月7日に発表した企業財務統計によると、米製造業の税引き後利益は季節調整済みで4,554億ドルとなった。"
+      },
+      "story": "census-qfr-2026-q3-manufacturing",
+      "sha256": "468ff486ed1486248a3ba681d66a390e60f6eb7fa1112fde3170e9b1c6f8465f",
+      "text": "米製造業の税引き後利益、前年同期比約90％増　2026年第3四半期\n米国勢調査局が12月7日に発表した企業財務統計によると、米製造業の税引き後利益は季節調整済みで4,554億ドルとなった。\n\n詳細・出典はこちら👇\nhttps://america-watch.github.io/America-Watch/news/2026-12-08-census-qfr-2026-q3-manufacturing.html",
+      "status": "staged",
+      "updated": 1796747412,
+      "next_check": 0
+    },
+    "news/2026-12-08-doj-united-cartels-superseding-indictment.html": {
+      "row": {
+        "date": "2026-12-08",
+        "category": "政治・選挙・司法",
+        "path": "news/2026-12-08-doj-united-cartels-superseding-indictment.html",
+        "title": "米司法省、メキシコのカルテル幹部2人を追加起訴　米墨当局が協力",
+        "summary": "米司法省は12月7日、メキシコの犯罪組織「Cárteles Unidos」の幹部2人に対する追加起訴を発表した。うち1人はメキシコ当局の拘束下にある。"
+      },
+      "story": "doj-united-cartels-superseding-indictment",
+      "sha256": "75eeb3e66460a499a8c7e7a034204f296467501d7e76022509743281deb4a839",
+      "text": "米司法省、メキシコのカルテル幹部2人を追加起訴　米墨当局が協力\n米司法省は12月7日、メキシコの犯罪組織「Cárteles Unidos」の幹部2人に対する追加起訴を発表した。うち1人はメキシコ当局の拘束下にある。\n\n詳細・出典はこちら👇\nhttps://america-watch.github.io/America-Watch/news/2026-12-08-doj-united-cartels-superseding-indictment.html",
+      "status": "staged",
+      "updated": 1796747412,
+      "next_check": 0
     }
   },
   "requests": [
