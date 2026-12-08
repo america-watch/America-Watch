@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-07T14:59:35.192763+00:00",
+  "checked_at": "2026-12-08T04:13:16.631465+00:00",
   "sources": [
     {
       "source": "Federal Reserve",
@@ -39,10 +39,10 @@
       "mode": "collect",
       "feed_url": "https://www.justice.gov/news/rss",
       "feed": "ok",
-      "entries": 3,
-      "dated_entries": 3,
-      "oldest": "2026-12-04T12:00:00+00:00",
-      "newest": "2026-12-04T12:00:00+00:00"
+      "entries": 2,
+      "dated_entries": 2,
+      "oldest": "2026-12-07T12:00:00+00:00",
+      "newest": "2026-12-07T12:00:00+00:00"
     },
     {
       "source": "Department of State",
@@ -110,8 +110,8 @@
       "feed": "ok",
       "entries": 18,
       "dated_entries": 18,
-      "oldest": "2026-09-08T14:00:00+00:00",
-      "newest": "2026-12-03T15:00:00+00:00"
+      "oldest": "2026-10-28T14:00:00+00:00",
+      "newest": "2026-12-07T15:00:00+00:00"
     },
     {
       "source": "EIA Today in Energy",
@@ -146,15 +146,42 @@
       "newest": "2026-12-02T05:00:00+00:00"
     }
   ],
-  "excluded_published_source": 1,
+  "excluded_published_source": 0,
   "candidates": [
+    {
+      "url": "https://www.census.gov/econ/qfr/",
+      "source": "Census Economic Indicators",
+      "title": "Quarterly Financial Report",
+      "published_at": "2026-12-07T15:00:00+00:00",
+      "fetched_at": "2026-12-08T04:13:16.631465+00:00",
+      "category": "経済・金融・生活",
+      "status": "unverified"
+    },
     {
       "url": "https://www.eia.gov/todayinenergy/detail.php?id=68584",
       "source": "EIA Today in Energy",
       "title": "Pacific Northwest refineries supply transportation fuel across the West Coast",
       "published_at": "2026-12-07T14:00:00+00:00",
-      "fetched_at": "2026-12-07T14:59:35.192763+00:00",
+      "fetched_at": "2026-12-08T04:13:16.631465+00:00",
       "category": "経済・金融・生活",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.justice.gov/opa/pr/two-high-ranking-members-united-cartels-charged-drug-trafficking-and-firearms-offenses-part",
+      "source": "Department of Justice",
+      "title": "Two High Ranking Members of the United Cartels Charged with Drug Trafficking and Firearms Offenses as Part of Homeland Security Task Force Initiative",
+      "published_at": "2026-12-07T12:00:00+00:00",
+      "fetched_at": "2026-12-08T04:13:16.631465+00:00",
+      "category": "政治・選挙・司法",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.justice.gov/opa/pr/pennsylvania-woman-pleads-guilty-defrauding-minnesota-medicaid-housing-services-program",
+      "source": "Department of Justice",
+      "title": "Pennsylvania Woman Pleads Guilty to Defrauding Minnesota Medicaid Housing Services Program",
+      "published_at": "2026-12-07T12:00:00+00:00",
+      "fetched_at": "2026-12-08T04:13:16.631465+00:00",
+      "category": "政治・選挙・司法",
       "status": "unverified"
     },
     {
@@ -164,7 +191,7 @@
       "published_at": "2026-12-07T05:00:00+00:00",
       "publication_date": "2026-12-07",
       "publication_precision": "date",
-      "fetched_at": "2026-12-07T14:59:35.192763+00:00",
+      "fetched_at": "2026-12-08T04:13:16.631465+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -176,7 +203,7 @@
       "published_at": "2026-12-07T05:00:00+00:00",
       "publication_date": "2026-12-07",
       "publication_precision": "date",
-      "fetched_at": "2026-12-07T14:59:35.192763+00:00",
+      "fetched_at": "2026-12-08T04:13:16.631465+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -188,7 +215,7 @@
       "published_at": "2026-12-07T05:00:00+00:00",
       "publication_date": "2026-12-07",
       "publication_precision": "date",
-      "fetched_at": "2026-12-07T14:59:35.192763+00:00",
+      "fetched_at": "2026-12-08T04:13:16.631465+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -200,7 +227,7 @@
       "published_at": "2026-12-07T05:00:00+00:00",
       "publication_date": "2026-12-07",
       "publication_precision": "date",
-      "fetched_at": "2026-12-07T14:59:35.192763+00:00",
+      "fetched_at": "2026-12-08T04:13:16.631465+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -212,7 +239,7 @@
       "published_at": "2026-12-07T05:00:00+00:00",
       "publication_date": "2026-12-07",
       "publication_precision": "date",
-      "fetched_at": "2026-12-07T14:59:35.192763+00:00",
+      "fetched_at": "2026-12-08T04:13:16.631465+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -224,7 +251,7 @@
       "published_at": "2026-12-07T05:00:00+00:00",
       "publication_date": "2026-12-07",
       "publication_precision": "date",
-      "fetched_at": "2026-12-07T14:59:35.192763+00:00",
+      "fetched_at": "2026-12-08T04:13:16.631465+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -236,7 +263,7 @@
       "published_at": "2026-12-07T05:00:00+00:00",
       "publication_date": "2026-12-07",
       "publication_precision": "date",
-      "fetched_at": "2026-12-07T14:59:35.192763+00:00",
+      "fetched_at": "2026-12-08T04:13:16.631465+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -248,7 +275,7 @@
       "published_at": "2026-12-07T05:00:00+00:00",
       "publication_date": "2026-12-07",
       "publication_precision": "date",
-      "fetched_at": "2026-12-07T14:59:35.192763+00:00",
+      "fetched_at": "2026-12-08T04:13:16.631465+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -260,7 +287,7 @@
       "published_at": "2026-12-07T05:00:00+00:00",
       "publication_date": "2026-12-07",
       "publication_precision": "date",
-      "fetched_at": "2026-12-07T14:59:35.192763+00:00",
+      "fetched_at": "2026-12-08T04:13:16.631465+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -272,19 +299,10 @@
       "published_at": "2026-12-07T05:00:00+00:00",
       "publication_date": "2026-12-07",
       "publication_precision": "date",
-      "fetched_at": "2026-12-07T14:59:35.192763+00:00",
+      "fetched_at": "2026-12-08T04:13:16.631465+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
-    },
-    {
-      "url": "https://wwwnc.cdc.gov/eid/article/32/14/26-1646_article",
-      "source": "CDC EID",
-      "title": "New Science, Collaborations, and Infrastructure to Prevent and Control Vector-Borne Diseases in the United States",
-      "published_at": "2026-12-04T17:41:23+00:00",
-      "fetched_at": "2026-12-07T14:59:35.192763+00:00",
-      "category": "健康・公衆衛生",
-      "status": "unverified"
     }
   ]
 }
