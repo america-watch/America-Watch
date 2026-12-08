@@ -208,9 +208,10 @@
       "story": "dea-enhanced-7oh-controls",
       "sha256": "c8fade9d85bb8297c14ed002ba0d53e082abe26fb76971c6d8801187c780bfec",
       "text": "米DEA、濃縮7-OHなどのオピオイド規制を更新\n米司法省は12月4日、麻薬取締局が7-OHと関連するオピオイド物質を対象とする新たな暫定規制命令を発出したと発表した。\n\n詳細・出典はこちら👇\nhttps://america-watch.github.io/America-Watch/news/2026-12-07-dea-enhanced-7oh-controls.html",
-      "status": "staged",
-      "updated": 1796703213,
-      "next_check": 0
+      "status": "published",
+      "updated": 1796703216,
+      "next_check": 1796703216,
+      "reason": null
     }
   },
   "requests": [
