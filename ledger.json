@@ -308,9 +308,10 @@
       "story": "nist-privacy-framework-11",
       "sha256": "20d01c8d82464e48a7dc8c800899dc7bf53ea876b1b468eb6b7b9a24a6b45f2a",
       "text": "米NIST、プライバシー管理指針1.1を正式発表　サイバー対策との連携を強化\n米国立標準技術研究所（NIST）は12月8日、個人データのリスク管理に関する自主的な指針を改訂した。2024年改訂のサイバーセキュリティ指針との整合性を高めた。\n\n詳細・出典はこちら👇\nhttps://america-watch.github.io/America-Watch/news/2026-12-09-nist-privacy-framework-11.html",
-      "status": "staged",
-      "updated": 1796833322,
-      "next_check": 0
+      "status": "published",
+      "updated": 1796833326,
+      "next_check": 1796833326,
+      "reason": null
     }
   },
   "requests": [
