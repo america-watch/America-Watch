@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-08T16:29:55.531994+00:00",
+  "checked_at": "2026-12-09T02:27:20.241378+00:00",
   "sources": [
     {
       "source": "Federal Reserve",
@@ -39,10 +39,10 @@
       "mode": "collect",
       "feed_url": "https://www.justice.gov/news/rss",
       "feed": "ok",
-      "entries": 1,
-      "dated_entries": 1,
-      "oldest": "2026-12-08T12:00:00+00:00",
-      "newest": "2026-12-08T12:00:00+00:00"
+      "entries": 0,
+      "dated_entries": 0,
+      "oldest": null,
+      "newest": null
     },
     {
       "source": "Department of State",
@@ -98,10 +98,10 @@
       "mode": "collect",
       "feed_url": "https://wwwnc.cdc.gov/eid/rss/upcoming.xml",
       "feed": "ok",
-      "entries": 13,
-      "dated_entries": 13,
-      "oldest": "2026-11-05T05:00:00+00:00",
-      "newest": "2026-12-04T17:41:23+00:00"
+      "entries": 1,
+      "dated_entries": 1,
+      "oldest": "2026-12-03T05:00:00+00:00",
+      "newest": "2026-12-03T05:00:00+00:00"
     },
     {
       "source": "Census Economic Indicators",
@@ -146,14 +146,14 @@
       "newest": "2026-12-08T05:00:00+00:00"
     }
   ],
-  "excluded_published_source": 1,
+  "excluded_published_source": 2,
   "candidates": [
     {
       "url": "https://www.census.gov/foreign-trade/index.html",
       "source": "Census Economic Indicators",
       "title": "U.S. International Trade in Goods and Services",
       "published_at": "2026-12-08T13:30:00+00:00",
-      "fetched_at": "2026-12-08T16:29:55.531994+00:00",
+      "fetched_at": "2026-12-09T02:27:20.241378+00:00",
       "category": "経済・金融・生活",
       "status": "unverified"
     },
@@ -162,7 +162,7 @@
       "source": "NIST",
       "title": "NIST Finalizes Update to Privacy Framework, Releases Version 1.1",
       "published_at": "2026-12-08T12:00:00+00:00",
-      "fetched_at": "2026-12-08T16:29:55.531994+00:00",
+      "fetched_at": "2026-12-09T02:27:20.241378+00:00",
       "category": "AI・技術",
       "status": "unverified"
     },
@@ -182,7 +182,7 @@
       "published_at": "2026-12-08T05:00:00+00:00",
       "publication_date": "2026-12-08",
       "publication_precision": "date",
-      "fetched_at": "2026-12-08T16:29:55.531994+00:00",
+      "fetched_at": "2026-12-09T02:27:20.241378+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -194,7 +194,7 @@
       "published_at": "2026-12-08T05:00:00+00:00",
       "publication_date": "2026-12-08",
       "publication_precision": "date",
-      "fetched_at": "2026-12-08T16:29:55.531994+00:00",
+      "fetched_at": "2026-12-09T02:27:20.241378+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -206,7 +206,7 @@
       "published_at": "2026-12-08T05:00:00+00:00",
       "publication_date": "2026-12-08",
       "publication_precision": "date",
-      "fetched_at": "2026-12-08T16:29:55.531994+00:00",
+      "fetched_at": "2026-12-09T02:27:20.241378+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -218,7 +218,7 @@
       "published_at": "2026-12-08T05:00:00+00:00",
       "publication_date": "2026-12-08",
       "publication_precision": "date",
-      "fetched_at": "2026-12-08T16:29:55.531994+00:00",
+      "fetched_at": "2026-12-09T02:27:20.241378+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -230,7 +230,7 @@
       "published_at": "2026-12-08T05:00:00+00:00",
       "publication_date": "2026-12-08",
       "publication_precision": "date",
-      "fetched_at": "2026-12-08T16:29:55.531994+00:00",
+      "fetched_at": "2026-12-09T02:27:20.241378+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -242,7 +242,7 @@
       "published_at": "2026-12-08T05:00:00+00:00",
       "publication_date": "2026-12-08",
       "publication_precision": "date",
-      "fetched_at": "2026-12-08T16:29:55.531994+00:00",
+      "fetched_at": "2026-12-09T02:27:20.241378+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -254,7 +254,7 @@
       "published_at": "2026-12-08T05:00:00+00:00",
       "publication_date": "2026-12-08",
       "publication_precision": "date",
-      "fetched_at": "2026-12-08T16:29:55.531994+00:00",
+      "fetched_at": "2026-12-09T02:27:20.241378+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -266,7 +266,7 @@
       "published_at": "2026-12-08T05:00:00+00:00",
       "publication_date": "2026-12-08",
       "publication_precision": "date",
-      "fetched_at": "2026-12-08T16:29:55.531994+00:00",
+      "fetched_at": "2026-12-09T02:27:20.241378+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -278,7 +278,7 @@
       "published_at": "2026-12-08T05:00:00+00:00",
       "publication_date": "2026-12-08",
       "publication_precision": "date",
-      "fetched_at": "2026-12-08T16:29:55.531994+00:00",
+      "fetched_at": "2026-12-09T02:27:20.241378+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -289,7 +289,7 @@
       "title": "U.S. International Trade in Goods and Services, October 2026",
       "published_at": "2026-12-08T05:00:00+00:00",
       "publication_precision": "date",
-      "fetched_at": "2026-12-08T16:29:55.531994+00:00",
+      "fetched_at": "2026-12-09T02:27:20.241378+00:00",
       "category": "経済・金融・生活",
       "status": "unverified"
     },
@@ -298,17 +298,8 @@
       "source": "Census Economic Indicators",
       "title": "Quarterly Financial Report",
       "published_at": "2026-12-07T15:00:00+00:00",
-      "fetched_at": "2026-12-08T16:29:55.531994+00:00",
+      "fetched_at": "2026-12-09T02:27:20.241378+00:00",
       "category": "経済・金融・生活",
-      "status": "unverified"
-    },
-    {
-      "url": "https://www.justice.gov/opa/pr/two-high-ranking-members-united-cartels-charged-drug-trafficking-and-firearms-offenses-part",
-      "source": "Department of Justice",
-      "title": "Two High Ranking Members of the United Cartels Charged with Drug Trafficking and Firearms Offenses as Part of Homeland Security Task Force Initiative",
-      "published_at": "2026-12-07T12:00:00+00:00",
-      "fetched_at": "2026-12-08T04:13:16.631465+00:00",
-      "category": "政治・選挙・司法",
       "status": "unverified"
     },
     {
@@ -327,7 +318,7 @@
       "published_at": "2026-12-07T05:00:00+00:00",
       "publication_date": "2026-12-07",
       "publication_precision": "date",
-      "fetched_at": "2026-12-08T16:29:55.531994+00:00",
+      "fetched_at": "2026-12-09T02:27:20.241378+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -339,7 +330,7 @@
       "published_at": "2026-12-07T05:00:00+00:00",
       "publication_date": "2026-12-07",
       "publication_precision": "date",
-      "fetched_at": "2026-12-08T16:29:55.531994+00:00",
+      "fetched_at": "2026-12-09T02:27:20.241378+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -351,7 +342,7 @@
       "published_at": "2026-12-07T05:00:00+00:00",
       "publication_date": "2026-12-07",
       "publication_precision": "date",
-      "fetched_at": "2026-12-08T16:29:55.531994+00:00",
+      "fetched_at": "2026-12-09T02:27:20.241378+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -363,7 +354,7 @@
       "published_at": "2026-12-07T05:00:00+00:00",
       "publication_date": "2026-12-07",
       "publication_precision": "date",
-      "fetched_at": "2026-12-08T16:29:55.531994+00:00",
+      "fetched_at": "2026-12-09T02:27:20.241378+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -375,7 +366,7 @@
       "published_at": "2026-12-07T05:00:00+00:00",
       "publication_date": "2026-12-07",
       "publication_precision": "date",
-      "fetched_at": "2026-12-08T16:29:55.531994+00:00",
+      "fetched_at": "2026-12-09T02:27:20.241378+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -387,7 +378,7 @@
       "published_at": "2026-12-07T05:00:00+00:00",
       "publication_date": "2026-12-07",
       "publication_precision": "date",
-      "fetched_at": "2026-12-08T16:29:55.531994+00:00",
+      "fetched_at": "2026-12-09T02:27:20.241378+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -399,7 +390,7 @@
       "published_at": "2026-12-07T05:00:00+00:00",
       "publication_date": "2026-12-07",
       "publication_precision": "date",
-      "fetched_at": "2026-12-08T16:29:55.531994+00:00",
+      "fetched_at": "2026-12-09T02:27:20.241378+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -411,7 +402,7 @@
       "published_at": "2026-12-07T05:00:00+00:00",
       "publication_date": "2026-12-07",
       "publication_precision": "date",
-      "fetched_at": "2026-12-08T16:29:55.531994+00:00",
+      "fetched_at": "2026-12-09T02:27:20.241378+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -423,7 +414,7 @@
       "published_at": "2026-12-07T05:00:00+00:00",
       "publication_date": "2026-12-07",
       "publication_precision": "date",
-      "fetched_at": "2026-12-08T16:29:55.531994+00:00",
+      "fetched_at": "2026-12-09T02:27:20.241378+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -435,7 +426,7 @@
       "published_at": "2026-12-07T05:00:00+00:00",
       "publication_date": "2026-12-07",
       "publication_precision": "date",
-      "fetched_at": "2026-12-08T16:29:55.531994+00:00",
+      "fetched_at": "2026-12-09T02:27:20.241378+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
