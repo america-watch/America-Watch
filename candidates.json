@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-09T02:27:20.241378+00:00",
+  "checked_at": "2026-12-09T16:21:44.277795+00:00",
   "sources": [
     {
       "source": "Federal Reserve",
@@ -90,8 +90,8 @@
       "feed": "ok",
       "entries": 25,
       "dated_entries": 25,
-      "oldest": "2026-12-04T05:00:00+00:00",
-      "newest": "2026-12-08T05:00:00+00:00"
+      "oldest": "2026-12-08T05:00:00+00:00",
+      "newest": "2026-12-09T05:00:00+00:00"
     },
     {
       "source": "CDC EID",
@@ -111,17 +111,17 @@
       "entries": 18,
       "dated_entries": 18,
       "oldest": "2026-10-28T14:00:00+00:00",
-      "newest": "2026-12-08T13:30:00+00:00"
+      "newest": "2026-12-09T15:00:00+00:00"
     },
     {
       "source": "EIA Today in Energy",
       "mode": "collect",
       "feed_url": "https://www.eia.gov/rss/todayinenergy.xml",
       "feed": "ok",
-      "entries": 17,
-      "dated_entries": 17,
+      "entries": 18,
+      "dated_entries": 18,
       "oldest": "2026-11-03T14:00:00+00:00",
-      "newest": "2026-12-08T14:00:00+00:00"
+      "newest": "2026-12-09T14:00:00+00:00"
     },
     {
       "source": "NIST",
@@ -130,8 +130,8 @@
       "feed": "ok",
       "entries": 40,
       "dated_entries": 40,
-      "oldest": "2026-02-17T12:00:00+00:00",
-      "newest": "2026-12-08T12:00:00+00:00"
+      "oldest": "2026-02-19T12:00:00+00:00",
+      "newest": "2026-12-09T12:00:00+00:00"
     },
     {
       "source": "BEA official release index",
@@ -146,14 +146,242 @@
       "newest": "2026-12-08T05:00:00+00:00"
     }
   ],
-  "excluded_published_source": 2,
+  "excluded_published_source": 1,
   "candidates": [
+    {
+      "url": "https://www.census.gov/wholesale/index.html",
+      "source": "Census Economic Indicators",
+      "title": "Monthly Wholesale Trade: Sales and Inventories",
+      "published_at": "2026-12-09T15:00:00+00:00",
+      "fetched_at": "2026-12-09T16:21:44.277795+00:00",
+      "category": "経済・金融・生活",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68605",
+      "source": "EIA Today in Energy",
+      "title": "In-state refineries supply most of the transportation fuels consumed in Alaska",
+      "published_at": "2026-12-09T14:00:00+00:00",
+      "fetched_at": "2026-12-09T16:21:44.277795+00:00",
+      "category": "経済・金融・生活",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.nist.gov/news-events/news/2026/12/nist-drafts-updated-super-intelligence-risk-management-framework-seeks",
+      "source": "NIST",
+      "title": "NIST Drafts Updated Super Intelligence Risk Management Framework, Seeks Public Comment",
+      "published_at": "2026-12-09T12:00:00+00:00",
+      "fetched_at": "2026-12-09T16:21:44.277795+00:00",
+      "category": "AI・技術",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/09/2026-25000/prediction-markets-public-interest-determinations",
+      "source": "Federal Register",
+      "title": "Prediction Markets; Public Interest Determinations",
+      "published_at": "2026-12-09T05:00:00+00:00",
+      "publication_date": "2026-12-09",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-09T16:21:44.277795+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/09/2026-24991/federal-sector-equal-employment-opportunity",
+      "source": "Federal Register",
+      "title": "Federal Sector Equal Employment Opportunity",
+      "published_at": "2026-12-09T05:00:00+00:00",
+      "publication_date": "2026-12-09",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-09T16:21:44.277795+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/09/2026-24985/promoting-employee-accountability",
+      "source": "Federal Register",
+      "title": "Promoting Employee Accountability",
+      "published_at": "2026-12-09T05:00:00+00:00",
+      "publication_date": "2026-12-09",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-09T16:21:44.277795+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/09/2026-24984/medical-devices-general-hospital-and-personal-use-devices-classification-of-the-body-temperature",
+      "source": "Federal Register",
+      "title": "Medical Devices; General Hospital and Personal Use Devices; Classification of the Body Temperature Sensing Software",
+      "published_at": "2026-12-09T05:00:00+00:00",
+      "publication_date": "2026-12-09",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-09T16:21:44.277795+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/09/2026-24983/medical-devices-general-and-plastic-surgery-devices-classification-of-the-electromechanical-system",
+      "source": "Federal Register",
+      "title": "Medical Devices; General and Plastic Surgery Devices; Classification of the Electromechanical System for Open Microsurgery",
+      "published_at": "2026-12-09T05:00:00+00:00",
+      "publication_date": "2026-12-09",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-09T16:21:44.277795+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/09/2026-24982/medical-devices-orthopedic-devices-classification-of-the-limb-and-joint-salvage-device-with",
+      "source": "Federal Register",
+      "title": "Medical Devices; Orthopedic Devices; Classification of the Limb and Joint Salvage Device With Quaternary Ammonium Compound Coating",
+      "published_at": "2026-12-09T05:00:00+00:00",
+      "publication_date": "2026-12-09",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-09T16:21:44.277795+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/09/2026-24981/medical-devices-ophthalmic-devices-classification-of-the-home-monitoring-ophthalmic-imaging-device",
+      "source": "Federal Register",
+      "title": "Medical Devices; Ophthalmic Devices; Classification of the Home Monitoring Ophthalmic Imaging Device",
+      "published_at": "2026-12-09T05:00:00+00:00",
+      "publication_date": "2026-12-09",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-09T16:21:44.277795+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/09/2026-24980/medical-devices-general-hospital-and-personal-use-devices-classification-of-the-software-device-to",
+      "source": "Federal Register",
+      "title": "Medical Devices; General Hospital and Personal Use Devices; Classification of the Software Device To Aid in the Prediction or Diagnosis of Sepsis",
+      "published_at": "2026-12-09T05:00:00+00:00",
+      "publication_date": "2026-12-09",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-09T16:21:44.277795+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/09/2026-24966/standard-instrument-approach-procedures-and-takeoff-minimums-and-obstacle-departure-procedures",
+      "source": "Federal Register",
+      "title": "Standard Instrument Approach Procedures, and Takeoff Minimums and Obstacle Departure Procedures; Miscellaneous Amendments",
+      "published_at": "2026-12-09T05:00:00+00:00",
+      "publication_date": "2026-12-09",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-09T16:21:44.277795+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/09/2026-24950/airworthiness-directives-engine-alliance-engines",
+      "source": "Federal Register",
+      "title": "Airworthiness Directives; Engine Alliance Engines",
+      "published_at": "2026-12-09T05:00:00+00:00",
+      "publication_date": "2026-12-09",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-09T16:21:44.277795+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/09/2026-24939/phasedown-of-hydrofluorocarbons-excluding-road-and-intermodal-container-transport-refrigeration",
+      "source": "Federal Register",
+      "title": "Phasedown of Hydrofluorocarbons: Excluding Road and Intermodal Container Transport Refrigeration Units From the Hydrofluorocarbon Leak Repair Requirements",
+      "published_at": "2026-12-09T05:00:00+00:00",
+      "publication_date": "2026-12-09",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-09T16:21:44.277795+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/09/2026-24918/amendment-of-class-d-airspace-and-class-e-airspace-over-new-haven-ct",
+      "source": "Federal Register",
+      "title": "Amendment of Class D Airspace and Class E Airspace Over New Haven, CT",
+      "published_at": "2026-12-09T05:00:00+00:00",
+      "publication_date": "2026-12-09",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-09T16:21:44.277795+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/09/2026-24916/withdrawal-of-temporary-placement-of-mitragynine-pseudoindoxyl-in-schedule-i",
+      "source": "Federal Register",
+      "title": "Withdrawal of Temporary Placement of Mitragynine Pseudoindoxyl in Schedule I",
+      "published_at": "2026-12-09T05:00:00+00:00",
+      "publication_date": "2026-12-09",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-09T16:21:44.277795+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/09/2026-24915/schedules-of-controlled-substances-temporary-placement-of-mgm-15-and-mgm-16-in-schedule-i",
+      "source": "Federal Register",
+      "title": "Schedules of Controlled Substances: Temporary Placement of MGM-15 and MGM-16 in Schedule I",
+      "published_at": "2026-12-09T05:00:00+00:00",
+      "publication_date": "2026-12-09",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-09T16:21:44.277795+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/09/2026-24914/schedules-of-controlled-substances-temporary-placement-of-7-hydroxymitragynine-and-mitragynine",
+      "source": "Federal Register",
+      "title": "Schedules of Controlled Substances: Temporary Placement of 7-Hydroxymitragynine and Mitragynine Pseudoindoxyl Above a Specified Threshold in Schedule I",
+      "published_at": "2026-12-09T05:00:00+00:00",
+      "publication_date": "2026-12-09",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-09T16:21:44.277795+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/09/2026-24899/amendment-of-class-d-airspace-and-class-e-airspace-over-augusta-ga",
+      "source": "Federal Register",
+      "title": "Amendment of Class D Airspace and Class E Airspace Over Augusta, GA",
+      "published_at": "2026-12-09T05:00:00+00:00",
+      "publication_date": "2026-12-09",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-09T16:21:44.277795+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68604",
+      "source": "EIA Today in Energy",
+      "title": "Without any operating refineries, Arizona's fuel market depends on interstate deliveries",
+      "published_at": "2026-12-08T14:00:00+00:00",
+      "fetched_at": "2026-12-09T16:21:44.277795+00:00",
+      "category": "経済・金融・生活",
+      "status": "unverified"
+    },
     {
       "url": "https://www.census.gov/foreign-trade/index.html",
       "source": "Census Economic Indicators",
       "title": "U.S. International Trade in Goods and Services",
       "published_at": "2026-12-08T13:30:00+00:00",
-      "fetched_at": "2026-12-09T02:27:20.241378+00:00",
+      "fetched_at": "2026-12-09T16:21:44.277795+00:00",
       "category": "経済・金融・生活",
       "status": "unverified"
     },
@@ -162,7 +390,7 @@
       "source": "NIST",
       "title": "NIST Finalizes Update to Privacy Framework, Releases Version 1.1",
       "published_at": "2026-12-08T12:00:00+00:00",
-      "fetched_at": "2026-12-09T02:27:20.241378+00:00",
+      "fetched_at": "2026-12-09T16:21:44.277795+00:00",
       "category": "AI・技術",
       "status": "unverified"
     },
@@ -182,7 +410,7 @@
       "published_at": "2026-12-08T05:00:00+00:00",
       "publication_date": "2026-12-08",
       "publication_precision": "date",
-      "fetched_at": "2026-12-09T02:27:20.241378+00:00",
+      "fetched_at": "2026-12-09T16:21:44.277795+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -194,7 +422,7 @@
       "published_at": "2026-12-08T05:00:00+00:00",
       "publication_date": "2026-12-08",
       "publication_precision": "date",
-      "fetched_at": "2026-12-09T02:27:20.241378+00:00",
+      "fetched_at": "2026-12-09T16:21:44.277795+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -206,7 +434,7 @@
       "published_at": "2026-12-08T05:00:00+00:00",
       "publication_date": "2026-12-08",
       "publication_precision": "date",
-      "fetched_at": "2026-12-09T02:27:20.241378+00:00",
+      "fetched_at": "2026-12-09T16:21:44.277795+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -218,7 +446,7 @@
       "published_at": "2026-12-08T05:00:00+00:00",
       "publication_date": "2026-12-08",
       "publication_precision": "date",
-      "fetched_at": "2026-12-09T02:27:20.241378+00:00",
+      "fetched_at": "2026-12-09T16:21:44.277795+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -230,7 +458,7 @@
       "published_at": "2026-12-08T05:00:00+00:00",
       "publication_date": "2026-12-08",
       "publication_precision": "date",
-      "fetched_at": "2026-12-09T02:27:20.241378+00:00",
+      "fetched_at": "2026-12-09T16:21:44.277795+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -242,7 +470,7 @@
       "published_at": "2026-12-08T05:00:00+00:00",
       "publication_date": "2026-12-08",
       "publication_precision": "date",
-      "fetched_at": "2026-12-09T02:27:20.241378+00:00",
+      "fetched_at": "2026-12-09T16:21:44.277795+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -254,7 +482,7 @@
       "published_at": "2026-12-08T05:00:00+00:00",
       "publication_date": "2026-12-08",
       "publication_precision": "date",
-      "fetched_at": "2026-12-09T02:27:20.241378+00:00",
+      "fetched_at": "2026-12-09T16:21:44.277795+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -266,7 +494,7 @@
       "published_at": "2026-12-08T05:00:00+00:00",
       "publication_date": "2026-12-08",
       "publication_precision": "date",
-      "fetched_at": "2026-12-09T02:27:20.241378+00:00",
+      "fetched_at": "2026-12-09T16:21:44.277795+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -278,7 +506,7 @@
       "published_at": "2026-12-08T05:00:00+00:00",
       "publication_date": "2026-12-08",
       "publication_precision": "date",
-      "fetched_at": "2026-12-09T02:27:20.241378+00:00",
+      "fetched_at": "2026-12-09T16:21:44.277795+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -289,7 +517,7 @@
       "title": "U.S. International Trade in Goods and Services, October 2026",
       "published_at": "2026-12-08T05:00:00+00:00",
       "publication_precision": "date",
-      "fetched_at": "2026-12-09T02:27:20.241378+00:00",
+      "fetched_at": "2026-12-09T16:21:44.277795+00:00",
       "category": "経済・金融・生活",
       "status": "unverified"
     },
@@ -298,7 +526,7 @@
       "source": "Census Economic Indicators",
       "title": "Quarterly Financial Report",
       "published_at": "2026-12-07T15:00:00+00:00",
-      "fetched_at": "2026-12-09T02:27:20.241378+00:00",
+      "fetched_at": "2026-12-09T16:21:44.277795+00:00",
       "category": "経済・金融・生活",
       "status": "unverified"
     },
