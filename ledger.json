@@ -296,6 +296,21 @@
       "sent_attempt": 1796747518,
       "created_by_awpe": true,
       "buffer_id": "6b1831010dbb5bc166abf01e"
+    },
+    "news/2026-12-09-nist-privacy-framework-11.html": {
+      "row": {
+        "date": "2026-12-09",
+        "category": "AI・技術",
+        "path": "news/2026-12-09-nist-privacy-framework-11.html",
+        "title": "米NIST、プライバシー管理指針1.1を正式発表　サイバー対策との連携を強化",
+        "summary": "米国立標準技術研究所（NIST）は12月8日、個人データのリスク管理に関する自主的な指針を改訂した。2024年改訂のサイバーセキュリティ指針との整合性を高めた。"
+      },
+      "story": "nist-privacy-framework-11",
+      "sha256": "20d01c8d82464e48a7dc8c800899dc7bf53ea876b1b468eb6b7b9a24a6b45f2a",
+      "text": "米NIST、プライバシー管理指針1.1を正式発表　サイバー対策との連携を強化\n米国立標準技術研究所（NIST）は12月8日、個人データのリスク管理に関する自主的な指針を改訂した。2024年改訂のサイバーセキュリティ指針との整合性を高めた。\n\n詳細・出典はこちら👇\nhttps://america-watch.github.io/America-Watch/news/2026-12-09-nist-privacy-framework-11.html",
+      "status": "staged",
+      "updated": 1796833322,
+      "next_check": 0
     }
   },
   "requests": [
