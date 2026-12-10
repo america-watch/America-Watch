@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-10T06:44:33.665342+00:00",
+  "checked_at": "2026-12-10T23:57:10.205954+00:00",
   "sources": [
     {
       "source": "Federal Reserve",
@@ -8,8 +8,8 @@
       "feed": "ok",
       "entries": 20,
       "dated_entries": 20,
-      "oldest": "2026-10-16T15:00:00+00:00",
-      "newest": "2026-12-09T19:00:00+00:00"
+      "oldest": "2026-10-28T18:00:00+00:00",
+      "newest": "2026-12-10T16:45:00+00:00"
     },
     {
       "source": "Bureau of Labor Statistics",
@@ -39,10 +39,10 @@
       "mode": "collect",
       "feed_url": "https://www.justice.gov/news/rss",
       "feed": "ok",
-      "entries": 1,
-      "dated_entries": 1,
-      "oldest": "2026-12-09T12:00:00+00:00",
-      "newest": "2026-12-09T12:00:00+00:00"
+      "entries": 6,
+      "dated_entries": 6,
+      "oldest": "2026-12-10T12:00:00+00:00",
+      "newest": "2026-12-10T12:00:00+00:00"
     },
     {
       "source": "Department of State",
@@ -90,18 +90,18 @@
       "feed": "ok",
       "entries": 25,
       "dated_entries": 25,
-      "oldest": "2026-12-08T05:00:00+00:00",
-      "newest": "2026-12-09T05:00:00+00:00"
+      "oldest": "2026-12-09T05:00:00+00:00",
+      "newest": "2026-12-10T05:00:00+00:00"
     },
     {
       "source": "CDC EID",
       "mode": "collect",
       "feed_url": "https://wwwnc.cdc.gov/eid/rss/upcoming.xml",
       "feed": "ok",
-      "entries": 8,
-      "dated_entries": 8,
+      "entries": 14,
+      "dated_entries": 14,
       "oldest": "2026-12-03T05:00:00+00:00",
-      "newest": "2026-12-09T05:00:00+00:00"
+      "newest": "2026-12-10T05:00:00+00:00"
     },
     {
       "source": "Census Economic Indicators",
@@ -111,7 +111,7 @@
       "entries": 18,
       "dated_entries": 18,
       "oldest": "2026-10-28T14:00:00+00:00",
-      "newest": "2026-12-09T15:00:00+00:00"
+      "newest": "2026-12-10T15:00:00+00:00"
     },
     {
       "source": "EIA Today in Energy",
@@ -143,26 +143,357 @@
       "entries": 4,
       "dated_entries": 4,
       "oldest": "2026-11-25T05:00:00+00:00",
-      "newest": "2026-12-08T05:00:00+00:00"
+      "newest": "2026-12-10T05:00:00+00:00"
     }
   ],
   "excluded_published_source": 2,
   "candidates": [
     {
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm",
       "source": "Federal Reserve",
-      "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
-      "published_at": "2026-12-09T19:00:00+00:00",
-      "fetched_at": "2026-12-10T06:44:33.665342+00:00",
+      "title": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
+      "published_at": "2026-12-10T16:45:00+00:00",
+      "fetched_at": "2026-12-10T23:57:10.205954+00:00",
       "category": "経済・金融・生活",
       "status": "unverified"
     },
     {
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "url": "https://www.census.gov/services/index.html",
+      "source": "Census Economic Indicators",
+      "title": "Quarterly Services Survey",
+      "published_at": "2026-12-10T15:00:00+00:00",
+      "fetched_at": "2026-12-10T23:57:10.205954+00:00",
+      "category": "経済・金融・生活",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.justice.gov/opa/pr/owner-medical-staffing-company-sentenced-6-months-prison-facilitating-11m-health-care-fraud",
+      "source": "Department of Justice",
+      "title": "Owner of Medical Staffing Company Sentenced to 6 Months in Prison for Facilitating an $11M Health Care Fraud Scheme",
+      "published_at": "2026-12-10T12:00:00+00:00",
+      "fetched_at": "2026-12-10T23:57:10.205954+00:00",
+      "category": "政治・選挙・司法",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.justice.gov/opa/pr/justice-departments-health-care-fraud-section-and-sdny-announce-health-care-fraud-task-force",
+      "source": "Department of Justice",
+      "title": "Justice Department’s Health Care Fraud Section and SDNY Announce Health Care Fraud Task Force",
+      "published_at": "2026-12-10T12:00:00+00:00",
+      "fetched_at": "2026-12-10T23:57:10.205954+00:00",
+      "category": "政治・選挙・司法",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.justice.gov/opa/pr/justice-department-announces-resolution-investigation-houston-based-kodiak-gas-services",
+      "source": "Department of Justice",
+      "title": "Justice Department Announces Resolution of Investigation into Houston-Based Kodiak Gas Services Following Voluntary Self-Disclosure of Payments to Designated Terrorist Cartel and Local Officials",
+      "published_at": "2026-12-10T12:00:00+00:00",
+      "fetched_at": "2026-12-10T23:57:10.205954+00:00",
+      "category": "政治・選挙・司法",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.justice.gov/opa/pr/former-us-army-soldier-sentenced-espionage-act-conspiracy-obtain-and-transmit-national",
+      "source": "Department of Justice",
+      "title": "Former U.S. Army Soldier Sentenced For Espionage Act Conspiracy to Obtain and Transmit National Defense Information to the People’s Republic of China",
+      "published_at": "2026-12-10T12:00:00+00:00",
+      "fetched_at": "2026-12-10T23:57:10.205954+00:00",
+      "category": "政治・選挙・司法",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.justice.gov/opa/pr/california-political-consultant-and-former-public-official-sentenced-conspiracy-commit-fraud",
+      "source": "Department of Justice",
+      "title": "California Political Consultant and Former Public Official Sentenced for Conspiracy to Commit Fraud, Filing a False Tax Return, and Making False Statements",
+      "published_at": "2026-12-10T12:00:00+00:00",
+      "fetched_at": "2026-12-10T23:57:10.205954+00:00",
+      "category": "政治・選挙・司法",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.justice.gov/opa/pr/california-owner-drug-addiction-treatment-facilities-sentenced-2-years-prison-paying-and",
+      "source": "Department of Justice",
+      "title": "California Owner of Drug Addiction Treatment Facilities Sentenced to 2 Years in Prison for Paying and Receiving Over $2M in Illegal Kickbacks for Patient Referrals",
+      "published_at": "2026-12-10T12:00:00+00:00",
+      "fetched_at": "2026-12-10T23:57:10.205954+00:00",
+      "category": "政治・選挙・司法",
+      "status": "unverified"
+    },
+    {
+      "url": "https://wwwnc.cdc.gov/eid/article/33/1/26-1526_article",
+      "source": "CDC EID",
+      "title": "Rapid and Portable Quantitative Reverse Transcription PCR for Bundibugyo ebolavirus Detection",
+      "published_at": "2026-12-10T05:00:00+00:00",
+      "fetched_at": "2026-12-10T23:57:10.205954+00:00",
+      "category": "健康・公衆衛生",
+      "status": "unverified"
+    },
+    {
+      "url": "https://wwwnc.cdc.gov/eid/article/33/1/26-1502_article",
+      "source": "CDC EID",
+      "title": "In Memoriam: Clarence James Peters (1940–2026)",
+      "published_at": "2026-12-10T05:00:00+00:00",
+      "fetched_at": "2026-12-10T23:57:10.205954+00:00",
+      "category": "健康・公衆衛生",
+      "status": "unverified"
+    },
+    {
+      "url": "https://wwwnc.cdc.gov/eid/article/33/1/26-1313_article",
+      "source": "CDC EID",
+      "title": "Emerging fks Mutations in Candida Fungus Outside Typical Hotspots, 2024",
+      "published_at": "2026-12-10T05:00:00+00:00",
+      "fetched_at": "2026-12-10T23:57:10.205954+00:00",
+      "category": "健康・公衆衛生",
+      "status": "unverified"
+    },
+    {
+      "url": "https://wwwnc.cdc.gov/eid/article/33/1/26-1260_article",
+      "source": "CDC EID",
+      "title": "Detection and Genomic Characterization of Playa de Oro Orthohantavirus in Rodents, Mexico",
+      "published_at": "2026-12-10T05:00:00+00:00",
+      "fetched_at": "2026-12-10T23:57:10.205954+00:00",
+      "category": "健康・公衆衛生",
+      "status": "unverified"
+    },
+    {
+      "url": "https://wwwnc.cdc.gov/eid/article/33/1/26-0833_article",
+      "source": "CDC EID",
+      "title": "Chagas Disease Screening Implementation and Trypanosoma cruzi Infections, Washington, USA, 2017–2022",
+      "published_at": "2026-12-10T05:00:00+00:00",
+      "fetched_at": "2026-12-10T23:57:10.205954+00:00",
+      "category": "健康・公衆衛生",
+      "status": "unverified"
+    },
+    {
+      "url": "https://wwwnc.cdc.gov/eid/article/33/1/25-1751_article",
+      "source": "CDC EID",
+      "title": "Vibrio navarrensis Associated with Diarrheal Disease Outbreak, South Africa, 2024",
+      "published_at": "2026-12-10T05:00:00+00:00",
+      "fetched_at": "2026-12-10T23:57:10.205954+00:00",
+      "category": "健康・公衆衛生",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25165/truth-in-lending-regulation-z-annual-threshold-adjustments-credit-cards-hoepa-and-qualified",
+      "source": "Federal Register",
+      "title": "Truth in Lending (Regulation Z) Annual Threshold Adjustments (Credit Cards, HOEPA, and Qualified Mortgages)",
+      "published_at": "2026-12-10T05:00:00+00:00",
+      "publication_date": "2026-12-10",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-10T23:57:10.205954+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25161/fair-credit-reporting-act-disclosures",
+      "source": "Federal Register",
+      "title": "Fair Credit Reporting Act Disclosures",
+      "published_at": "2026-12-10T05:00:00+00:00",
+      "publication_date": "2026-12-10",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-10T23:57:10.205954+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25158/airworthiness-directives-airbus-helicopters",
+      "source": "Federal Register",
+      "title": "Airworthiness Directives; Airbus Helicopters",
+      "published_at": "2026-12-10T05:00:00+00:00",
+      "publication_date": "2026-12-10",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-10T23:57:10.205954+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25157/airworthiness-directives-bell-textron-canada-limited-helicopters",
+      "source": "Federal Register",
+      "title": "Airworthiness Directives; Bell Textron Canada Limited Helicopters",
+      "published_at": "2026-12-10T05:00:00+00:00",
+      "publication_date": "2026-12-10",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-10T23:57:10.205954+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25156/airworthiness-directives-bell-textron-canada-limited-helicopters",
+      "source": "Federal Register",
+      "title": "Airworthiness Directives; Bell Textron Canada Limited Helicopters",
+      "published_at": "2026-12-10T05:00:00+00:00",
+      "publication_date": "2026-12-10",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-10T23:57:10.205954+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25146/automatic-enrollment-requirements-under-section-414a-correction",
+      "source": "Federal Register",
+      "title": "Automatic Enrollment Requirements Under Section 414A; Correction",
+      "published_at": "2026-12-10T05:00:00+00:00",
+      "publication_date": "2026-12-10",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-10T23:57:10.205954+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25136/airworthiness-directives-airbus-sas-airplanes",
+      "source": "Federal Register",
+      "title": "Airworthiness Directives; Airbus SAS Airplanes",
+      "published_at": "2026-12-10T05:00:00+00:00",
+      "publication_date": "2026-12-10",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-10T23:57:10.205954+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25134/airworthiness-directives-the-boeing-company-airplanes",
+      "source": "Federal Register",
+      "title": "Airworthiness Directives; The Boeing Company Airplanes",
+      "published_at": "2026-12-10T05:00:00+00:00",
+      "publication_date": "2026-12-10",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-10T23:57:10.205954+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25133/airworthiness-directives-airbus-canada-limited-partnership-type-certificate-previously-held-by-c",
+      "source": "Federal Register",
+      "title": "Airworthiness Directives; Airbus Canada Limited Partnership (Type Certificate Previously Held by C Series Aircraft Limited Partnership (CSALP); Bombardier, Inc.) Airplanes",
+      "published_at": "2026-12-10T05:00:00+00:00",
+      "publication_date": "2026-12-10",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-10T23:57:10.205954+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25098/fisheries-of-the-exclusive-economic-zone-off-alaska-reallocation-of-pacific-cod-in-the-western",
+      "source": "Federal Register",
+      "title": "Fisheries of the Exclusive Economic Zone Off Alaska; Reallocation of Pacific Cod in the Western Regulatory Area of the Gulf of Alaska",
+      "published_at": "2026-12-10T05:00:00+00:00",
+      "publication_date": "2026-12-10",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-10T23:57:10.205954+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25075/family-and-medical-leave-act-withdrawal",
+      "source": "Federal Register",
+      "title": "Family and Medical Leave Act; Withdrawal",
+      "published_at": "2026-12-10T05:00:00+00:00",
+      "publication_date": "2026-12-10",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-10T23:57:10.205954+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25055/work-participation-rate-calculation-changes-recalibration-of-the-caseload-reduction-credit-and",
+      "source": "Federal Register",
+      "title": "Work Participation Rate Calculation Changes: Recalibration of the Caseload Reduction Credit and Prohibition of Small Checks in Work Participation Rate Calculation",
+      "published_at": "2026-12-10T05:00:00+00:00",
+      "publication_date": "2026-12-10",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-10T23:57:10.205954+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25049/fiduciary-duties-in-selecting-designated-investment-alternatives",
+      "source": "Federal Register",
+      "title": "Fiduciary Duties in Selecting Designated Investment Alternatives",
+      "published_at": "2026-12-10T05:00:00+00:00",
+      "publication_date": "2026-12-10",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-10T23:57:10.205954+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25040/fisheries-of-the-caribbean-gulf-of-america-and-south-atlantic-snapper-grouper-fishery-of-the-south",
+      "source": "Federal Register",
+      "title": "Fisheries of the Caribbean, Gulf of America, and South Atlantic; Snapper-Grouper Fishery of the South Atlantic Region; Abbreviated Framework Amendment 5",
+      "published_at": "2026-12-10T05:00:00+00:00",
+      "publication_date": "2026-12-10",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-10T23:57:10.205954+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25034/special-local-regulations-marine-events-within-the-southeast-coast-guard-district",
+      "source": "Federal Register",
+      "title": "Special Local Regulations; Marine Events Within the Southeast Coast Guard District",
+      "published_at": "2026-12-10T05:00:00+00:00",
+      "publication_date": "2026-12-10",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-10T23:57:10.205954+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25027/revisions-to-syrias-country-group-status-under-the-export-administration-regulations",
+      "source": "Federal Register",
+      "title": "Revisions to Syria's Country Group Status Under the Export Administration Regulations",
+      "published_at": "2026-12-10T05:00:00+00:00",
+      "publication_date": "2026-12-10",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-10T23:57:10.205954+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25025/amendment-of-class-e-airspace-over-pittsfield-me",
+      "source": "Federal Register",
+      "title": "Amendment of Class E Airspace Over Pittsfield, ME",
+      "published_at": "2026-12-10T05:00:00+00:00",
+      "publication_date": "2026-12-10",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-10T23:57:10.205954+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.bea.gov/news/2026/real-personal-consumption-expenditures-state-and-real-personal-income-state-2025",
+      "source": "BEA official release index",
+      "title": "Real Personal Consumption Expenditures by State and Real Personal Income by State, 2025",
+      "published_at": "2026-12-10T05:00:00+00:00",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-10T23:57:10.205954+00:00",
+      "category": "経済・金融・生活",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
       "source": "Federal Reserve",
-      "title": "Federal Reserve issues FOMC statement",
+      "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
       "published_at": "2026-12-09T19:00:00+00:00",
-      "fetched_at": "2026-12-10T06:44:33.665342+00:00",
+      "fetched_at": "2026-12-10T23:57:10.205954+00:00",
       "category": "経済・金融・生活",
       "status": "unverified"
     },
@@ -171,7 +502,7 @@
       "source": "Census Economic Indicators",
       "title": "Monthly Wholesale Trade: Sales and Inventories",
       "published_at": "2026-12-09T15:00:00+00:00",
-      "fetched_at": "2026-12-10T06:44:33.665342+00:00",
+      "fetched_at": "2026-12-10T23:57:10.205954+00:00",
       "category": "経済・金融・生活",
       "status": "unverified"
     },
@@ -180,7 +511,7 @@
       "source": "EIA Today in Energy",
       "title": "In-state refineries supply most of the transportation fuels consumed in Alaska",
       "published_at": "2026-12-09T14:00:00+00:00",
-      "fetched_at": "2026-12-10T06:44:33.665342+00:00",
+      "fetched_at": "2026-12-10T23:57:10.205954+00:00",
       "category": "経済・金融・生活",
       "status": "unverified"
     },
@@ -189,7 +520,7 @@
       "source": "NIST",
       "title": "NIST Drafts Updated Super Intelligence Risk Management Framework, Seeks Public Comment",
       "published_at": "2026-12-09T12:00:00+00:00",
-      "fetched_at": "2026-12-10T06:44:33.665342+00:00",
+      "fetched_at": "2026-12-10T23:57:10.205954+00:00",
       "category": "AI・技術",
       "status": "unverified"
     },
@@ -207,7 +538,7 @@
       "source": "CDC EID",
       "title": "Fatal Illness in Dog Infected with Orientia-Like Organism, Illinois, USA, 2025",
       "published_at": "2026-12-09T05:00:00+00:00",
-      "fetched_at": "2026-12-10T06:44:33.665342+00:00",
+      "fetched_at": "2026-12-10T23:57:10.205954+00:00",
       "category": "健康・公衆衛生",
       "status": "unverified"
     },
@@ -216,7 +547,7 @@
       "source": "CDC EID",
       "title": "Feline Sporotrichosis Outbreak Associated with Veterinary Clinic, Ohio, USA, 2022–2024",
       "published_at": "2026-12-09T05:00:00+00:00",
-      "fetched_at": "2026-12-10T06:44:33.665342+00:00",
+      "fetched_at": "2026-12-10T23:57:10.205954+00:00",
       "category": "健康・公衆衛生",
       "status": "unverified"
     },
@@ -225,7 +556,7 @@
       "source": "CDC EID",
       "title": "Chikungunya Virus in Sylvatic Environment, Brazilian Amazon, 2018",
       "published_at": "2026-12-09T05:00:00+00:00",
-      "fetched_at": "2026-12-10T06:44:33.665342+00:00",
+      "fetched_at": "2026-12-10T23:57:10.205954+00:00",
       "category": "健康・公衆衛生",
       "status": "unverified"
     },
@@ -234,7 +565,7 @@
       "source": "CDC EID",
       "title": "Genomic Analysis of Environmental Burkholderia pseudomallei Hotspot as Source of Melioidosis Cluster, Vietnam",
       "published_at": "2026-12-09T05:00:00+00:00",
-      "fetched_at": "2026-12-10T06:44:33.665342+00:00",
+      "fetched_at": "2026-12-10T23:57:10.205954+00:00",
       "category": "健康・公衆衛生",
       "status": "unverified"
     },
@@ -243,7 +574,7 @@
       "source": "CDC EID",
       "title": "Molecular and Serologic Evidence of Alphacoronavirus CCoV-HuPn-2018 in Patients with Pneumonia and Healthy Persons, Sarawak, Malaysia",
       "published_at": "2026-12-09T05:00:00+00:00",
-      "fetched_at": "2026-12-10T06:44:33.665342+00:00",
+      "fetched_at": "2026-12-10T23:57:10.205954+00:00",
       "category": "健康・公衆衛生",
       "status": "unverified"
     },
@@ -252,7 +583,7 @@
       "source": "CDC EID",
       "title": "Transfluthrin Resistance as Risk for Mosquitoborne Disease Control using Spatial Emanators",
       "published_at": "2026-12-09T05:00:00+00:00",
-      "fetched_at": "2026-12-10T06:44:33.665342+00:00",
+      "fetched_at": "2026-12-10T23:57:10.205954+00:00",
       "category": "健康・公衆衛生",
       "status": "unverified"
     },
@@ -261,7 +592,7 @@
       "source": "CDC EID",
       "title": "Clinical Risk Score for Predicting Adverse Outcomes in Patients Hospitalized with Puumala Virus Infection, Austria, 2003–2024",
       "published_at": "2026-12-09T05:00:00+00:00",
-      "fetched_at": "2026-12-10T06:44:33.665342+00:00",
+      "fetched_at": "2026-12-10T23:57:10.205954+00:00",
       "category": "健康・公衆衛生",
       "status": "unverified"
     },
@@ -272,7 +603,7 @@
       "published_at": "2026-12-09T05:00:00+00:00",
       "publication_date": "2026-12-09",
       "publication_precision": "date",
-      "fetched_at": "2026-12-10T06:44:33.665342+00:00",
+      "fetched_at": "2026-12-10T23:57:10.205954+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -284,7 +615,7 @@
       "published_at": "2026-12-09T05:00:00+00:00",
       "publication_date": "2026-12-09",
       "publication_precision": "date",
-      "fetched_at": "2026-12-10T06:44:33.665342+00:00",
+      "fetched_at": "2026-12-10T23:57:10.205954+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -296,7 +627,7 @@
       "published_at": "2026-12-09T05:00:00+00:00",
       "publication_date": "2026-12-09",
       "publication_precision": "date",
-      "fetched_at": "2026-12-10T06:44:33.665342+00:00",
+      "fetched_at": "2026-12-10T23:57:10.205954+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -308,7 +639,7 @@
       "published_at": "2026-12-09T05:00:00+00:00",
       "publication_date": "2026-12-09",
       "publication_precision": "date",
-      "fetched_at": "2026-12-10T06:44:33.665342+00:00",
+      "fetched_at": "2026-12-10T23:57:10.205954+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -320,7 +651,7 @@
       "published_at": "2026-12-09T05:00:00+00:00",
       "publication_date": "2026-12-09",
       "publication_precision": "date",
-      "fetched_at": "2026-12-10T06:44:33.665342+00:00",
+      "fetched_at": "2026-12-10T23:57:10.205954+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -332,7 +663,7 @@
       "published_at": "2026-12-09T05:00:00+00:00",
       "publication_date": "2026-12-09",
       "publication_precision": "date",
-      "fetched_at": "2026-12-10T06:44:33.665342+00:00",
+      "fetched_at": "2026-12-10T23:57:10.205954+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -344,7 +675,7 @@
       "published_at": "2026-12-09T05:00:00+00:00",
       "publication_date": "2026-12-09",
       "publication_precision": "date",
-      "fetched_at": "2026-12-10T06:44:33.665342+00:00",
+      "fetched_at": "2026-12-10T23:57:10.205954+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -356,7 +687,7 @@
       "published_at": "2026-12-09T05:00:00+00:00",
       "publication_date": "2026-12-09",
       "publication_precision": "date",
-      "fetched_at": "2026-12-10T06:44:33.665342+00:00",
+      "fetched_at": "2026-12-10T23:57:10.205954+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -462,7 +793,7 @@
       "source": "EIA Today in Energy",
       "title": "Without any operating refineries, Arizona's fuel market depends on interstate deliveries",
       "published_at": "2026-12-08T14:00:00+00:00",
-      "fetched_at": "2026-12-10T06:44:33.665342+00:00",
+      "fetched_at": "2026-12-10T23:57:10.205954+00:00",
       "category": "経済・金融・生活",
       "status": "unverified"
     },
@@ -471,7 +802,7 @@
       "source": "Census Economic Indicators",
       "title": "U.S. International Trade in Goods and Services",
       "published_at": "2026-12-08T13:30:00+00:00",
-      "fetched_at": "2026-12-10T06:44:33.665342+00:00",
+      "fetched_at": "2026-12-10T23:57:10.205954+00:00",
       "category": "経済・金融・生活",
       "status": "unverified"
     },
@@ -598,26 +929,8 @@
       "title": "U.S. International Trade in Goods and Services, October 2026",
       "published_at": "2026-12-08T05:00:00+00:00",
       "publication_precision": "date",
-      "fetched_at": "2026-12-10T06:44:33.665342+00:00",
+      "fetched_at": "2026-12-10T23:57:10.205954+00:00",
       "category": "経済・金融・生活",
-      "status": "unverified"
-    },
-    {
-      "url": "https://www.census.gov/econ/qfr/",
-      "source": "Census Economic Indicators",
-      "title": "Quarterly Financial Report",
-      "published_at": "2026-12-07T15:00:00+00:00",
-      "fetched_at": "2026-12-10T06:44:33.665342+00:00",
-      "category": "経済・金融・生活",
-      "status": "unverified"
-    },
-    {
-      "url": "https://www.justice.gov/opa/pr/pennsylvania-woman-pleads-guilty-defrauding-minnesota-medicaid-housing-services-program",
-      "source": "Department of Justice",
-      "title": "Pennsylvania Woman Pleads Guilty to Defrauding Minnesota Medicaid Housing Services Program",
-      "published_at": "2026-12-07T12:00:00+00:00",
-      "fetched_at": "2026-12-08T04:13:16.631465+00:00",
-      "category": "政治・選挙・司法",
       "status": "unverified"
     }
   ]
