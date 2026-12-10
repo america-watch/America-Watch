@@ -328,9 +328,10 @@
       "story": "fed-fomc-2026-12-rate-decision",
       "sha256": "7b42c5c0ea123413ca86ec53bdd41eaafe14afb804954d4f3452f203642f768e",
       "text": "米FRB、政策金利を0.25ポイント引き上げ　全会一致で4〜4.25％に\n米連邦公開市場委員会（FOMC）は12月9日、政策金利の誘導目標を4〜4.25％に引き上げた。物価上昇率が依然高く、2％目標への復帰を促すためと説明した。\n\n詳細・出典はこちら👇\nhttps://america-watch.github.io/America-Watch/news/2026-12-10-fed-fomc-rate-hike.html",
-      "status": "staged",
-      "updated": 1796890619,
-      "next_check": 0
+      "status": "published",
+      "updated": 1796890621,
+      "next_check": 1796890621,
+      "reason": null
     }
   },
   "requests": [
