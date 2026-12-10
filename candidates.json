@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-09T16:21:44.277795+00:00",
+  "checked_at": "2026-12-10T06:44:33.665342+00:00",
   "sources": [
     {
       "source": "Federal Reserve",
@@ -8,8 +8,8 @@
       "feed": "ok",
       "entries": 20,
       "dated_entries": 20,
-      "oldest": "2026-10-09T14:00:00+00:00",
-      "newest": "2026-12-04T21:30:00+00:00"
+      "oldest": "2026-10-16T15:00:00+00:00",
+      "newest": "2026-12-09T19:00:00+00:00"
     },
     {
       "source": "Bureau of Labor Statistics",
@@ -39,10 +39,10 @@
       "mode": "collect",
       "feed_url": "https://www.justice.gov/news/rss",
       "feed": "ok",
-      "entries": 0,
-      "dated_entries": 0,
-      "oldest": null,
-      "newest": null
+      "entries": 1,
+      "dated_entries": 1,
+      "oldest": "2026-12-09T12:00:00+00:00",
+      "newest": "2026-12-09T12:00:00+00:00"
     },
     {
       "source": "Department of State",
@@ -98,10 +98,10 @@
       "mode": "collect",
       "feed_url": "https://wwwnc.cdc.gov/eid/rss/upcoming.xml",
       "feed": "ok",
-      "entries": 1,
-      "dated_entries": 1,
+      "entries": 8,
+      "dated_entries": 8,
       "oldest": "2026-12-03T05:00:00+00:00",
-      "newest": "2026-12-03T05:00:00+00:00"
+      "newest": "2026-12-09T05:00:00+00:00"
     },
     {
       "source": "Census Economic Indicators",
@@ -146,14 +146,32 @@
       "newest": "2026-12-08T05:00:00+00:00"
     }
   ],
-  "excluded_published_source": 1,
+  "excluded_published_source": 2,
   "candidates": [
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
+      "source": "Federal Reserve",
+      "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+      "published_at": "2026-12-09T19:00:00+00:00",
+      "fetched_at": "2026-12-10T06:44:33.665342+00:00",
+      "category": "経済・金融・生活",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "source": "Federal Reserve",
+      "title": "Federal Reserve issues FOMC statement",
+      "published_at": "2026-12-09T19:00:00+00:00",
+      "fetched_at": "2026-12-10T06:44:33.665342+00:00",
+      "category": "経済・金融・生活",
+      "status": "unverified"
+    },
     {
       "url": "https://www.census.gov/wholesale/index.html",
       "source": "Census Economic Indicators",
       "title": "Monthly Wholesale Trade: Sales and Inventories",
       "published_at": "2026-12-09T15:00:00+00:00",
-      "fetched_at": "2026-12-09T16:21:44.277795+00:00",
+      "fetched_at": "2026-12-10T06:44:33.665342+00:00",
       "category": "経済・金融・生活",
       "status": "unverified"
     },
@@ -162,7 +180,7 @@
       "source": "EIA Today in Energy",
       "title": "In-state refineries supply most of the transportation fuels consumed in Alaska",
       "published_at": "2026-12-09T14:00:00+00:00",
-      "fetched_at": "2026-12-09T16:21:44.277795+00:00",
+      "fetched_at": "2026-12-10T06:44:33.665342+00:00",
       "category": "経済・金融・生活",
       "status": "unverified"
     },
@@ -171,8 +189,80 @@
       "source": "NIST",
       "title": "NIST Drafts Updated Super Intelligence Risk Management Framework, Seeks Public Comment",
       "published_at": "2026-12-09T12:00:00+00:00",
-      "fetched_at": "2026-12-09T16:21:44.277795+00:00",
+      "fetched_at": "2026-12-10T06:44:33.665342+00:00",
       "category": "AI・技術",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.justice.gov/opa/pr/three-memphis-gang-members-sentenced-racketeering-robbery-gun-crimes-and-drug-crimes",
+      "source": "Department of Justice",
+      "title": "Three Memphis Gang Members Sentenced for Racketeering, Robbery, Gun Crimes, and Drug Crimes",
+      "published_at": "2026-12-09T12:00:00+00:00",
+      "fetched_at": "2026-12-10T06:44:33.665342+00:00",
+      "category": "政治・選挙・司法",
+      "status": "unverified"
+    },
+    {
+      "url": "https://wwwnc.cdc.gov/eid/article/33/1/26-1554_article",
+      "source": "CDC EID",
+      "title": "Fatal Illness in Dog Infected with Orientia-Like Organism, Illinois, USA, 2025",
+      "published_at": "2026-12-09T05:00:00+00:00",
+      "fetched_at": "2026-12-10T06:44:33.665342+00:00",
+      "category": "健康・公衆衛生",
+      "status": "unverified"
+    },
+    {
+      "url": "https://wwwnc.cdc.gov/eid/article/33/1/26-1063_article",
+      "source": "CDC EID",
+      "title": "Feline Sporotrichosis Outbreak Associated with Veterinary Clinic, Ohio, USA, 2022–2024",
+      "published_at": "2026-12-09T05:00:00+00:00",
+      "fetched_at": "2026-12-10T06:44:33.665342+00:00",
+      "category": "健康・公衆衛生",
+      "status": "unverified"
+    },
+    {
+      "url": "https://wwwnc.cdc.gov/eid/article/33/1/26-0931_article",
+      "source": "CDC EID",
+      "title": "Chikungunya Virus in Sylvatic Environment, Brazilian Amazon, 2018",
+      "published_at": "2026-12-09T05:00:00+00:00",
+      "fetched_at": "2026-12-10T06:44:33.665342+00:00",
+      "category": "健康・公衆衛生",
+      "status": "unverified"
+    },
+    {
+      "url": "https://wwwnc.cdc.gov/eid/article/33/1/26-0867_article",
+      "source": "CDC EID",
+      "title": "Genomic Analysis of Environmental Burkholderia pseudomallei Hotspot as Source of Melioidosis Cluster, Vietnam",
+      "published_at": "2026-12-09T05:00:00+00:00",
+      "fetched_at": "2026-12-10T06:44:33.665342+00:00",
+      "category": "健康・公衆衛生",
+      "status": "unverified"
+    },
+    {
+      "url": "https://wwwnc.cdc.gov/eid/article/33/1/26-0814_article",
+      "source": "CDC EID",
+      "title": "Molecular and Serologic Evidence of Alphacoronavirus CCoV-HuPn-2018 in Patients with Pneumonia and Healthy Persons, Sarawak, Malaysia",
+      "published_at": "2026-12-09T05:00:00+00:00",
+      "fetched_at": "2026-12-10T06:44:33.665342+00:00",
+      "category": "健康・公衆衛生",
+      "status": "unverified"
+    },
+    {
+      "url": "https://wwwnc.cdc.gov/eid/article/33/1/26-0783_article",
+      "source": "CDC EID",
+      "title": "Transfluthrin Resistance as Risk for Mosquitoborne Disease Control using Spatial Emanators",
+      "published_at": "2026-12-09T05:00:00+00:00",
+      "fetched_at": "2026-12-10T06:44:33.665342+00:00",
+      "category": "健康・公衆衛生",
+      "status": "unverified"
+    },
+    {
+      "url": "https://wwwnc.cdc.gov/eid/article/33/1/26-0636_article",
+      "source": "CDC EID",
+      "title": "Clinical Risk Score for Predicting Adverse Outcomes in Patients Hospitalized with Puumala Virus Infection, Austria, 2003–2024",
+      "published_at": "2026-12-09T05:00:00+00:00",
+      "fetched_at": "2026-12-10T06:44:33.665342+00:00",
+      "category": "健康・公衆衛生",
       "status": "unverified"
     },
     {
@@ -182,7 +272,7 @@
       "published_at": "2026-12-09T05:00:00+00:00",
       "publication_date": "2026-12-09",
       "publication_precision": "date",
-      "fetched_at": "2026-12-09T16:21:44.277795+00:00",
+      "fetched_at": "2026-12-10T06:44:33.665342+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -194,7 +284,7 @@
       "published_at": "2026-12-09T05:00:00+00:00",
       "publication_date": "2026-12-09",
       "publication_precision": "date",
-      "fetched_at": "2026-12-09T16:21:44.277795+00:00",
+      "fetched_at": "2026-12-10T06:44:33.665342+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -206,7 +296,7 @@
       "published_at": "2026-12-09T05:00:00+00:00",
       "publication_date": "2026-12-09",
       "publication_precision": "date",
-      "fetched_at": "2026-12-09T16:21:44.277795+00:00",
+      "fetched_at": "2026-12-10T06:44:33.665342+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -218,7 +308,7 @@
       "published_at": "2026-12-09T05:00:00+00:00",
       "publication_date": "2026-12-09",
       "publication_precision": "date",
-      "fetched_at": "2026-12-09T16:21:44.277795+00:00",
+      "fetched_at": "2026-12-10T06:44:33.665342+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -230,7 +320,7 @@
       "published_at": "2026-12-09T05:00:00+00:00",
       "publication_date": "2026-12-09",
       "publication_precision": "date",
-      "fetched_at": "2026-12-09T16:21:44.277795+00:00",
+      "fetched_at": "2026-12-10T06:44:33.665342+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -242,7 +332,7 @@
       "published_at": "2026-12-09T05:00:00+00:00",
       "publication_date": "2026-12-09",
       "publication_precision": "date",
-      "fetched_at": "2026-12-09T16:21:44.277795+00:00",
+      "fetched_at": "2026-12-10T06:44:33.665342+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -254,7 +344,7 @@
       "published_at": "2026-12-09T05:00:00+00:00",
       "publication_date": "2026-12-09",
       "publication_precision": "date",
-      "fetched_at": "2026-12-09T16:21:44.277795+00:00",
+      "fetched_at": "2026-12-10T06:44:33.665342+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -266,7 +356,7 @@
       "published_at": "2026-12-09T05:00:00+00:00",
       "publication_date": "2026-12-09",
       "publication_precision": "date",
-      "fetched_at": "2026-12-09T16:21:44.277795+00:00",
+      "fetched_at": "2026-12-10T06:44:33.665342+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -278,7 +368,7 @@
       "published_at": "2026-12-09T05:00:00+00:00",
       "publication_date": "2026-12-09",
       "publication_precision": "date",
-      "fetched_at": "2026-12-09T16:21:44.277795+00:00",
+      "fetched_at": "2026-12-10T06:44:33.665342+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -290,7 +380,7 @@
       "published_at": "2026-12-09T05:00:00+00:00",
       "publication_date": "2026-12-09",
       "publication_precision": "date",
-      "fetched_at": "2026-12-09T16:21:44.277795+00:00",
+      "fetched_at": "2026-12-10T06:44:33.665342+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -302,7 +392,7 @@
       "published_at": "2026-12-09T05:00:00+00:00",
       "publication_date": "2026-12-09",
       "publication_precision": "date",
-      "fetched_at": "2026-12-09T16:21:44.277795+00:00",
+      "fetched_at": "2026-12-10T06:44:33.665342+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -314,7 +404,7 @@
       "published_at": "2026-12-09T05:00:00+00:00",
       "publication_date": "2026-12-09",
       "publication_precision": "date",
-      "fetched_at": "2026-12-09T16:21:44.277795+00:00",
+      "fetched_at": "2026-12-10T06:44:33.665342+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -326,7 +416,7 @@
       "published_at": "2026-12-09T05:00:00+00:00",
       "publication_date": "2026-12-09",
       "publication_precision": "date",
-      "fetched_at": "2026-12-09T16:21:44.277795+00:00",
+      "fetched_at": "2026-12-10T06:44:33.665342+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -338,7 +428,7 @@
       "published_at": "2026-12-09T05:00:00+00:00",
       "publication_date": "2026-12-09",
       "publication_precision": "date",
-      "fetched_at": "2026-12-09T16:21:44.277795+00:00",
+      "fetched_at": "2026-12-10T06:44:33.665342+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -350,7 +440,7 @@
       "published_at": "2026-12-09T05:00:00+00:00",
       "publication_date": "2026-12-09",
       "publication_precision": "date",
-      "fetched_at": "2026-12-09T16:21:44.277795+00:00",
+      "fetched_at": "2026-12-10T06:44:33.665342+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -362,7 +452,7 @@
       "published_at": "2026-12-09T05:00:00+00:00",
       "publication_date": "2026-12-09",
       "publication_precision": "date",
-      "fetched_at": "2026-12-09T16:21:44.277795+00:00",
+      "fetched_at": "2026-12-10T06:44:33.665342+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -372,7 +462,7 @@
       "source": "EIA Today in Energy",
       "title": "Without any operating refineries, Arizona's fuel market depends on interstate deliveries",
       "published_at": "2026-12-08T14:00:00+00:00",
-      "fetched_at": "2026-12-09T16:21:44.277795+00:00",
+      "fetched_at": "2026-12-10T06:44:33.665342+00:00",
       "category": "経済・金融・生活",
       "status": "unverified"
     },
@@ -381,17 +471,8 @@
       "source": "Census Economic Indicators",
       "title": "U.S. International Trade in Goods and Services",
       "published_at": "2026-12-08T13:30:00+00:00",
-      "fetched_at": "2026-12-09T16:21:44.277795+00:00",
+      "fetched_at": "2026-12-10T06:44:33.665342+00:00",
       "category": "経済・金融・生活",
-      "status": "unverified"
-    },
-    {
-      "url": "https://www.nist.gov/news-events/news/2026/12/nist-finalizes-update-privacy-framework-releases-version-11",
-      "source": "NIST",
-      "title": "NIST Finalizes Update to Privacy Framework, Releases Version 1.1",
-      "published_at": "2026-12-08T12:00:00+00:00",
-      "fetched_at": "2026-12-09T16:21:44.277795+00:00",
-      "category": "AI・技術",
       "status": "unverified"
     },
     {
@@ -410,7 +491,7 @@
       "published_at": "2026-12-08T05:00:00+00:00",
       "publication_date": "2026-12-08",
       "publication_precision": "date",
-      "fetched_at": "2026-12-09T16:21:44.277795+00:00",
+      "fetched_at": "2026-12-10T06:44:33.665342+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -422,7 +503,7 @@
       "published_at": "2026-12-08T05:00:00+00:00",
       "publication_date": "2026-12-08",
       "publication_precision": "date",
-      "fetched_at": "2026-12-09T16:21:44.277795+00:00",
+      "fetched_at": "2026-12-10T06:44:33.665342+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -434,7 +515,7 @@
       "published_at": "2026-12-08T05:00:00+00:00",
       "publication_date": "2026-12-08",
       "publication_precision": "date",
-      "fetched_at": "2026-12-09T16:21:44.277795+00:00",
+      "fetched_at": "2026-12-10T06:44:33.665342+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -446,7 +527,7 @@
       "published_at": "2026-12-08T05:00:00+00:00",
       "publication_date": "2026-12-08",
       "publication_precision": "date",
-      "fetched_at": "2026-12-09T16:21:44.277795+00:00",
+      "fetched_at": "2026-12-10T06:44:33.665342+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -458,7 +539,7 @@
       "published_at": "2026-12-08T05:00:00+00:00",
       "publication_date": "2026-12-08",
       "publication_precision": "date",
-      "fetched_at": "2026-12-09T16:21:44.277795+00:00",
+      "fetched_at": "2026-12-10T06:44:33.665342+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -470,7 +551,7 @@
       "published_at": "2026-12-08T05:00:00+00:00",
       "publication_date": "2026-12-08",
       "publication_precision": "date",
-      "fetched_at": "2026-12-09T16:21:44.277795+00:00",
+      "fetched_at": "2026-12-10T06:44:33.665342+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -482,7 +563,7 @@
       "published_at": "2026-12-08T05:00:00+00:00",
       "publication_date": "2026-12-08",
       "publication_precision": "date",
-      "fetched_at": "2026-12-09T16:21:44.277795+00:00",
+      "fetched_at": "2026-12-10T06:44:33.665342+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -494,7 +575,7 @@
       "published_at": "2026-12-08T05:00:00+00:00",
       "publication_date": "2026-12-08",
       "publication_precision": "date",
-      "fetched_at": "2026-12-09T16:21:44.277795+00:00",
+      "fetched_at": "2026-12-10T06:44:33.665342+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -506,7 +587,7 @@
       "published_at": "2026-12-08T05:00:00+00:00",
       "publication_date": "2026-12-08",
       "publication_precision": "date",
-      "fetched_at": "2026-12-09T16:21:44.277795+00:00",
+      "fetched_at": "2026-12-10T06:44:33.665342+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -517,7 +598,7 @@
       "title": "U.S. International Trade in Goods and Services, October 2026",
       "published_at": "2026-12-08T05:00:00+00:00",
       "publication_precision": "date",
-      "fetched_at": "2026-12-09T16:21:44.277795+00:00",
+      "fetched_at": "2026-12-10T06:44:33.665342+00:00",
       "category": "経済・金融・生活",
       "status": "unverified"
     },
@@ -526,7 +607,7 @@
       "source": "Census Economic Indicators",
       "title": "Quarterly Financial Report",
       "published_at": "2026-12-07T15:00:00+00:00",
-      "fetched_at": "2026-12-09T16:21:44.277795+00:00",
+      "fetched_at": "2026-12-10T06:44:33.665342+00:00",
       "category": "経済・金融・生活",
       "status": "unverified"
     },
@@ -538,126 +619,6 @@
       "fetched_at": "2026-12-08T04:13:16.631465+00:00",
       "category": "政治・選挙・司法",
       "status": "unverified"
-    },
-    {
-      "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24804/technical-amendment-to-list-of-user-fee-airports-adding-waterbury-oxford-airport-and-removing-two",
-      "source": "Federal Register",
-      "title": "Technical Amendment to List of User Fee Airports: Adding Waterbury-Oxford Airport and Removing Two Airports",
-      "published_at": "2026-12-07T05:00:00+00:00",
-      "publication_date": "2026-12-07",
-      "publication_precision": "date",
-      "fetched_at": "2026-12-09T02:27:20.241378+00:00",
-      "category": null,
-      "status": "unverified",
-      "requires_document_hunter_check": true
-    },
-    {
-      "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24792/cost-of-living-adjustment-to-royalty-rates-for-webcaster-statutory-license",
-      "source": "Federal Register",
-      "title": "Cost of Living Adjustment to Royalty Rates for Webcaster Statutory License",
-      "published_at": "2026-12-07T05:00:00+00:00",
-      "publication_date": "2026-12-07",
-      "publication_precision": "date",
-      "fetched_at": "2026-12-09T02:27:20.241378+00:00",
-      "category": null,
-      "status": "unverified",
-      "requires_document_hunter_check": true
-    },
-    {
-      "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24772/coastal-migratory-pelagic-resources-in-the-gulf-of-america-and-atlantic-region-framework-amendment",
-      "source": "Federal Register",
-      "title": "Coastal Migratory Pelagic Resources in the Gulf of America and Atlantic Region; Framework Amendment 14",
-      "published_at": "2026-12-07T05:00:00+00:00",
-      "publication_date": "2026-12-07",
-      "publication_precision": "date",
-      "fetched_at": "2026-12-09T02:27:20.241378+00:00",
-      "category": null,
-      "status": "unverified",
-      "requires_document_hunter_check": true
-    },
-    {
-      "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24768/update-to-notification-of-travel-authorization-validity-period-changes-under-the-visa-waiver-program",
-      "source": "Federal Register",
-      "title": "Update to Notification of Travel Authorization Validity Period Changes Under the Visa Waiver Program",
-      "published_at": "2026-12-07T05:00:00+00:00",
-      "publication_date": "2026-12-07",
-      "publication_precision": "date",
-      "fetched_at": "2026-12-09T02:27:20.241378+00:00",
-      "category": null,
-      "status": "unverified",
-      "requires_document_hunter_check": true
-    },
-    {
-      "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24738/establishment-of-the-conneaut-creek-viticultural-area",
-      "source": "Federal Register",
-      "title": "Establishment of the Conneaut Creek Viticultural Area",
-      "published_at": "2026-12-07T05:00:00+00:00",
-      "publication_date": "2026-12-07",
-      "publication_precision": "date",
-      "fetched_at": "2026-12-09T02:27:20.241378+00:00",
-      "category": null,
-      "status": "unverified",
-      "requires_document_hunter_check": true
-    },
-    {
-      "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24737/renaming-of-the-mendocino-ridge-viticultural-area",
-      "source": "Federal Register",
-      "title": "Renaming of the Mendocino Ridge Viticultural Area",
-      "published_at": "2026-12-07T05:00:00+00:00",
-      "publication_date": "2026-12-07",
-      "publication_precision": "date",
-      "fetched_at": "2026-12-09T02:27:20.241378+00:00",
-      "category": null,
-      "status": "unverified",
-      "requires_document_hunter_check": true
-    },
-    {
-      "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24735/safety-zone-downed-aircraft-san-juan-harbor-san-juan-pr",
-      "source": "Federal Register",
-      "title": "Safety Zone; Downed Aircraft, San Juan Harbor; San Juan, PR",
-      "published_at": "2026-12-07T05:00:00+00:00",
-      "publication_date": "2026-12-07",
-      "publication_precision": "date",
-      "fetched_at": "2026-12-09T02:27:20.241378+00:00",
-      "category": null,
-      "status": "unverified",
-      "requires_document_hunter_check": true
-    },
-    {
-      "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24733/2026-quarterly-listings-third-quarter-safety-zones-security-zones-and-special-local-regulations",
-      "source": "Federal Register",
-      "title": "2026 Quarterly Listings; Third Quarter; Safety Zones, Security Zones, and Special Local Regulations",
-      "published_at": "2026-12-07T05:00:00+00:00",
-      "publication_date": "2026-12-07",
-      "publication_precision": "date",
-      "fetched_at": "2026-12-09T02:27:20.241378+00:00",
-      "category": null,
-      "status": "unverified",
-      "requires_document_hunter_check": true
-    },
-    {
-      "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24732/establishment-of-class-e-airspace-over-lexington-va",
-      "source": "Federal Register",
-      "title": "Establishment of Class E Airspace Over Lexington, VA",
-      "published_at": "2026-12-07T05:00:00+00:00",
-      "publication_date": "2026-12-07",
-      "publication_precision": "date",
-      "fetched_at": "2026-12-09T02:27:20.241378+00:00",
-      "category": null,
-      "status": "unverified",
-      "requires_document_hunter_check": true
-    },
-    {
-      "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24731/kentucky-approval-of-state-plans-for-designated-facilities-and-pollutants-control-of-emissions-from",
-      "source": "Federal Register",
-      "title": "Kentucky; Approval of State Plans for Designated Facilities and Pollutants; Control of Emissions From Existing Municipal Solid Waste Landfills",
-      "published_at": "2026-12-07T05:00:00+00:00",
-      "publication_date": "2026-12-07",
-      "publication_precision": "date",
-      "fetched_at": "2026-12-09T02:27:20.241378+00:00",
-      "category": null,
-      "status": "unverified",
-      "requires_document_hunter_check": true
     }
   ]
 }
