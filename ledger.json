@@ -336,6 +336,21 @@
       "sent_attempt": 1796890673,
       "created_by_awpe": true,
       "buffer_id": "6b1a6033ea9a707d3951d178"
+    },
+    "news/2026-12-11-fed-bank-capital-final-rules.html": {
+      "row": {
+        "date": "2026-12-11",
+        "category": "経済・金融・生活",
+        "path": "news/2026-12-11-fed-bank-capital-final-rules.html",
+        "title": "米銀行の自己資本規制を改定、国際基準の最終部分を導入　2028年施行",
+        "summary": "米金融規制当局は12月10日、銀行の自己資本規制の最終規則を発表した。計算方式を簡素化し、住宅ローン関連の要件も見直す。"
+      },
+      "story": "fed-bank-capital-final-rules-2026",
+      "sha256": "8c6f41c81f43aa889a282487fb4d6f21ba1ab67a396e76fc7e990a9125bfaa07",
+      "text": "米銀行の自己資本規制を改定、国際基準の最終部分を導入　2028年施行\n米金融規制当局は12月10日、銀行の自己資本規制の最終規則を発表した。計算方式を簡素化し、住宅ローン関連の要件も見直す。\n\n詳細・出典はこちら👇\nhttps://america-watch.github.io/America-Watch/news/2026-12-11-fed-bank-capital-final-rules.html",
+      "status": "staged",
+      "updated": 1797000677,
+      "next_check": 0
     }
   },
   "requests": [
