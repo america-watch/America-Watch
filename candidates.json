@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-10T23:57:10.205954+00:00",
+  "checked_at": "2026-12-11T14:51:00.962858+00:00",
   "sources": [
     {
       "source": "Federal Reserve",
@@ -39,8 +39,8 @@
       "mode": "collect",
       "feed_url": "https://www.justice.gov/news/rss",
       "feed": "ok",
-      "entries": 6,
-      "dated_entries": 6,
+      "entries": 4,
+      "dated_entries": 4,
       "oldest": "2026-12-10T12:00:00+00:00",
       "newest": "2026-12-10T12:00:00+00:00"
     },
@@ -90,8 +90,8 @@
       "feed": "ok",
       "entries": 25,
       "dated_entries": 25,
-      "oldest": "2026-12-09T05:00:00+00:00",
-      "newest": "2026-12-10T05:00:00+00:00"
+      "oldest": "2026-12-10T05:00:00+00:00",
+      "newest": "2026-12-11T05:00:00+00:00"
     },
     {
       "source": "CDC EID",
@@ -146,14 +146,206 @@
       "newest": "2026-12-10T05:00:00+00:00"
     }
   ],
-  "excluded_published_source": 2,
+  "excluded_published_source": 1,
   "candidates": [
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25282/health-data-technology-and-interoperability-onc-deregulatory-actions-to-unleash-prosperity",
+      "source": "Federal Register",
+      "title": "Health Data, Technology, and Interoperability: ONC Deregulatory Actions To Unleash Prosperity; Correction",
+      "published_at": "2026-12-11T05:00:00+00:00",
+      "publication_date": "2026-12-11",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-11T14:51:00.962858+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25273/tricare-removal-of-temporary-regulation-change-resulting-from-coronavirus-disease-2019-covid-19",
+      "source": "Federal Register",
+      "title": "TRICARE; Removal of Temporary Regulation Change Resulting From Coronavirus Disease 2019 (COVID-19); Permanently Establishing Freestanding End-Stage Renal Disease (ESRD) Facilities as TRICARE-Authorized Institutional Providers With Reimbursement Methodology",
+      "published_at": "2026-12-11T05:00:00+00:00",
+      "publication_date": "2026-12-11",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-11T14:51:00.962858+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25272/partitioning-disaggregation-and-leasing-of-spectrum-review-of-the-commissions-rules-governing-the",
+      "source": "Federal Register",
+      "title": "Partitioning, Disaggregation, and Leasing of Spectrum; Review of the Commission's Rules Governing the 896-901/935-940 MHz Band; Use of the 5.850-5.925 GHz Band; Transforming the 2.5 GHz Band",
+      "published_at": "2026-12-11T05:00:00+00:00",
+      "publication_date": "2026-12-11",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-11T14:51:00.962858+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25257/exercise-of-time-limited-authority-to-increase-the-fiscal-year-2027-numerical-limitation-for-the",
+      "source": "Federal Register",
+      "title": "Exercise of Time-Limited Authority To Increase the Fiscal Year 2027 Numerical Limitation for the H-2B Temporary Nonagricultural Worker Program",
+      "published_at": "2026-12-11T05:00:00+00:00",
+      "publication_date": "2026-12-11",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-11T14:51:00.962858+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25251/special-local-regulation-protestant-cay-st-croix-usvi",
+      "source": "Federal Register",
+      "title": "Special Local Regulation; Protestant Cay, St. Croix, USVI",
+      "published_at": "2026-12-11T05:00:00+00:00",
+      "publication_date": "2026-12-11",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-11T14:51:00.962858+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25229/use-of-salt-substitutes-to-reduce-the-sodium-content-in-standardized-foods-confirmation-of-effective",
+      "source": "Federal Register",
+      "title": "Use of Salt Substitutes To Reduce the Sodium Content in Standardized Foods; Confirmation of Effective Date",
+      "published_at": "2026-12-11T05:00:00+00:00",
+      "publication_date": "2026-12-11",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-11T14:51:00.962858+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25227/amendments-to-brake-system-safety-standards-governing-operations-using-an-electronic-air-brake-slip",
+      "source": "Federal Register",
+      "title": "Amendments to Brake System Safety Standards Governing Operations Using an Electronic Air Brake Slip System",
+      "published_at": "2026-12-11T05:00:00+00:00",
+      "publication_date": "2026-12-11",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-11T14:51:00.962858+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25225/improving-wage-protections-for-the-temporary-and-permanent-employment-of-certain-foreign-nationals",
+      "source": "Federal Register",
+      "title": "Improving Wage Protections for the Temporary and Permanent Employment of Certain Foreign Nationals in the United States",
+      "published_at": "2026-12-11T05:00:00+00:00",
+      "publication_date": "2026-12-11",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-11T14:51:00.962858+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25218/atlantic-highly-migratory-species-atlantic-bluefin-tuna-fisheries-general-category-january-through",
+      "source": "Federal Register",
+      "title": "Atlantic Highly Migratory Species; Atlantic Bluefin Tuna Fisheries; General Category January Through March Quota Transfer",
+      "published_at": "2026-12-11T05:00:00+00:00",
+      "publication_date": "2026-12-11",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-11T14:51:00.962858+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25193/special-conditions-teledyne-controls-llc-boeing-model-757-200--200cb--200pf--300-airplanes",
+      "source": "Federal Register",
+      "title": "Special Conditions: Teledyne Controls, LLC., Boeing Model 757-200, -200CB, -200PF, -300. Airplanes; Electronic System Security Protection From Unauthorized External Access",
+      "published_at": "2026-12-11T05:00:00+00:00",
+      "publication_date": "2026-12-11",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-11T14:51:00.962858+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25192/fisheries-of-the-northeastern-united-states-omnibus-management-flexibility-amendment-to-new-england",
+      "source": "Federal Register",
+      "title": "Fisheries of the Northeastern United States; Omnibus Management Flexibility Amendment to New England Fishery Management Council Fishery Management Plans",
+      "published_at": "2026-12-11T05:00:00+00:00",
+      "publication_date": "2026-12-11",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-11T14:51:00.962858+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25189/air-plan-approval-or-klamath-falls-pm25-redesignation-to-attainment-and-maintenance-plan",
+      "source": "Federal Register",
+      "title": "Air Plan Approval; OR; Klamath Falls PM2.5 Redesignation to Attainment and Maintenance Plan",
+      "published_at": "2026-12-11T05:00:00+00:00",
+      "publication_date": "2026-12-11",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-11T14:51:00.962858+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25183/removal-of-reporting-requirements",
+      "source": "Federal Register",
+      "title": "Removal of Reporting Requirements",
+      "published_at": "2026-12-11T05:00:00+00:00",
+      "publication_date": "2026-12-11",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-11T14:51:00.962858+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25181/procedures-for-implementing-the-freedom-of-information-act-foia",
+      "source": "Federal Register",
+      "title": "Procedures for Implementing the Freedom of Information Act (FOIA)",
+      "published_at": "2026-12-11T05:00:00+00:00",
+      "publication_date": "2026-12-11",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-11T14:51:00.962858+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25174/safety-zone-sandusky-bay-sandusky-oh",
+      "source": "Federal Register",
+      "title": "Safety Zone; Sandusky Bay, Sandusky, OH",
+      "published_at": "2026-12-11T05:00:00+00:00",
+      "publication_date": "2026-12-11",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-11T14:51:00.962858+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25172/reducing-federal-burden-for-head-start-programs",
+      "source": "Federal Register",
+      "title": "Reducing Federal Burden for Head Start Programs",
+      "published_at": "2026-12-11T05:00:00+00:00",
+      "publication_date": "2026-12-11",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-11T14:51:00.962858+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
     {
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm",
       "source": "Federal Reserve",
       "title": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
       "published_at": "2026-12-10T16:45:00+00:00",
-      "fetched_at": "2026-12-10T23:57:10.205954+00:00",
+      "fetched_at": "2026-12-11T14:51:00.962858+00:00",
       "category": "経済・金融・生活",
       "status": "unverified"
     },
@@ -162,7 +354,7 @@
       "source": "Census Economic Indicators",
       "title": "Quarterly Services Survey",
       "published_at": "2026-12-10T15:00:00+00:00",
-      "fetched_at": "2026-12-10T23:57:10.205954+00:00",
+      "fetched_at": "2026-12-11T14:51:00.962858+00:00",
       "category": "経済・金融・生活",
       "status": "unverified"
     },
@@ -171,7 +363,7 @@
       "source": "Department of Justice",
       "title": "Owner of Medical Staffing Company Sentenced to 6 Months in Prison for Facilitating an $11M Health Care Fraud Scheme",
       "published_at": "2026-12-10T12:00:00+00:00",
-      "fetched_at": "2026-12-10T23:57:10.205954+00:00",
+      "fetched_at": "2026-12-11T14:51:00.962858+00:00",
       "category": "政治・選挙・司法",
       "status": "unverified"
     },
@@ -189,7 +381,7 @@
       "source": "Department of Justice",
       "title": "Justice Department Announces Resolution of Investigation into Houston-Based Kodiak Gas Services Following Voluntary Self-Disclosure of Payments to Designated Terrorist Cartel and Local Officials",
       "published_at": "2026-12-10T12:00:00+00:00",
-      "fetched_at": "2026-12-10T23:57:10.205954+00:00",
+      "fetched_at": "2026-12-11T14:51:00.962858+00:00",
       "category": "政治・選挙・司法",
       "status": "unverified"
     },
@@ -198,7 +390,7 @@
       "source": "Department of Justice",
       "title": "Former U.S. Army Soldier Sentenced For Espionage Act Conspiracy to Obtain and Transmit National Defense Information to the People’s Republic of China",
       "published_at": "2026-12-10T12:00:00+00:00",
-      "fetched_at": "2026-12-10T23:57:10.205954+00:00",
+      "fetched_at": "2026-12-11T14:51:00.962858+00:00",
       "category": "政治・選挙・司法",
       "status": "unverified"
     },
@@ -207,7 +399,7 @@
       "source": "Department of Justice",
       "title": "California Political Consultant and Former Public Official Sentenced for Conspiracy to Commit Fraud, Filing a False Tax Return, and Making False Statements",
       "published_at": "2026-12-10T12:00:00+00:00",
-      "fetched_at": "2026-12-10T23:57:10.205954+00:00",
+      "fetched_at": "2026-12-11T14:51:00.962858+00:00",
       "category": "政治・選挙・司法",
       "status": "unverified"
     },
@@ -225,7 +417,7 @@
       "source": "CDC EID",
       "title": "Rapid and Portable Quantitative Reverse Transcription PCR for Bundibugyo ebolavirus Detection",
       "published_at": "2026-12-10T05:00:00+00:00",
-      "fetched_at": "2026-12-10T23:57:10.205954+00:00",
+      "fetched_at": "2026-12-11T14:51:00.962858+00:00",
       "category": "健康・公衆衛生",
       "status": "unverified"
     },
@@ -234,7 +426,7 @@
       "source": "CDC EID",
       "title": "In Memoriam: Clarence James Peters (1940–2026)",
       "published_at": "2026-12-10T05:00:00+00:00",
-      "fetched_at": "2026-12-10T23:57:10.205954+00:00",
+      "fetched_at": "2026-12-11T14:51:00.962858+00:00",
       "category": "健康・公衆衛生",
       "status": "unverified"
     },
@@ -243,7 +435,7 @@
       "source": "CDC EID",
       "title": "Emerging fks Mutations in Candida Fungus Outside Typical Hotspots, 2024",
       "published_at": "2026-12-10T05:00:00+00:00",
-      "fetched_at": "2026-12-10T23:57:10.205954+00:00",
+      "fetched_at": "2026-12-11T14:51:00.962858+00:00",
       "category": "健康・公衆衛生",
       "status": "unverified"
     },
@@ -252,7 +444,7 @@
       "source": "CDC EID",
       "title": "Detection and Genomic Characterization of Playa de Oro Orthohantavirus in Rodents, Mexico",
       "published_at": "2026-12-10T05:00:00+00:00",
-      "fetched_at": "2026-12-10T23:57:10.205954+00:00",
+      "fetched_at": "2026-12-11T14:51:00.962858+00:00",
       "category": "健康・公衆衛生",
       "status": "unverified"
     },
@@ -261,7 +453,7 @@
       "source": "CDC EID",
       "title": "Chagas Disease Screening Implementation and Trypanosoma cruzi Infections, Washington, USA, 2017–2022",
       "published_at": "2026-12-10T05:00:00+00:00",
-      "fetched_at": "2026-12-10T23:57:10.205954+00:00",
+      "fetched_at": "2026-12-11T14:51:00.962858+00:00",
       "category": "健康・公衆衛生",
       "status": "unverified"
     },
@@ -270,7 +462,7 @@
       "source": "CDC EID",
       "title": "Vibrio navarrensis Associated with Diarrheal Disease Outbreak, South Africa, 2024",
       "published_at": "2026-12-10T05:00:00+00:00",
-      "fetched_at": "2026-12-10T23:57:10.205954+00:00",
+      "fetched_at": "2026-12-11T14:51:00.962858+00:00",
       "category": "健康・公衆衛生",
       "status": "unverified"
     },
@@ -281,7 +473,7 @@
       "published_at": "2026-12-10T05:00:00+00:00",
       "publication_date": "2026-12-10",
       "publication_precision": "date",
-      "fetched_at": "2026-12-10T23:57:10.205954+00:00",
+      "fetched_at": "2026-12-11T14:51:00.962858+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -293,7 +485,7 @@
       "published_at": "2026-12-10T05:00:00+00:00",
       "publication_date": "2026-12-10",
       "publication_precision": "date",
-      "fetched_at": "2026-12-10T23:57:10.205954+00:00",
+      "fetched_at": "2026-12-11T14:51:00.962858+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -305,7 +497,7 @@
       "published_at": "2026-12-10T05:00:00+00:00",
       "publication_date": "2026-12-10",
       "publication_precision": "date",
-      "fetched_at": "2026-12-10T23:57:10.205954+00:00",
+      "fetched_at": "2026-12-11T14:51:00.962858+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -317,7 +509,7 @@
       "published_at": "2026-12-10T05:00:00+00:00",
       "publication_date": "2026-12-10",
       "publication_precision": "date",
-      "fetched_at": "2026-12-10T23:57:10.205954+00:00",
+      "fetched_at": "2026-12-11T14:51:00.962858+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -329,7 +521,7 @@
       "published_at": "2026-12-10T05:00:00+00:00",
       "publication_date": "2026-12-10",
       "publication_precision": "date",
-      "fetched_at": "2026-12-10T23:57:10.205954+00:00",
+      "fetched_at": "2026-12-11T14:51:00.962858+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -341,7 +533,7 @@
       "published_at": "2026-12-10T05:00:00+00:00",
       "publication_date": "2026-12-10",
       "publication_precision": "date",
-      "fetched_at": "2026-12-10T23:57:10.205954+00:00",
+      "fetched_at": "2026-12-11T14:51:00.962858+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -353,7 +545,7 @@
       "published_at": "2026-12-10T05:00:00+00:00",
       "publication_date": "2026-12-10",
       "publication_precision": "date",
-      "fetched_at": "2026-12-10T23:57:10.205954+00:00",
+      "fetched_at": "2026-12-11T14:51:00.962858+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -365,7 +557,7 @@
       "published_at": "2026-12-10T05:00:00+00:00",
       "publication_date": "2026-12-10",
       "publication_precision": "date",
-      "fetched_at": "2026-12-10T23:57:10.205954+00:00",
+      "fetched_at": "2026-12-11T14:51:00.962858+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -377,7 +569,7 @@
       "published_at": "2026-12-10T05:00:00+00:00",
       "publication_date": "2026-12-10",
       "publication_precision": "date",
-      "fetched_at": "2026-12-10T23:57:10.205954+00:00",
+      "fetched_at": "2026-12-11T14:51:00.962858+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -484,7 +676,7 @@
       "title": "Real Personal Consumption Expenditures by State and Real Personal Income by State, 2025",
       "published_at": "2026-12-10T05:00:00+00:00",
       "publication_precision": "date",
-      "fetched_at": "2026-12-10T23:57:10.205954+00:00",
+      "fetched_at": "2026-12-11T14:51:00.962858+00:00",
       "category": "経済・金融・生活",
       "status": "unverified"
     },
@@ -493,7 +685,7 @@
       "source": "Federal Reserve",
       "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
       "published_at": "2026-12-09T19:00:00+00:00",
-      "fetched_at": "2026-12-10T23:57:10.205954+00:00",
+      "fetched_at": "2026-12-11T14:51:00.962858+00:00",
       "category": "経済・金融・生活",
       "status": "unverified"
     },
@@ -502,7 +694,7 @@
       "source": "Census Economic Indicators",
       "title": "Monthly Wholesale Trade: Sales and Inventories",
       "published_at": "2026-12-09T15:00:00+00:00",
-      "fetched_at": "2026-12-10T23:57:10.205954+00:00",
+      "fetched_at": "2026-12-11T14:51:00.962858+00:00",
       "category": "経済・金融・生活",
       "status": "unverified"
     },
@@ -511,7 +703,7 @@
       "source": "EIA Today in Energy",
       "title": "In-state refineries supply most of the transportation fuels consumed in Alaska",
       "published_at": "2026-12-09T14:00:00+00:00",
-      "fetched_at": "2026-12-10T23:57:10.205954+00:00",
+      "fetched_at": "2026-12-11T14:51:00.962858+00:00",
       "category": "経済・金融・生活",
       "status": "unverified"
     },
@@ -520,7 +712,7 @@
       "source": "NIST",
       "title": "NIST Drafts Updated Super Intelligence Risk Management Framework, Seeks Public Comment",
       "published_at": "2026-12-09T12:00:00+00:00",
-      "fetched_at": "2026-12-10T23:57:10.205954+00:00",
+      "fetched_at": "2026-12-11T14:51:00.962858+00:00",
       "category": "AI・技術",
       "status": "unverified"
     },
@@ -538,7 +730,7 @@
       "source": "CDC EID",
       "title": "Fatal Illness in Dog Infected with Orientia-Like Organism, Illinois, USA, 2025",
       "published_at": "2026-12-09T05:00:00+00:00",
-      "fetched_at": "2026-12-10T23:57:10.205954+00:00",
+      "fetched_at": "2026-12-11T14:51:00.962858+00:00",
       "category": "健康・公衆衛生",
       "status": "unverified"
     },
@@ -547,7 +739,7 @@
       "source": "CDC EID",
       "title": "Feline Sporotrichosis Outbreak Associated with Veterinary Clinic, Ohio, USA, 2022–2024",
       "published_at": "2026-12-09T05:00:00+00:00",
-      "fetched_at": "2026-12-10T23:57:10.205954+00:00",
+      "fetched_at": "2026-12-11T14:51:00.962858+00:00",
       "category": "健康・公衆衛生",
       "status": "unverified"
     },
@@ -556,7 +748,7 @@
       "source": "CDC EID",
       "title": "Chikungunya Virus in Sylvatic Environment, Brazilian Amazon, 2018",
       "published_at": "2026-12-09T05:00:00+00:00",
-      "fetched_at": "2026-12-10T23:57:10.205954+00:00",
+      "fetched_at": "2026-12-11T14:51:00.962858+00:00",
       "category": "健康・公衆衛生",
       "status": "unverified"
     },
@@ -565,7 +757,7 @@
       "source": "CDC EID",
       "title": "Genomic Analysis of Environmental Burkholderia pseudomallei Hotspot as Source of Melioidosis Cluster, Vietnam",
       "published_at": "2026-12-09T05:00:00+00:00",
-      "fetched_at": "2026-12-10T23:57:10.205954+00:00",
+      "fetched_at": "2026-12-11T14:51:00.962858+00:00",
       "category": "健康・公衆衛生",
       "status": "unverified"
     },
@@ -574,7 +766,7 @@
       "source": "CDC EID",
       "title": "Molecular and Serologic Evidence of Alphacoronavirus CCoV-HuPn-2018 in Patients with Pneumonia and Healthy Persons, Sarawak, Malaysia",
       "published_at": "2026-12-09T05:00:00+00:00",
-      "fetched_at": "2026-12-10T23:57:10.205954+00:00",
+      "fetched_at": "2026-12-11T14:51:00.962858+00:00",
       "category": "健康・公衆衛生",
       "status": "unverified"
     },
@@ -583,7 +775,7 @@
       "source": "CDC EID",
       "title": "Transfluthrin Resistance as Risk for Mosquitoborne Disease Control using Spatial Emanators",
       "published_at": "2026-12-09T05:00:00+00:00",
-      "fetched_at": "2026-12-10T23:57:10.205954+00:00",
+      "fetched_at": "2026-12-11T14:51:00.962858+00:00",
       "category": "健康・公衆衛生",
       "status": "unverified"
     },
@@ -592,7 +784,7 @@
       "source": "CDC EID",
       "title": "Clinical Risk Score for Predicting Adverse Outcomes in Patients Hospitalized with Puumala Virus Infection, Austria, 2003–2024",
       "published_at": "2026-12-09T05:00:00+00:00",
-      "fetched_at": "2026-12-10T23:57:10.205954+00:00",
+      "fetched_at": "2026-12-11T14:51:00.962858+00:00",
       "category": "健康・公衆衛生",
       "status": "unverified"
     },
@@ -787,151 +979,6 @@
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
-    },
-    {
-      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68604",
-      "source": "EIA Today in Energy",
-      "title": "Without any operating refineries, Arizona's fuel market depends on interstate deliveries",
-      "published_at": "2026-12-08T14:00:00+00:00",
-      "fetched_at": "2026-12-10T23:57:10.205954+00:00",
-      "category": "経済・金融・生活",
-      "status": "unverified"
-    },
-    {
-      "url": "https://www.census.gov/foreign-trade/index.html",
-      "source": "Census Economic Indicators",
-      "title": "U.S. International Trade in Goods and Services",
-      "published_at": "2026-12-08T13:30:00+00:00",
-      "fetched_at": "2026-12-10T23:57:10.205954+00:00",
-      "category": "経済・金融・生活",
-      "status": "unverified"
-    },
-    {
-      "url": "https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china",
-      "source": "Department of Justice",
-      "title": "Three Defendants Charged in Superseding Indictment with Conspiring to Divert U.S. Technology to China",
-      "published_at": "2026-12-08T12:00:00+00:00",
-      "fetched_at": "2026-12-08T16:29:55.531994+00:00",
-      "category": "政治・選挙・司法",
-      "status": "unverified"
-    },
-    {
-      "url": "https://www.federalregister.gov/documents/2026/12/08/C1-2026-23530/automatic-enrollment-requirements-under-section-414a",
-      "source": "Federal Register",
-      "title": "Automatic Enrollment Requirements Under Section 414A",
-      "published_at": "2026-12-08T05:00:00+00:00",
-      "publication_date": "2026-12-08",
-      "publication_precision": "date",
-      "fetched_at": "2026-12-10T06:44:33.665342+00:00",
-      "category": null,
-      "status": "unverified",
-      "requires_document_hunter_check": true
-    },
-    {
-      "url": "https://www.federalregister.gov/documents/2026/12/08/2026-24891/impact-aid-programs-corrections",
-      "source": "Federal Register",
-      "title": "Impact Aid Programs; Corrections",
-      "published_at": "2026-12-08T05:00:00+00:00",
-      "publication_date": "2026-12-08",
-      "publication_precision": "date",
-      "fetched_at": "2026-12-10T06:44:33.665342+00:00",
-      "category": null,
-      "status": "unverified",
-      "requires_document_hunter_check": true
-    },
-    {
-      "url": "https://www.federalregister.gov/documents/2026/12/08/2026-24887/imposition-of-special-measure-prohibiting-certain-transmittal-of-funds-involving-mexc-global",
-      "source": "Federal Register",
-      "title": "Imposition of Special Measure Prohibiting Certain Transmittal of Funds Involving MEXC Global; Extension of Effective Date",
-      "published_at": "2026-12-08T05:00:00+00:00",
-      "publication_date": "2026-12-08",
-      "publication_precision": "date",
-      "fetched_at": "2026-12-10T06:44:33.665342+00:00",
-      "category": null,
-      "status": "unverified",
-      "requires_document_hunter_check": true
-    },
-    {
-      "url": "https://www.federalregister.gov/documents/2026/12/08/2026-24872/atlantic-highly-migratory-species-atlantic-bluefin-tuna-fisheries-closure-of-the-general-category",
-      "source": "Federal Register",
-      "title": "Atlantic Highly Migratory Species; Atlantic Bluefin Tuna Fisheries; Closure of the General Category December Fishery for 2026",
-      "published_at": "2026-12-08T05:00:00+00:00",
-      "publication_date": "2026-12-08",
-      "publication_precision": "date",
-      "fetched_at": "2026-12-10T06:44:33.665342+00:00",
-      "category": null,
-      "status": "unverified",
-      "requires_document_hunter_check": true
-    },
-    {
-      "url": "https://www.federalregister.gov/documents/2026/12/08/2026-24845/american-security-drone-act-of-2023-unmanned-aircraft-system-uas-list-of-associated-elements",
-      "source": "Federal Register",
-      "title": "American Security Drone Act of 2023; Unmanned Aircraft System (UAS) List of Associated Elements",
-      "published_at": "2026-12-08T05:00:00+00:00",
-      "publication_date": "2026-12-08",
-      "publication_precision": "date",
-      "fetched_at": "2026-12-10T06:44:33.665342+00:00",
-      "category": null,
-      "status": "unverified",
-      "requires_document_hunter_check": true
-    },
-    {
-      "url": "https://www.federalregister.gov/documents/2026/12/08/2026-24834/sunlamp-products-amendment-to-performance-standard",
-      "source": "Federal Register",
-      "title": "Sunlamp Products; Amendment to Performance Standard",
-      "published_at": "2026-12-08T05:00:00+00:00",
-      "publication_date": "2026-12-08",
-      "publication_precision": "date",
-      "fetched_at": "2026-12-10T06:44:33.665342+00:00",
-      "category": null,
-      "status": "unverified",
-      "requires_document_hunter_check": true
-    },
-    {
-      "url": "https://www.federalregister.gov/documents/2026/12/08/2026-24833/rescission-of-the-western-order-regulation",
-      "source": "Federal Register",
-      "title": "Rescission of the Western Order Regulation",
-      "published_at": "2026-12-08T05:00:00+00:00",
-      "publication_date": "2026-12-08",
-      "publication_precision": "date",
-      "fetched_at": "2026-12-10T06:44:33.665342+00:00",
-      "category": null,
-      "status": "unverified",
-      "requires_document_hunter_check": true
-    },
-    {
-      "url": "https://www.federalregister.gov/documents/2026/12/08/2026-24827/oranges-and-grapefruit-grown-in-lower-rio-grande-valley-in-texas-increased-assessment-rate",
-      "source": "Federal Register",
-      "title": "Oranges and Grapefruit Grown in Lower Rio Grande Valley in Texas; Increased Assessment Rate",
-      "published_at": "2026-12-08T05:00:00+00:00",
-      "publication_date": "2026-12-08",
-      "publication_precision": "date",
-      "fetched_at": "2026-12-10T06:44:33.665342+00:00",
-      "category": null,
-      "status": "unverified",
-      "requires_document_hunter_check": true
-    },
-    {
-      "url": "https://www.federalregister.gov/documents/2026/12/08/2026-24824/special-local-regulations-northern-california-and-lake-tahoe-area-annual-fireworks-events-sausalito",
-      "source": "Federal Register",
-      "title": "Special Local Regulations Northern California and Lake Tahoe Area Annual Fireworks Events; Sausalito Lighted Boat Parade Fireworks, Sausalito, CA",
-      "published_at": "2026-12-08T05:00:00+00:00",
-      "publication_date": "2026-12-08",
-      "publication_precision": "date",
-      "fetched_at": "2026-12-10T06:44:33.665342+00:00",
-      "category": null,
-      "status": "unverified",
-      "requires_document_hunter_check": true
-    },
-    {
-      "url": "https://www.bea.gov/news/2026/us-international-trade-goods-and-services-october-2026",
-      "source": "BEA official release index",
-      "title": "U.S. International Trade in Goods and Services, October 2026",
-      "published_at": "2026-12-08T05:00:00+00:00",
-      "publication_precision": "date",
-      "fetched_at": "2026-12-10T23:57:10.205954+00:00",
-      "category": "経済・金融・生活",
-      "status": "unverified"
     }
   ]
 }
