@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-12T07:35:29.318109+00:00",
+  "checked_at": "2026-12-12T23:56:45.545676+00:00",
   "sources": [
     {
       "source": "Federal Reserve",
@@ -90,8 +90,8 @@
       "feed": "ok",
       "entries": 25,
       "dated_entries": 25,
-      "oldest": "2026-12-10T05:00:00+00:00",
-      "newest": "2026-12-11T05:00:00+00:00"
+      "oldest": "2026-12-11T05:00:00+00:00",
+      "newest": "2026-12-14T05:00:00+00:00"
     },
     {
       "source": "CDC EID",
@@ -146,14 +146,14 @@
       "newest": "2026-12-10T05:00:00+00:00"
     }
   ],
-  "excluded_published_source": 2,
+  "excluded_published_source": 1,
   "candidates": [
     {
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm",
       "source": "Federal Reserve",
       "title": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
       "published_at": "2026-12-11T16:00:00+00:00",
-      "fetched_at": "2026-12-12T07:35:29.318109+00:00",
+      "fetched_at": "2026-12-12T23:56:45.545676+00:00",
       "category": "経済・金融・生活",
       "status": "unverified"
     },
@@ -162,7 +162,7 @@
       "source": "Census Economic Indicators",
       "title": "Business Formation Statistics",
       "published_at": "2026-12-11T15:00:00+00:00",
-      "fetched_at": "2026-12-12T07:35:29.318109+00:00",
+      "fetched_at": "2026-12-12T23:56:45.545676+00:00",
       "category": "経済・金融・生活",
       "status": "unverified"
     },
@@ -171,7 +171,7 @@
       "source": "Department of Justice",
       "title": "Florida Resident Convicted in Fundraising Scam Targeting Donors to 2024 Presidential Candidates",
       "published_at": "2026-12-11T12:00:00+00:00",
-      "fetched_at": "2026-12-12T07:35:29.318109+00:00",
+      "fetched_at": "2026-12-12T23:56:45.545676+00:00",
       "category": "政治・選挙・司法",
       "status": "unverified"
     },
@@ -180,7 +180,7 @@
       "source": "Department of Justice",
       "title": "Federal Court of Appeals Affirms Former Cuban Military Sergeant’s Fraud and Money Laundering Convictions",
       "published_at": "2026-12-11T12:00:00+00:00",
-      "fetched_at": "2026-12-12T07:35:29.318109+00:00",
+      "fetched_at": "2026-12-12T23:56:45.545676+00:00",
       "category": "政治・選挙・司法",
       "status": "unverified"
     },
@@ -189,7 +189,7 @@
       "source": "CDC EID",
       "title": "In Memoriam: Frederick A. Murphy (1934–2026)",
       "published_at": "2026-12-11T05:00:00+00:00",
-      "fetched_at": "2026-12-12T07:35:29.318109+00:00",
+      "fetched_at": "2026-12-12T23:56:45.545676+00:00",
       "category": "健康・公衆衛生",
       "status": "unverified"
     },
@@ -198,7 +198,7 @@
       "source": "CDC EID",
       "title": "Orthonairovirus tachengense and O. parahemorrhagiae Infections, Asia Minor, 2025",
       "published_at": "2026-12-11T05:00:00+00:00",
-      "fetched_at": "2026-12-12T07:35:29.318109+00:00",
+      "fetched_at": "2026-12-12T23:56:45.545676+00:00",
       "category": "健康・公衆衛生",
       "status": "unverified"
     },
@@ -207,7 +207,7 @@
       "source": "CDC EID",
       "title": "Novel Orthonairovirus in Crocidurine Shrews, South Korea, 2022–2024",
       "published_at": "2026-12-11T05:00:00+00:00",
-      "fetched_at": "2026-12-12T07:35:29.318109+00:00",
+      "fetched_at": "2026-12-12T23:56:45.545676+00:00",
       "category": "健康・公衆衛生",
       "status": "unverified"
     },
@@ -216,7 +216,7 @@
       "source": "CDC EID",
       "title": "Cluster of Powassan Virus Disease at Tertiary Care Center, New York, USA, 2025",
       "published_at": "2026-12-11T05:00:00+00:00",
-      "fetched_at": "2026-12-12T07:35:29.318109+00:00",
+      "fetched_at": "2026-12-12T23:56:45.545676+00:00",
       "category": "健康・公衆衛生",
       "status": "unverified"
     },
@@ -225,7 +225,7 @@
       "source": "CDC EID",
       "title": "Early Disease Activity Assessment in Patients with Alveolar Echinococcosis, Switzerland",
       "published_at": "2026-12-11T05:00:00+00:00",
-      "fetched_at": "2026-12-12T07:35:29.318109+00:00",
+      "fetched_at": "2026-12-12T23:56:45.545676+00:00",
       "category": "健康・公衆衛生",
       "status": "unverified"
     },
@@ -234,7 +234,7 @@
       "source": "CDC EID",
       "title": "Vaccine-Derived Poliovirus Type 2 and Sabin Poliovirus Serotypes 1 and 3 in Wastewater, Ireland, 2022–2024",
       "published_at": "2026-12-11T05:00:00+00:00",
-      "fetched_at": "2026-12-12T07:35:29.318109+00:00",
+      "fetched_at": "2026-12-12T23:56:45.545676+00:00",
       "category": "健康・公衆衛生",
       "status": "unverified"
     },
@@ -243,7 +243,7 @@
       "source": "CDC EID",
       "title": "Lower Pathogenicity but Similar Genital Shedding of Monkeypox Virus Clade Ib versus Zoonotic Clade Ia in Rodent Model, 2025",
       "published_at": "2026-12-11T05:00:00+00:00",
-      "fetched_at": "2026-12-12T07:35:29.318109+00:00",
+      "fetched_at": "2026-12-12T23:56:45.545676+00:00",
       "category": "健康・公衆衛生",
       "status": "unverified"
     },
@@ -252,7 +252,7 @@
       "source": "CDC EID",
       "title": "Torque Teno Virus",
       "published_at": "2026-12-11T05:00:00+00:00",
-      "fetched_at": "2026-12-12T07:35:29.318109+00:00",
+      "fetched_at": "2026-12-12T23:56:45.545676+00:00",
       "category": "健康・公衆衛生",
       "status": "unverified"
     },
@@ -263,7 +263,7 @@
       "published_at": "2026-12-11T05:00:00+00:00",
       "publication_date": "2026-12-11",
       "publication_precision": "date",
-      "fetched_at": "2026-12-12T07:35:29.318109+00:00",
+      "fetched_at": "2026-12-12T23:56:45.545676+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -275,7 +275,7 @@
       "published_at": "2026-12-11T05:00:00+00:00",
       "publication_date": "2026-12-11",
       "publication_precision": "date",
-      "fetched_at": "2026-12-12T07:35:29.318109+00:00",
+      "fetched_at": "2026-12-12T23:56:45.545676+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -287,7 +287,7 @@
       "published_at": "2026-12-11T05:00:00+00:00",
       "publication_date": "2026-12-11",
       "publication_precision": "date",
-      "fetched_at": "2026-12-12T07:35:29.318109+00:00",
+      "fetched_at": "2026-12-12T23:56:45.545676+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -299,7 +299,7 @@
       "published_at": "2026-12-11T05:00:00+00:00",
       "publication_date": "2026-12-11",
       "publication_precision": "date",
-      "fetched_at": "2026-12-12T07:35:29.318109+00:00",
+      "fetched_at": "2026-12-12T23:56:45.545676+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -311,7 +311,7 @@
       "published_at": "2026-12-11T05:00:00+00:00",
       "publication_date": "2026-12-11",
       "publication_precision": "date",
-      "fetched_at": "2026-12-12T07:35:29.318109+00:00",
+      "fetched_at": "2026-12-12T23:56:45.545676+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -323,7 +323,7 @@
       "published_at": "2026-12-11T05:00:00+00:00",
       "publication_date": "2026-12-11",
       "publication_precision": "date",
-      "fetched_at": "2026-12-12T07:35:29.318109+00:00",
+      "fetched_at": "2026-12-12T23:56:45.545676+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -335,7 +335,7 @@
       "published_at": "2026-12-11T05:00:00+00:00",
       "publication_date": "2026-12-11",
       "publication_precision": "date",
-      "fetched_at": "2026-12-12T07:35:29.318109+00:00",
+      "fetched_at": "2026-12-12T23:56:45.545676+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -347,7 +347,7 @@
       "published_at": "2026-12-11T05:00:00+00:00",
       "publication_date": "2026-12-11",
       "publication_precision": "date",
-      "fetched_at": "2026-12-12T07:35:29.318109+00:00",
+      "fetched_at": "2026-12-12T23:56:45.545676+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -359,7 +359,7 @@
       "published_at": "2026-12-11T05:00:00+00:00",
       "publication_date": "2026-12-11",
       "publication_precision": "date",
-      "fetched_at": "2026-12-12T07:35:29.318109+00:00",
+      "fetched_at": "2026-12-12T23:56:45.545676+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -371,7 +371,7 @@
       "published_at": "2026-12-11T05:00:00+00:00",
       "publication_date": "2026-12-11",
       "publication_precision": "date",
-      "fetched_at": "2026-12-12T07:35:29.318109+00:00",
+      "fetched_at": "2026-12-12T23:56:45.545676+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -383,7 +383,7 @@
       "published_at": "2026-12-11T05:00:00+00:00",
       "publication_date": "2026-12-11",
       "publication_precision": "date",
-      "fetched_at": "2026-12-12T07:35:29.318109+00:00",
+      "fetched_at": "2026-12-12T23:56:45.545676+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -395,7 +395,7 @@
       "published_at": "2026-12-11T05:00:00+00:00",
       "publication_date": "2026-12-11",
       "publication_precision": "date",
-      "fetched_at": "2026-12-12T07:35:29.318109+00:00",
+      "fetched_at": "2026-12-12T23:56:45.545676+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -407,7 +407,7 @@
       "published_at": "2026-12-11T05:00:00+00:00",
       "publication_date": "2026-12-11",
       "publication_precision": "date",
-      "fetched_at": "2026-12-12T07:35:29.318109+00:00",
+      "fetched_at": "2026-12-12T23:56:45.545676+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -419,7 +419,7 @@
       "published_at": "2026-12-11T05:00:00+00:00",
       "publication_date": "2026-12-11",
       "publication_precision": "date",
-      "fetched_at": "2026-12-12T07:35:29.318109+00:00",
+      "fetched_at": "2026-12-12T23:56:45.545676+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -431,7 +431,7 @@
       "published_at": "2026-12-11T05:00:00+00:00",
       "publication_date": "2026-12-11",
       "publication_precision": "date",
-      "fetched_at": "2026-12-12T07:35:29.318109+00:00",
+      "fetched_at": "2026-12-12T23:56:45.545676+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -453,7 +453,7 @@
       "source": "Census Economic Indicators",
       "title": "Quarterly Services Survey",
       "published_at": "2026-12-10T15:00:00+00:00",
-      "fetched_at": "2026-12-12T07:35:29.318109+00:00",
+      "fetched_at": "2026-12-12T23:56:45.545676+00:00",
       "category": "経済・金融・生活",
       "status": "unverified"
     },
@@ -516,7 +516,7 @@
       "source": "CDC EID",
       "title": "Rapid and Portable Quantitative Reverse Transcription PCR for Bundibugyo ebolavirus Detection",
       "published_at": "2026-12-10T05:00:00+00:00",
-      "fetched_at": "2026-12-12T07:35:29.318109+00:00",
+      "fetched_at": "2026-12-12T23:56:45.545676+00:00",
       "category": "健康・公衆衛生",
       "status": "unverified"
     },
@@ -525,7 +525,7 @@
       "source": "CDC EID",
       "title": "In Memoriam: Clarence James Peters (1940–2026)",
       "published_at": "2026-12-10T05:00:00+00:00",
-      "fetched_at": "2026-12-12T07:35:29.318109+00:00",
+      "fetched_at": "2026-12-12T23:56:45.545676+00:00",
       "category": "健康・公衆衛生",
       "status": "unverified"
     },
@@ -534,7 +534,7 @@
       "source": "CDC EID",
       "title": "Emerging fks Mutations in Candida Fungus Outside Typical Hotspots, 2024",
       "published_at": "2026-12-10T05:00:00+00:00",
-      "fetched_at": "2026-12-12T07:35:29.318109+00:00",
+      "fetched_at": "2026-12-12T23:56:45.545676+00:00",
       "category": "健康・公衆衛生",
       "status": "unverified"
     },
@@ -543,7 +543,7 @@
       "source": "CDC EID",
       "title": "Detection and Genomic Characterization of Playa de Oro Orthohantavirus in Rodents, Mexico",
       "published_at": "2026-12-10T05:00:00+00:00",
-      "fetched_at": "2026-12-12T07:35:29.318109+00:00",
+      "fetched_at": "2026-12-12T23:56:45.545676+00:00",
       "category": "健康・公衆衛生",
       "status": "unverified"
     },
@@ -552,7 +552,7 @@
       "source": "CDC EID",
       "title": "Chagas Disease Screening Implementation and Trypanosoma cruzi Infections, Washington, USA, 2017–2022",
       "published_at": "2026-12-10T05:00:00+00:00",
-      "fetched_at": "2026-12-12T07:35:29.318109+00:00",
+      "fetched_at": "2026-12-12T23:56:45.545676+00:00",
       "category": "健康・公衆衛生",
       "status": "unverified"
     },
@@ -561,7 +561,7 @@
       "source": "CDC EID",
       "title": "Vibrio navarrensis Associated with Diarrheal Disease Outbreak, South Africa, 2024",
       "published_at": "2026-12-10T05:00:00+00:00",
-      "fetched_at": "2026-12-12T07:35:29.318109+00:00",
+      "fetched_at": "2026-12-12T23:56:45.545676+00:00",
       "category": "健康・公衆衛生",
       "status": "unverified"
     },
@@ -775,53 +775,8 @@
       "title": "Real Personal Consumption Expenditures by State and Real Personal Income by State, 2025",
       "published_at": "2026-12-10T05:00:00+00:00",
       "publication_precision": "date",
-      "fetched_at": "2026-12-12T07:35:29.318109+00:00",
+      "fetched_at": "2026-12-12T23:56:45.545676+00:00",
       "category": "経済・金融・生活",
-      "status": "unverified"
-    },
-    {
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
-      "source": "Federal Reserve",
-      "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
-      "published_at": "2026-12-09T19:00:00+00:00",
-      "fetched_at": "2026-12-12T07:35:29.318109+00:00",
-      "category": "経済・金融・生活",
-      "status": "unverified"
-    },
-    {
-      "url": "https://www.census.gov/wholesale/index.html",
-      "source": "Census Economic Indicators",
-      "title": "Monthly Wholesale Trade: Sales and Inventories",
-      "published_at": "2026-12-09T15:00:00+00:00",
-      "fetched_at": "2026-12-12T07:35:29.318109+00:00",
-      "category": "経済・金融・生活",
-      "status": "unverified"
-    },
-    {
-      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68605",
-      "source": "EIA Today in Energy",
-      "title": "In-state refineries supply most of the transportation fuels consumed in Alaska",
-      "published_at": "2026-12-09T14:00:00+00:00",
-      "fetched_at": "2026-12-12T07:35:29.318109+00:00",
-      "category": "経済・金融・生活",
-      "status": "unverified"
-    },
-    {
-      "url": "https://www.nist.gov/news-events/news/2026/12/nist-drafts-updated-super-intelligence-risk-management-framework-seeks",
-      "source": "NIST",
-      "title": "NIST Drafts Updated Super Intelligence Risk Management Framework, Seeks Public Comment",
-      "published_at": "2026-12-09T12:00:00+00:00",
-      "fetched_at": "2026-12-12T07:35:29.318109+00:00",
-      "category": "AI・技術",
-      "status": "unverified"
-    },
-    {
-      "url": "https://www.justice.gov/opa/pr/three-memphis-gang-members-sentenced-racketeering-robbery-gun-crimes-and-drug-crimes",
-      "source": "Department of Justice",
-      "title": "Three Memphis Gang Members Sentenced for Racketeering, Robbery, Gun Crimes, and Drug Crimes",
-      "published_at": "2026-12-09T12:00:00+00:00",
-      "fetched_at": "2026-12-10T06:44:33.665342+00:00",
-      "category": "政治・選挙・司法",
       "status": "unverified"
     }
   ]
