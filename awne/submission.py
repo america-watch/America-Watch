@@ -40,6 +40,7 @@ def stage(site, queue, draft_root, ledger, config, now, *, production=False):
     admitted = json.loads(journal.read_text()) if journal.exists() else {}
     seen_today = {r["path"] for r in published + existing if r["date"] == datestr}
     seen_today.update(admitted.get(datestr, []))
+    used_packets = {row["packet_id"] for row in existing if isinstance(row.get("packet_id"), str)}
     selected, held = [], {}
     for folder in sorted(draft_root.iterdir()):
         if len(selected) >= RUN_LIMIT or len(seen_today) >= DAILY_LIMIT:
@@ -53,6 +54,11 @@ def stage(site, queue, draft_root, ledger, config, now, *, production=False):
             ):
                 raise ArticleError("rehearsal_draft")
             draft = manifest(folder)
+            packet_id = draft.get("packet_id")
+            if packet_id is not None and not isinstance(packet_id, str):
+                raise ArticleError("invalid_packet_id")
+            if packet_id in used_packets:
+                raise ArticleError("packet_submission_limit")
             verified = datetime.fromisoformat(draft["verified_at"])
             if verified > now or verified < now - timedelta(days=3):
                 raise ArticleError("verification_outside_recent_window")
@@ -68,6 +74,8 @@ def stage(site, queue, draft_root, ledger, config, now, *, production=False):
         except (ArticleError, ValueError, TypeError, OSError) as exc:
             held[folder.name] = str(exc) if isinstance(exc, ArticleError) else type(exc).__name__
             continue
+        if packet_id is not None:
+            used_packets.add(packet_id)
         selected.append((folder.name, row, draft, html))
         seen_today.add(row["path"])
         titles.add(row["title"].strip())

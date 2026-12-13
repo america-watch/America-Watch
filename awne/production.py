@@ -83,7 +83,17 @@ def build_editor_packet(root, workspace, snapshot):
         })
 
 
-def receive_drafts(root, workspace):
+def recent_packets(root, folder):
+    checkout_ref(root, folder, CANDIDATE_REF)
+    path = "editorial_packet.json"
+    packets = {}
+    for revision in git(folder, "log", "-8", "--format=%H", "--", path).splitlines():
+        packet = json.loads(git(folder, "show", f"{revision}:{path}"))
+        packets[packet["packet_id"]] = packet
+    return packets
+
+
+def receive_drafts(root, workspace, *, editor_packet=False):
     if not remote_ref(root, EDITOR_REF):
         print("HOLD: production editor inbox is missing")
         return
@@ -100,8 +110,11 @@ def receive_drafts(root, workspace):
     # The queue entries use the article's directory as the transfer slug.
     processed.update(path.parent.name for path in (queue / "queue").glob("*/article.json")
                      if path.is_file() and not path.is_symlink())
-    unpacked_holds = unpack(editor / "editorial", drafts, processed=processed)
-    admitted, held = stage(root, queue, drafts, records, config, datetime.now(timezone.utc), production=True)
+    now = datetime.now(timezone.utc)
+    packets = recent_packets(root, workspace / "packets") if editor_packet else None
+    unpacked_holds = unpack(editor / "editorial", drafts, processed=processed,
+                            packets=packets, config=config, now=now)
+    admitted, held = stage(root, queue, drafts, records, config, now, production=True)
     print(json.dumps({"staged": admitted, "held": unpacked_holds | held}, ensure_ascii=False))
     if admitted:
         push_staged(queue, config["queue_ref"])
@@ -121,7 +134,7 @@ def main():
         if mode == "collect":
             collect_and_save(root, Path(folder), editor_packet=flags.get("editor_packet_enabled") is True)
         else:
-            receive_drafts(root, Path(folder))
+            receive_drafts(root, Path(folder), editor_packet=flags.get("editor_packet_enabled") is True)
 
 
 if __name__ == "__main__":

@@ -3,6 +3,7 @@ from datetime import datetime, timedelta
 from hashlib import sha256
 import json
 import unicodedata
+from urllib.parse import urlsplit
 
 from awne.collector import MAX_AGE, published_sources, source_identity
 from awpe.articles import JST
@@ -19,8 +20,6 @@ def normalized_title(value):
 
 
 def excluded(source, url):
-    from urllib.parse import urlsplit
-
     host = urlsplit(url).hostname or ""
     return normalized_title(source) in EXCLUDED or any(
         host == domain or host.endswith("." + domain) for domain in EXCLUDED_DOMAINS
@@ -64,7 +63,7 @@ def build(site, snapshot, inbox, queue, ledger, now):
         if "article" in item:
             received.append(item["article"])
         elif "candidate_id" in item:
-            received.append(item)
+            received.append(dict(item, date=path.stem[:10], path=f"news/{path.stem}.html"))
     delivered = [dict(record["row"], story_id=record["story"])
                  for record in ledger["articles"].values()]
     rows = published + queued + received + delivered
