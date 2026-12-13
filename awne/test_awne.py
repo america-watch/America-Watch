@@ -321,3 +321,50 @@ class ProductionTest(unittest.TestCase):
             f"queue/{day}-source-first/article.html",
             f"queue/{day}-source-first/article.json",
         ])
+
+        # Exercise the real verifier and publishing code with an isolated Git remote,
+        # simulated Pages responses and a Buffer test double.
+        from unittest.mock import MagicMock
+        from awpe.articles import verify_public
+        from awpe.engine import checkout_ref
+
+        checkout_ref(site, helper.queue, queue_ref)
+        helper.now = int(now.timestamp())
+        helper.public.side_effect = verify_public
+        path = f"news/{day}-source-first.html"
+        ready = False
+        verified_paths = []
+
+        def pages_response(request, timeout):
+            requested_path = request.full_url.removeprefix(CONFIG["base_url"])
+            response = MagicMock()
+            response.status = 200
+            response.geturl.return_value = request.full_url
+            response.read.return_value = (
+                b"stale Pages response" if requested_path == path and not ready
+                else (site / requested_path).read_bytes()
+            )
+            if ready:
+                verified_paths.append(requested_path)
+            response.__enter__.return_value = response
+            return response
+
+        def send(text):
+            self.assertEqual(verified_paths[-2:], ["articles.json", path])
+            self.assertIn(CONFIG["base_url"] + path, text)
+            git(site, "fetch", "origin", CONFIG["ledger_ref"])
+            ledger = json.loads(git(site, "show", "FETCH_HEAD:ledger.json"))
+            self.assertEqual(ledger["articles"][path]["status"], "in_flight")
+            return {"id": "simulated-buffer-id", "status": "sent"}
+
+        helper.engine.buffer.send.side_effect = send
+        with patch("awpe.articles.urlopen", side_effect=pages_response):
+            helper.engine.run()
+            helper.engine.buffer.send.assert_not_called()
+            self.assertEqual(helper.ledger.data["articles"][path]["status"], "published")
+            ready = True
+            helper.now += 1800
+            helper.engine.run()
+            helper.engine.run()
+        helper.engine.buffer.send.assert_called_once()
+        self.assertEqual(helper.ledger.data["articles"][path]["status"], "sent")
