@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-13T05:13:32.307330+00:00",
+  "checked_at": "2026-12-13T13:07:08.259092+00:00",
   "sources": [
     {
       "source": "Federal Reserve",
@@ -39,8 +39,8 @@
       "mode": "collect",
       "feed_url": "https://www.justice.gov/news/rss",
       "feed": "ok",
-      "entries": 2,
-      "dated_entries": 2,
+      "entries": 3,
+      "dated_entries": 3,
       "oldest": "2026-12-11T12:00:00+00:00",
       "newest": "2026-12-11T12:00:00+00:00"
     },
@@ -146,24 +146,24 @@
       "newest": "2026-12-10T05:00:00+00:00"
     }
   ],
-  "excluded_published_source": 2,
+  "excluded_published_source": 3,
   "candidates": [
-    {
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm",
-      "source": "Federal Reserve",
-      "title": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
-      "published_at": "2026-12-11T16:00:00+00:00",
-      "fetched_at": "2026-12-13T05:13:32.307330+00:00",
-      "category": "経済・金融・生活",
-      "status": "unverified"
-    },
     {
       "url": "https://www.census.gov/econ/bfs/",
       "source": "Census Economic Indicators",
       "title": "Business Formation Statistics",
       "published_at": "2026-12-11T15:00:00+00:00",
-      "fetched_at": "2026-12-13T05:13:32.307330+00:00",
+      "fetched_at": "2026-12-13T13:07:08.259092+00:00",
       "category": "経済・金融・生活",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.justice.gov/opa/pr/sex-traffickers-massachusetts-and-south-carolina-sentenced-over-decade-prison",
+      "source": "Department of Justice",
+      "title": "Sex Traffickers in Massachusetts and South Carolina Sentenced to Over a Decade in Prison",
+      "published_at": "2026-12-11T12:00:00+00:00",
+      "fetched_at": "2026-12-13T13:07:08.259092+00:00",
+      "category": "政治・選挙・司法",
       "status": "unverified"
     },
     {
@@ -171,7 +171,7 @@
       "source": "Department of Justice",
       "title": "Federal Court of Appeals Affirms Former Cuban Military Sergeant’s Fraud and Money Laundering Convictions",
       "published_at": "2026-12-11T12:00:00+00:00",
-      "fetched_at": "2026-12-13T05:13:32.307330+00:00",
+      "fetched_at": "2026-12-13T13:07:08.259092+00:00",
       "category": "政治・選挙・司法",
       "status": "unverified"
     },
@@ -180,7 +180,7 @@
       "source": "CDC EID",
       "title": "In Memoriam: Frederick A. Murphy (1934–2026)",
       "published_at": "2026-12-11T05:00:00+00:00",
-      "fetched_at": "2026-12-13T05:13:32.307330+00:00",
+      "fetched_at": "2026-12-13T13:07:08.259092+00:00",
       "category": "健康・公衆衛生",
       "status": "unverified"
     },
@@ -189,7 +189,7 @@
       "source": "CDC EID",
       "title": "Orthonairovirus tachengense and O. parahemorrhagiae Infections, Asia Minor, 2025",
       "published_at": "2026-12-11T05:00:00+00:00",
-      "fetched_at": "2026-12-13T05:13:32.307330+00:00",
+      "fetched_at": "2026-12-13T13:07:08.259092+00:00",
       "category": "健康・公衆衛生",
       "status": "unverified"
     },
@@ -198,7 +198,7 @@
       "source": "CDC EID",
       "title": "Novel Orthonairovirus in Crocidurine Shrews, South Korea, 2022–2024",
       "published_at": "2026-12-11T05:00:00+00:00",
-      "fetched_at": "2026-12-13T05:13:32.307330+00:00",
+      "fetched_at": "2026-12-13T13:07:08.259092+00:00",
       "category": "健康・公衆衛生",
       "status": "unverified"
     },
@@ -207,7 +207,7 @@
       "source": "CDC EID",
       "title": "Cluster of Powassan Virus Disease at Tertiary Care Center, New York, USA, 2025",
       "published_at": "2026-12-11T05:00:00+00:00",
-      "fetched_at": "2026-12-13T05:13:32.307330+00:00",
+      "fetched_at": "2026-12-13T13:07:08.259092+00:00",
       "category": "健康・公衆衛生",
       "status": "unverified"
     },
@@ -216,7 +216,7 @@
       "source": "CDC EID",
       "title": "Early Disease Activity Assessment in Patients with Alveolar Echinococcosis, Switzerland",
       "published_at": "2026-12-11T05:00:00+00:00",
-      "fetched_at": "2026-12-13T05:13:32.307330+00:00",
+      "fetched_at": "2026-12-13T13:07:08.259092+00:00",
       "category": "健康・公衆衛生",
       "status": "unverified"
     },
@@ -225,7 +225,7 @@
       "source": "CDC EID",
       "title": "Vaccine-Derived Poliovirus Type 2 and Sabin Poliovirus Serotypes 1 and 3 in Wastewater, Ireland, 2022–2024",
       "published_at": "2026-12-11T05:00:00+00:00",
-      "fetched_at": "2026-12-13T05:13:32.307330+00:00",
+      "fetched_at": "2026-12-13T13:07:08.259092+00:00",
       "category": "健康・公衆衛生",
       "status": "unverified"
     },
@@ -234,7 +234,7 @@
       "source": "CDC EID",
       "title": "Lower Pathogenicity but Similar Genital Shedding of Monkeypox Virus Clade Ib versus Zoonotic Clade Ia in Rodent Model, 2025",
       "published_at": "2026-12-11T05:00:00+00:00",
-      "fetched_at": "2026-12-13T05:13:32.307330+00:00",
+      "fetched_at": "2026-12-13T13:07:08.259092+00:00",
       "category": "健康・公衆衛生",
       "status": "unverified"
     },
@@ -243,7 +243,7 @@
       "source": "CDC EID",
       "title": "Torque Teno Virus",
       "published_at": "2026-12-11T05:00:00+00:00",
-      "fetched_at": "2026-12-13T05:13:32.307330+00:00",
+      "fetched_at": "2026-12-13T13:07:08.259092+00:00",
       "category": "健康・公衆衛生",
       "status": "unverified"
     },
@@ -254,7 +254,7 @@
       "published_at": "2026-12-11T05:00:00+00:00",
       "publication_date": "2026-12-11",
       "publication_precision": "date",
-      "fetched_at": "2026-12-13T05:13:32.307330+00:00",
+      "fetched_at": "2026-12-13T13:07:08.259092+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -266,7 +266,7 @@
       "published_at": "2026-12-11T05:00:00+00:00",
       "publication_date": "2026-12-11",
       "publication_precision": "date",
-      "fetched_at": "2026-12-13T05:13:32.307330+00:00",
+      "fetched_at": "2026-12-13T13:07:08.259092+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -278,7 +278,7 @@
       "published_at": "2026-12-11T05:00:00+00:00",
       "publication_date": "2026-12-11",
       "publication_precision": "date",
-      "fetched_at": "2026-12-13T05:13:32.307330+00:00",
+      "fetched_at": "2026-12-13T13:07:08.259092+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -290,7 +290,7 @@
       "published_at": "2026-12-11T05:00:00+00:00",
       "publication_date": "2026-12-11",
       "publication_precision": "date",
-      "fetched_at": "2026-12-13T05:13:32.307330+00:00",
+      "fetched_at": "2026-12-13T13:07:08.259092+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -302,7 +302,7 @@
       "published_at": "2026-12-11T05:00:00+00:00",
       "publication_date": "2026-12-11",
       "publication_precision": "date",
-      "fetched_at": "2026-12-13T05:13:32.307330+00:00",
+      "fetched_at": "2026-12-13T13:07:08.259092+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -314,7 +314,7 @@
       "published_at": "2026-12-11T05:00:00+00:00",
       "publication_date": "2026-12-11",
       "publication_precision": "date",
-      "fetched_at": "2026-12-13T05:13:32.307330+00:00",
+      "fetched_at": "2026-12-13T13:07:08.259092+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -326,7 +326,7 @@
       "published_at": "2026-12-11T05:00:00+00:00",
       "publication_date": "2026-12-11",
       "publication_precision": "date",
-      "fetched_at": "2026-12-13T05:13:32.307330+00:00",
+      "fetched_at": "2026-12-13T13:07:08.259092+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -338,7 +338,7 @@
       "published_at": "2026-12-11T05:00:00+00:00",
       "publication_date": "2026-12-11",
       "publication_precision": "date",
-      "fetched_at": "2026-12-13T05:13:32.307330+00:00",
+      "fetched_at": "2026-12-13T13:07:08.259092+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -350,7 +350,7 @@
       "published_at": "2026-12-11T05:00:00+00:00",
       "publication_date": "2026-12-11",
       "publication_precision": "date",
-      "fetched_at": "2026-12-13T05:13:32.307330+00:00",
+      "fetched_at": "2026-12-13T13:07:08.259092+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -362,7 +362,7 @@
       "published_at": "2026-12-11T05:00:00+00:00",
       "publication_date": "2026-12-11",
       "publication_precision": "date",
-      "fetched_at": "2026-12-13T05:13:32.307330+00:00",
+      "fetched_at": "2026-12-13T13:07:08.259092+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -374,7 +374,7 @@
       "published_at": "2026-12-11T05:00:00+00:00",
       "publication_date": "2026-12-11",
       "publication_precision": "date",
-      "fetched_at": "2026-12-13T05:13:32.307330+00:00",
+      "fetched_at": "2026-12-13T13:07:08.259092+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -386,7 +386,7 @@
       "published_at": "2026-12-11T05:00:00+00:00",
       "publication_date": "2026-12-11",
       "publication_precision": "date",
-      "fetched_at": "2026-12-13T05:13:32.307330+00:00",
+      "fetched_at": "2026-12-13T13:07:08.259092+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -398,7 +398,7 @@
       "published_at": "2026-12-11T05:00:00+00:00",
       "publication_date": "2026-12-11",
       "publication_precision": "date",
-      "fetched_at": "2026-12-13T05:13:32.307330+00:00",
+      "fetched_at": "2026-12-13T13:07:08.259092+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -410,7 +410,7 @@
       "published_at": "2026-12-11T05:00:00+00:00",
       "publication_date": "2026-12-11",
       "publication_precision": "date",
-      "fetched_at": "2026-12-13T05:13:32.307330+00:00",
+      "fetched_at": "2026-12-13T13:07:08.259092+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -422,7 +422,7 @@
       "published_at": "2026-12-11T05:00:00+00:00",
       "publication_date": "2026-12-11",
       "publication_precision": "date",
-      "fetched_at": "2026-12-13T05:13:32.307330+00:00",
+      "fetched_at": "2026-12-13T13:07:08.259092+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -444,62 +444,8 @@
       "source": "Census Economic Indicators",
       "title": "Quarterly Services Survey",
       "published_at": "2026-12-10T15:00:00+00:00",
-      "fetched_at": "2026-12-13T05:13:32.307330+00:00",
+      "fetched_at": "2026-12-13T13:07:08.259092+00:00",
       "category": "経済・金融・生活",
-      "status": "unverified"
-    },
-    {
-      "url": "https://www.justice.gov/opa/pr/owner-medical-staffing-company-sentenced-6-months-prison-facilitating-11m-health-care-fraud",
-      "source": "Department of Justice",
-      "title": "Owner of Medical Staffing Company Sentenced to 6 Months in Prison for Facilitating an $11M Health Care Fraud Scheme",
-      "published_at": "2026-12-10T12:00:00+00:00",
-      "fetched_at": "2026-12-11T14:51:00.962858+00:00",
-      "category": "政治・選挙・司法",
-      "status": "unverified"
-    },
-    {
-      "url": "https://www.justice.gov/opa/pr/justice-departments-health-care-fraud-section-and-sdny-announce-health-care-fraud-task-force",
-      "source": "Department of Justice",
-      "title": "Justice Department’s Health Care Fraud Section and SDNY Announce Health Care Fraud Task Force",
-      "published_at": "2026-12-10T12:00:00+00:00",
-      "fetched_at": "2026-12-10T23:57:10.205954+00:00",
-      "category": "政治・選挙・司法",
-      "status": "unverified"
-    },
-    {
-      "url": "https://www.justice.gov/opa/pr/justice-department-announces-resolution-investigation-houston-based-kodiak-gas-services",
-      "source": "Department of Justice",
-      "title": "Justice Department Announces Resolution of Investigation into Houston-Based Kodiak Gas Services Following Voluntary Self-Disclosure of Payments to Designated Terrorist Cartel and Local Officials",
-      "published_at": "2026-12-10T12:00:00+00:00",
-      "fetched_at": "2026-12-11T14:51:00.962858+00:00",
-      "category": "政治・選挙・司法",
-      "status": "unverified"
-    },
-    {
-      "url": "https://www.justice.gov/opa/pr/former-us-army-soldier-sentenced-espionage-act-conspiracy-obtain-and-transmit-national",
-      "source": "Department of Justice",
-      "title": "Former U.S. Army Soldier Sentenced For Espionage Act Conspiracy to Obtain and Transmit National Defense Information to the People’s Republic of China",
-      "published_at": "2026-12-10T12:00:00+00:00",
-      "fetched_at": "2026-12-11T14:51:00.962858+00:00",
-      "category": "政治・選挙・司法",
-      "status": "unverified"
-    },
-    {
-      "url": "https://www.justice.gov/opa/pr/california-political-consultant-and-former-public-official-sentenced-conspiracy-commit-fraud",
-      "source": "Department of Justice",
-      "title": "California Political Consultant and Former Public Official Sentenced for Conspiracy to Commit Fraud, Filing a False Tax Return, and Making False Statements",
-      "published_at": "2026-12-10T12:00:00+00:00",
-      "fetched_at": "2026-12-11T14:51:00.962858+00:00",
-      "category": "政治・選挙・司法",
-      "status": "unverified"
-    },
-    {
-      "url": "https://www.justice.gov/opa/pr/california-owner-drug-addiction-treatment-facilities-sentenced-2-years-prison-paying-and",
-      "source": "Department of Justice",
-      "title": "California Owner of Drug Addiction Treatment Facilities Sentenced to 2 Years in Prison for Paying and Receiving Over $2M in Illegal Kickbacks for Patient Referrals",
-      "published_at": "2026-12-10T12:00:00+00:00",
-      "fetched_at": "2026-12-10T23:57:10.205954+00:00",
-      "category": "政治・選挙・司法",
       "status": "unverified"
     }
   ]
