@@ -471,17 +471,17 @@
   },
   "policies": {
     "15m": {
-      "remaining": 148,
-      "until": 1797168198,
+      "remaining": 147,
+      "until": 1797168197,
       "30_day": false
     },
     "24h": {
-      "remaining": 590,
-      "until": 1797223579,
+      "remaining": 589,
+      "until": 1797223578,
       "30_day": false
     },
     "30d": {
-      "remaining": 2621,
+      "remaining": 2620,
       "until": 1798619716,
       "30_day": true
     }
