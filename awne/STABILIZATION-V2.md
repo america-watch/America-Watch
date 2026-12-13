@@ -72,3 +72,5 @@ AWNEは設定上毎時07分に収集・復旧し、保存通知でも受付す�
 ### 要求イベントの隔離実測
 
 隔離ブランチ `awne/packet-request-rehearsal` への要求ファイル保存（コミット `9937676`）で、[読み取り専用Actions](https://github.com/america-watch/America-Watch/actions/runs/49054831224) がpush起動した。起動記録から完了まで7秒。GitHub Actions内で実際に候補を再収集し、33件から本番の参照データと照合して適格候補8件、有効期限2時間、HOLDなしのパケットを作成した。生成先はランナー内のみ。編集タスクからの要求送信とパケットの読み戻し、本番側の重複要求抑制は別途検証する。
+
+要求ID付きの再試験では、[Actions実行 49054957345](https://github.com/america-watch/America-Watch/actions/runs/49054957345) が生成パケットを成果物に保存した。CLIの成果物取得は転送先HTTP 403。GitHubコネクタ経由でZIPを取得し、要求ID一致と編集可のパケットを確認した。定期編集タスク内からの要求送信・ZIP読み戻しは未検証。
