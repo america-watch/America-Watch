@@ -74,3 +74,11 @@ AWNEは設定上毎時07分に収集・復旧し、保存通知でも受付す�
 隔離ブランチ `awne/packet-request-rehearsal` への要求ファイル保存（コミット `9937676`）で、[読み取り専用Actions](https://github.com/america-watch/America-Watch/actions/runs/49054831224) がpush起動した。起動記録から完了まで7秒。GitHub Actions内で実際に候補を再収集し、33件から本番の参照データと照合して適格候補8件、有効期限2時間、HOLDなしのパケットを作成した。生成先はランナー内のみ。編集タスクからの要求送信とパケットの読み戻し、本番側の重複要求抑制は別途検証する。
 
 要求ID付きの再試験では、[Actions実行 49054957345](https://github.com/america-watch/America-Watch/actions/runs/49054957345) が生成パケットを成果物に保存した。CLIの成果物取得は転送先HTTP 403。GitHubコネクタ経由でZIPを取得し、要求ID一致と編集可のパケットを確認した。定期編集タスク内からの要求送信・ZIP読み戻しは未検証。
+
+### 定期実行環境の実測と本番用の受信案
+
+定期実行環境から要求 `scheduled-roundtrip-01` を送信し、[push起動](https://github.com/america-watch/America-Watch/actions/runs/49056247259)、ZIP取得、要求ID一致、編集可、候補8件を確認した。
+
+PRでは要求用ブランチ `awne/packet-requests` と通知テンプレートを追加候補とする。mainの受信ジョブは対象通知だけを受け付け、要求ブランチの先端SHAと変更パスを照合する。コードはmainから実行し、通常収集と同じ排他グループを使う。要求IDの処理済みコミットがあれば同じSHAを返し、再収集や再保存を省く。定期編集側は、そのSHAの `data/awne:editorial_packet.json` を読み、要求IDと期限を照合する。本番案の保存先は継続利用するため候補データブランチとし、隔離試験のZIPとは受け渡し方法が異なる。
+
+本番反映には、PRレビュー、通知テンプレートの配置、`AWNE_PACKET_REQUESTS_ENABLED` と軽量原稿受付の段階的な有効化、編集タスク変更の承認が必要。迅速な切り戻しは要求受付変数を無効化し、編集指示を復元する。ブランチ先端が別の要求で置き換わった場合は旧要求を保留するため、複数の編集タスクから同時に要求を送る運用は未検証。

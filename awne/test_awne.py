@@ -368,3 +368,37 @@ class ProductionTest(unittest.TestCase):
             helper.engine.run()
         helper.engine.buffer.send.assert_called_once()
         self.assertEqual(helper.ledger.data["articles"][path]["status"], "sent")
+
+    def test_packet_request_is_bound_to_head_and_deduplicated(self):
+        from awne.production import REQUEST_PATH, REQUEST_REF, read_packet_request
+
+        helper = fixtures.EngineTest()
+        helper.setUp()
+        self.addCleanup(helper.doCleanups)
+        site = helper.root
+        request = site / REQUEST_PATH
+        request.parent.mkdir()
+        request_id = "request-test-01"
+        write_json(request, {"purpose": "editorial-packet", "request_id": request_id})
+        git(site, "add", REQUEST_PATH)
+        git(site, "commit", "-m", "Request packet")
+        sha = git(site, "rev-parse", "HEAD")
+        git(site, "push", "origin", f"HEAD:{REQUEST_REF}")
+        self.assertEqual(read_packet_request(site, sha), request_id)
+        with self.assertRaisesRegex(ValueError, "request_commit_superseded"):
+            read_packet_request(site, "0" * 40)
+
+        def collect_stub(mode, path, root):
+            write_json(path, {"candidates": []})
+
+        with patch("awne.production.collect", side_effect=collect_stub) as collect_mock, patch(
+            "awne.production.build_editor_packet",
+            return_value={"packet_id": "test", "candidates": [], "hold_reason": "NO_CANDIDATE"},
+        ):
+            for _ in range(2):
+                with TemporaryDirectory() as work:
+                    collect_and_save(site, Path(work), editor_packet=True, request_id=request_id)
+            collect_mock.assert_called_once()
+        git(site, "fetch", "origin", CANDIDATE_REF)
+        packet = json.loads(git(site, "show", "FETCH_HEAD:editorial_packet.json"))
+        self.assertEqual(packet["request_id"], request_id)

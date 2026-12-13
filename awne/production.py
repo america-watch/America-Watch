@@ -1,6 +1,7 @@
 """AWNE production jobs, opt-in through the reviewed main-branch configuration."""
 from datetime import datetime, timedelta, timezone
 import json
+import re
 from pathlib import Path
 from tempfile import TemporaryDirectory
 import sys
@@ -14,6 +15,8 @@ from awne.submission import stage, push_staged
 
 PRODUCTION_FLAGS = {"collect": "collect_enabled", "intake": "intake_enabled"}
 CANDIDATE_REF = "refs/heads/data/awne"
+REQUEST_REF = "refs/heads/awne/packet-requests"
+REQUEST_PATH = "packet-requests/request.json"
 EDITOR_REF = "refs/heads/awne/editorial-inbox"
 
 
@@ -37,7 +40,7 @@ def unchanged_recent_snapshot(previous, current):
     return timedelta(0) <= age < timedelta(hours=3) and candidate_content(previous) == candidate_content(current)
 
 
-def collect_and_save(root, workspace, *, editor_packet=False):
+def collect_and_save(root, workspace, *, editor_packet=False, request_id=None):
     data = workspace / "data"
     if remote_ref(root, CANDIDATE_REF):
         checkout_ref(root, data, CANDIDATE_REF)
@@ -45,6 +48,17 @@ def collect_and_save(root, workspace, *, editor_packet=False):
         tree = git(root, "mktree", stdin="")
         commit = git(root, "commit-tree", tree, stdin="AWNE: initialize candidate store\n")
         git(root, "worktree", "add", "--detach", str(data), commit)
+    message = "AWNE: update editorial candidates"
+    if request_id:
+        message = f"AWNE: prepare editorial packet {request_id}"
+        matches = git(data, "log", "--format=%H %s", "--fixed-strings", f"--grep={message}",
+                      "--", "editorial_packet.json")
+        for line in matches.splitlines():
+            commit, subject = line.split(" ", 1)
+            if subject == message:
+                print(json.dumps({"request_id": request_id, "status": "already_processed",
+                                  "packet_commit": commit}))
+                return
     path = data / "candidates.json"
     previous = path.read_bytes() if path.is_file() else None
     collect("collect", path, root)
@@ -53,6 +67,8 @@ def collect_and_save(root, workspace, *, editor_packet=False):
     if editor_packet:
         packet_path = data / "editorial_packet.json"
         packet = build_editor_packet(root, workspace, path)
+        if request_id:
+            packet["request_id"] = request_id
         write_json(packet_path, packet)
         print(json.dumps({"packet": packet["packet_id"], "eligible": len(packet["candidates"]),
                           "hold_reason": packet["hold_reason"]}, ensure_ascii=False))
@@ -61,8 +77,10 @@ def collect_and_save(root, workspace, *, editor_packet=False):
     if not git(data, "status", "--porcelain"):
         print("AWNE: candidate snapshot unchanged; no Git update")
         return
-    git(data, "commit", "-m", "AWNE: update editorial candidates")
+    git(data, "commit", "-m", message)
     git(data, "push", "origin", f"HEAD:{CANDIDATE_REF}")
+    if request_id:
+        print(json.dumps({"request_id": request_id, "packet_commit": git(data, "rev-parse", "HEAD")}))
 
 
 def build_editor_packet(root, workspace, snapshot):
@@ -128,17 +146,37 @@ def receive_drafts(root, workspace, *, editor_packet=False):
         print(json.dumps({"admitted": admitted}, ensure_ascii=False))
 
 
+def read_packet_request(root, sha):
+    if not re.fullmatch(r"[a-f0-9]{40}", sha):
+        raise ValueError("invalid_request_commit")
+    git(root, "fetch", "--no-tags", "origin", REQUEST_REF)
+    if git(root, "rev-parse", "FETCH_HEAD") != sha:
+        raise ValueError("request_commit_superseded")
+    changed = git(root, "diff-tree", "--no-commit-id", "--name-only", "-r", sha).splitlines()
+    if changed != [REQUEST_PATH]:
+        raise ValueError("invalid_request_change")
+    request = json.loads(git(root, "show", f"{sha}:{REQUEST_PATH}"))
+    key = request.get("request_id", "")
+    if (set(request) != {"purpose", "request_id"} or request["purpose"] != "editorial-packet"
+            or not isinstance(key, str) or not re.fullmatch(r"[a-z0-9-]{12,64}", key)):
+        raise ValueError("invalid_packet_request")
+    return key
+
+
 def main():
-    mode, branch = sys.argv[1:]
+    mode, branch, *args = sys.argv[1:]
     root = Path.cwd()
     flags = json.loads((root / "awne/production.json").read_text(encoding="utf-8"))
-    if not enabled(mode, flags, branch):
+    if not enabled("collect" if mode == "packet-request" else mode, flags, branch):
         print(f"HOLD: AWNE {mode} is disabled")
         return
     git(root, "config", "user.name", "github-actions[bot]")
     git(root, "config", "user.email", "41898282+github-actions[bot]@users.noreply.github.com")
     with TemporaryDirectory(prefix="awne-production-") as folder:
-        if mode == "collect":
+        if mode == "packet-request":
+            request_id = read_packet_request(root, *args)
+            collect_and_save(root, Path(folder), editor_packet=True, request_id=request_id)
+        elif mode == "collect":
             collect_and_save(root, Path(folder), editor_packet=flags.get("editor_packet_enabled") is True)
         else:
             receive_drafts(root, Path(folder), editor_packet=flags.get("editor_packet_enabled") is True)

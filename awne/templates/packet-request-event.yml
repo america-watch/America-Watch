@@ -1,0 +1,12 @@
+name: AWNE packet request signal
+on:
+  push:
+    branches: [awne/packet-requests]
+    paths: ['packet-requests/request.json']
+permissions: {}
+jobs:
+  signal:
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - run: echo 'Editorial packet requested'
