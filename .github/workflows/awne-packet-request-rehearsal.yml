@@ -1,0 +1,38 @@
+name: AWNE packet request rehearsal
+on:
+  push:
+    branches: [awne/packet-request-rehearsal]
+    paths: ['packet-requests/probe.json']
+permissions:
+  contents: read
+jobs:
+  packet:
+    if: github.repository == 'america-watch/America-Watch' && github.ref == 'refs/heads/awne/packet-request-rehearsal'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - name: Generate and check an editorial packet without publishing
+        run: |
+          jq -e '. == {"purpose":"packet-request-rehearsal"}' packet-requests/probe.json
+          python - <<'PY'
+          from pathlib import Path
+          from tempfile import TemporaryDirectory
+          from awne.collector import collect
+          from awne.production import build_editor_packet
+          from awpe.engine import write_json
+
+          root = Path.cwd()
+          with TemporaryDirectory() as directory:
+              workspace = Path(directory)
+              snapshot = workspace / "candidates.json"
+              collect("collect", snapshot, root)
+              packet = build_editor_packet(root, workspace, snapshot)
+              write_json(Path.cwd() / "rehearsal-packet.json", packet)
+              print({key: packet[key] for key in ("packet_id", "generated_at", "expires_at", "hold_reason")})
+              print(f"Eligible candidates: {len(packet['candidates'])}")
+              if packet["hold_reason"] not in (None, "NO_CANDIDATE", "DAILY_LIMIT"):
+                  raise SystemExit("Packet preparation failed")
+          PY
