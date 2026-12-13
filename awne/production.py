@@ -5,9 +5,11 @@ from pathlib import Path
 from tempfile import TemporaryDirectory
 import sys
 
-from awpe.engine import checkout_ref, git, remote_ref
+from awpe.articles import JST
+from awpe.engine import checkout_ref, git, remote_ref, write_json
 from awne.collector import collect
 from awne.editorial import unpack
+from awne.packet import build, finalize, load
 from awne.submission import stage, push_staged
 
 PRODUCTION_FLAGS = {"collect": "collect_enabled", "intake": "intake_enabled"}
@@ -35,7 +37,7 @@ def unchanged_recent_snapshot(previous, current):
     return timedelta(0) <= age < timedelta(hours=3) and candidate_content(previous) == candidate_content(current)
 
 
-def collect_and_save(root, workspace):
+def collect_and_save(root, workspace, *, editor_packet=False):
     data = workspace / "data"
     if remote_ref(root, CANDIDATE_REF):
         checkout_ref(root, data, CANDIDATE_REF)
@@ -48,11 +50,37 @@ def collect_and_save(root, workspace):
     collect("collect", path, root)
     if previous and unchanged_recent_snapshot(json.loads(previous), json.loads(path.read_bytes())):
         path.write_bytes(previous)
+    if editor_packet:
+        packet_path = data / "editorial_packet.json"
+        packet = build_editor_packet(root, workspace, path)
+        write_json(packet_path, packet)
+        print(json.dumps({"packet": packet["packet_id"], "eligible": len(packet["candidates"]),
+                          "hold_reason": packet["hold_reason"]}, ensure_ascii=False))
+        git(data, "add", "editorial_packet.json")
+    git(data, "add", "candidates.json")
+    if not git(data, "status", "--porcelain"):
         print("AWNE: candidate snapshot unchanged; no Git update")
         return
-    git(data, "add", "candidates.json")
     git(data, "commit", "-m", "AWNE: update editorial candidates")
     git(data, "push", "origin", f"HEAD:{CANDIDATE_REF}")
+
+
+def build_editor_packet(root, workspace, snapshot):
+    now = datetime.now(timezone.utc)
+    config = load(root / "awpe/config.json")
+    branches = {"editor": EDITOR_REF, "queue": config["queue_ref"], "ledger": config["ledger_ref"]}
+    try:
+        for name, ref in branches.items():
+            checkout_ref(root, workspace / name, ref)
+        return build(root, load(snapshot), workspace / "editor/editorial", workspace / "queue",
+                     load(workspace / "ledger/ledger.json"), now)
+    except (OSError, ValueError, RuntimeError, KeyError, TypeError) as error:
+        print(json.dumps({"stage": "editorial_packet", "error_type": type(error).__name__}))
+        return finalize({
+            "generated_at": now.isoformat(), "date": now.astimezone(JST).date().isoformat(),
+            "expires_at": now.isoformat(), "can_edit": False, "hold_reason": "INPUT_UNAVAILABLE",
+            "max_submissions": 0, "candidates": [],
+        })
 
 
 def receive_drafts(root, workspace):
@@ -89,9 +117,11 @@ def main():
         return
     git(root, "config", "user.name", "github-actions[bot]")
     git(root, "config", "user.email", "41898282+github-actions[bot]@users.noreply.github.com")
-    task = collect_and_save if mode == "collect" else receive_drafts
     with TemporaryDirectory(prefix="awne-production-") as folder:
-        task(root, Path(folder))
+        if mode == "collect":
+            collect_and_save(root, Path(folder), editor_packet=flags.get("editor_packet_enabled") is True)
+        else:
+            receive_drafts(root, Path(folder))
 
 
 if __name__ == "__main__":
