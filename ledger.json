@@ -392,6 +392,21 @@
       "updated": 1797139060,
       "next_check": 1797139960,
       "reason": "public_bytes_differ"
+    },
+    "news/2026-12-13-doj-ciero-ppp-appeal.html": {
+      "row": {
+        "date": "2026-12-13",
+        "category": "政治・選挙・司法",
+        "path": "news/2026-12-13-doj-ciero-ppp-appeal.html",
+        "title": "米コロナ対策融資不正、元キューバ軍人の有罪判決を控訴審が維持",
+        "summary": "米司法省は12月11日、給与保護プログラム（PPP）の不正事件で元キューバ軍人の有罪判決と禁錮4年の刑が控訴審で維持されたと発表した。事件全体の政府損失は240万ドルを超えた。"
+      },
+      "story": "doj-ciero-ppp-appeal",
+      "sha256": "6589d98b78fe6b1fa9db5ea72f4225b2d4c980522491d720880d3f515d71f81c",
+      "text": "米コロナ対策融資不正、元キューバ軍人の有罪判決を控訴審が維持\n米司法省は12月11日、給与保護プログラム（PPP）の不正事件で元キューバ軍人の有罪判決と禁錮4年の刑が控訴審で維持されたと発表した。事件全体の政府損失は240万ドルを超えた。\n\n詳細・出典はこちら👇\nhttps://america-watch.github.io/America-Watch/news/2026-12-13-doj-ciero-ppp-appeal.html",
+      "status": "staged",
+      "updated": 1797167242,
+      "next_check": 0
     }
   },
   "requests": [
