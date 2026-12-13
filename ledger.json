@@ -388,10 +388,12 @@
       "story": "source-0a82cc59f42bc87cd5bee579",
       "sha256": "4e72e1720f73dcde317e99be505b276ac751c62ac699ed0ff1dc155963d76bae",
       "text": "米FRB、銀行3行の元職員に同意に基づく禁止命令\n米連邦準備制度理事会（FRB）は12月11日、米銀3行の元職員に対し、それぞれ同意に基づく禁止命令を出したと発表した。顧客資金の流用や銀行職員による横領に関する措置だ。\n\n詳細・出典はこちら👇\nhttps://america-watch.github.io/America-Watch/news/2026-12-13-source-0a82cc59f42bc87cd5bee579.html",
-      "status": "published",
-      "updated": 1797167246,
-      "next_check": 1797168146,
-      "reason": "public_bytes_differ"
+      "status": "in_flight",
+      "updated": 1797167297,
+      "next_check": 1797167297,
+      "reason": null,
+      "first_attempt": 1797167297,
+      "sent_attempt": 1797167297
     },
     "news/2026-12-13-doj-ciero-ppp-appeal.html": {
       "row": {
@@ -454,7 +456,8 @@
   ],
   "attempts": [
     1797000732,
-    1797119875
+    1797119875,
+    1797167297
   ],
   "queue_errors": {
     "2026-12-08-google-news-mrc-search-bias": "missing_submission_file"
