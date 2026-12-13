@@ -16,7 +16,7 @@ jobs:
           persist-credentials: false
       - name: Generate and check an editorial packet without publishing
         run: |
-          jq -e '. == {"purpose":"packet-request-rehearsal"}' packet-requests/probe.json
+          jq -e '.purpose == "packet-request-rehearsal" and (.request_id | test("^[a-z0-9-]+$"))' packet-requests/probe.json
           python - <<'PY'
           from pathlib import Path
           from tempfile import TemporaryDirectory
@@ -30,9 +30,18 @@ jobs:
               snapshot = workspace / "candidates.json"
               collect("collect", snapshot, root)
               packet = build_editor_packet(root, workspace, snapshot)
+              import json
+              request = json.loads((root / "packet-requests/probe.json").read_text())
+              packet["request_id"] = request["request_id"]
               write_json(Path.cwd() / "rehearsal-packet.json", packet)
               print({key: packet[key] for key in ("packet_id", "generated_at", "expires_at", "hold_reason")})
               print(f"Eligible candidates: {len(packet['candidates'])}")
               if packet["hold_reason"] not in (None, "NO_CANDIDATE", "DAILY_LIMIT"):
                   raise SystemExit("Packet preparation failed")
           PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: editorial-packet
+          path: rehearsal-packet.json
+          retention-days: 1
+          if-no-files-found: error
