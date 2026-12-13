@@ -1,6 +1,7 @@
 """AWNE production jobs, opt-in through the reviewed main-branch configuration."""
 from datetime import datetime, timedelta, timezone
 import json
+import os
 import re
 from pathlib import Path
 from tempfile import TemporaryDirectory
@@ -179,7 +180,10 @@ def main():
         elif mode == "collect":
             collect_and_save(root, Path(folder), editor_packet=flags.get("editor_packet_enabled") is True)
         else:
-            receive_drafts(root, Path(folder), editor_packet=flags.get("editor_packet_enabled") is True)
+            receive_drafts(
+                root, Path(folder),
+                editor_packet=os.environ.get("AWNE_PACKET_INTAKE_ENABLED") == "true",
+            )
 
 
 if __name__ == "__main__":
