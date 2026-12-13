@@ -259,3 +259,146 @@ class ProductionTest(unittest.TestCase):
         recovered = git(site, "ls-tree", "-r", "--name-only", "FETCH_HEAD").splitlines()
         self.assertIn(f"queue/{missed}/article.json", recovered)
         self.assertIn(f"queue/{missed}/article.html", recovered)
+
+    def test_packet_intake_recovers_saved_draft_once_from_packet_history(self):
+        from datetime import timedelta
+
+        helper = fixtures.EngineTest()
+        helper.setUp()
+        self.addCleanup(helper.doCleanups)
+        site = helper.root
+        queue_ref = CONFIG["queue_ref"]
+        git(site, "push", "origin", f"HEAD:{queue_ref}")
+        (site / "awpe").mkdir()
+        write_json(site / "awpe/config.json", CONFIG)
+        now = datetime.now(JST)
+        day = now.date().isoformat()
+
+        seed = site.parent / "packet-store"
+        git(site, "worktree", "add", "--detach", str(seed), "HEAD")
+        packet_path = seed / "editorial_packet.json"
+        candidates = [
+            {"candidate_id": name, "story_id": f"source-{name}", "source": "Example",
+             "category": "AI・技術", "published_at": now.isoformat(),
+             "url": f"https://example.gov/{name}"}
+            for name in ("first", "second")
+        ]
+        packet = {"packet_id": "valid", "can_edit": True, "max_submissions": 1,
+                  "generated_at": now.isoformat(), "date": day, "candidates": candidates,
+                  "expires_at": (now + timedelta(minutes=5)).isoformat()}
+        for record in (packet, dict(packet, packet_id="newer", candidates=[])):
+            write_json(packet_path, record)
+            git(seed, "add", packet_path.name)
+            git(seed, "commit", "-m", f"Seed packet {record['packet_id']}")
+        git(seed, "push", "origin", f"HEAD:{CANDIDATE_REF}")
+
+        editor = site.parent / "editor"
+        git(site, "worktree", "add", "--detach", str(editor), "HEAD")
+        inbox = editor / "editorial"
+        inbox.mkdir()
+        for candidate in candidates:
+            slug = f"{day}-{candidate['story_id']}"
+            write_json(inbox / f"{slug}.json", {
+                "packet_id": "valid", "candidate_id": candidate["candidate_id"],
+                "title": f"検証原稿 {candidate['candidate_id']}", "summary": "要約", "body": ["本文"],
+                "category": candidate["category"], "source_name": candidate["source"],
+                "source_published_at": candidate["published_at"], "source_url": candidate["url"],
+                "verified_at": now.isoformat(),
+            })
+        git(editor, "add", "editorial")
+        git(editor, "commit", "-m", "Save two drafts for one packet")
+        git(editor, "push", "origin", "HEAD:refs/heads/awne/editorial-inbox")
+
+        heads = []
+        for _ in range(2):
+            with TemporaryDirectory() as work:
+                receive_drafts(site, Path(work), editor_packet=True)
+            git(site, "fetch", "origin", queue_ref)
+            heads.append(git(site, "rev-parse", "FETCH_HEAD"))
+        self.assertEqual(heads[0], heads[1])
+        files = git(site, "ls-tree", "-r", "--name-only", heads[0], "--", "queue").splitlines()
+        self.assertEqual(files, [
+            f"queue/{day}-source-first/article.html",
+            f"queue/{day}-source-first/article.json",
+        ])
+
+        # Exercise the real verifier and publishing code with an isolated Git remote,
+        # simulated Pages responses and a Buffer test double.
+        from unittest.mock import MagicMock
+        from awpe.articles import verify_public
+        from awpe.engine import checkout_ref
+
+        checkout_ref(site, helper.queue, queue_ref)
+        helper.now = int(now.timestamp())
+        helper.public.side_effect = verify_public
+        path = f"news/{day}-source-first.html"
+        ready = False
+        verified_paths = []
+
+        def pages_response(request, timeout):
+            requested_path = request.full_url.removeprefix(CONFIG["base_url"])
+            response = MagicMock()
+            response.status = 200
+            response.geturl.return_value = request.full_url
+            response.read.return_value = (
+                b"stale Pages response" if requested_path == path and not ready
+                else (site / requested_path).read_bytes()
+            )
+            if ready:
+                verified_paths.append(requested_path)
+            response.__enter__.return_value = response
+            return response
+
+        def send(text):
+            self.assertEqual(verified_paths[-2:], ["articles.json", path])
+            self.assertIn(CONFIG["base_url"] + path, text)
+            git(site, "fetch", "origin", CONFIG["ledger_ref"])
+            ledger = json.loads(git(site, "show", "FETCH_HEAD:ledger.json"))
+            self.assertEqual(ledger["articles"][path]["status"], "in_flight")
+            return {"id": "simulated-buffer-id", "status": "sent"}
+
+        helper.engine.buffer.send.side_effect = send
+        with patch("awpe.articles.urlopen", side_effect=pages_response):
+            helper.engine.run()
+            helper.engine.buffer.send.assert_not_called()
+            self.assertEqual(helper.ledger.data["articles"][path]["status"], "published")
+            ready = True
+            helper.now += 1800
+            helper.engine.run()
+            helper.engine.run()
+        helper.engine.buffer.send.assert_called_once()
+        self.assertEqual(helper.ledger.data["articles"][path]["status"], "sent")
+
+    def test_packet_request_is_bound_to_head_and_deduplicated(self):
+        from awne.production import REQUEST_PATH, REQUEST_REF, read_packet_request
+
+        helper = fixtures.EngineTest()
+        helper.setUp()
+        self.addCleanup(helper.doCleanups)
+        site = helper.root
+        request = site / REQUEST_PATH
+        request.parent.mkdir()
+        request_id = "request-test-01"
+        write_json(request, {"purpose": "editorial-packet", "request_id": request_id})
+        git(site, "add", REQUEST_PATH)
+        git(site, "commit", "-m", "Request packet")
+        sha = git(site, "rev-parse", "HEAD")
+        git(site, "push", "origin", f"HEAD:{REQUEST_REF}")
+        self.assertEqual(read_packet_request(site, sha), request_id)
+        with self.assertRaisesRegex(ValueError, "request_commit_superseded"):
+            read_packet_request(site, "0" * 40)
+
+        def collect_stub(mode, path, root):
+            write_json(path, {"candidates": []})
+
+        with patch("awne.production.collect", side_effect=collect_stub) as collect_mock, patch(
+            "awne.production.build_editor_packet",
+            return_value={"packet_id": "test", "candidates": [], "hold_reason": "NO_CANDIDATE"},
+        ):
+            for _ in range(2):
+                with TemporaryDirectory() as work:
+                    collect_and_save(site, Path(work), editor_packet=True, request_id=request_id)
+            collect_mock.assert_called_once()
+        git(site, "fetch", "origin", CANDIDATE_REF)
+        packet = json.loads(git(site, "show", "FETCH_HEAD:editorial_packet.json"))
+        self.assertEqual(packet["request_id"], request_id)

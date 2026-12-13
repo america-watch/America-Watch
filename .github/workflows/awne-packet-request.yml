@@ -1,0 +1,34 @@
+name: AWNE packet preparation
+on:
+  workflow_run:
+    workflows: ['AWNE packet request signal']
+    branches: [awne/packet-requests]
+    types: [completed]
+permissions:
+  contents: read
+jobs:
+  prepare:
+    if: >-
+      github.ref == 'refs/heads/main' &&
+      vars.AWNE_PACKET_REQUESTS_ENABLED == 'true' &&
+      github.event.workflow_run.conclusion == 'success' &&
+      github.event.workflow_run.event == 'push' &&
+      github.event.workflow_run.head_repository.full_name == github.repository &&
+      github.event.workflow_run.head_branch == 'awne/packet-requests' &&
+      github.event.workflow_run.path == '.github/workflows/awne-packet-request-signal.yml'
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    permissions:
+      contents: write
+    concurrency:
+      group: awne-production-collect
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: Prepare the requested editorial packet
+        env:
+          REQUEST_SHA: ${{ github.event.workflow_run.head_sha }}
+        run: python3 -m awne.production packet-request "$GITHUB_REF" "$REQUEST_SHA"

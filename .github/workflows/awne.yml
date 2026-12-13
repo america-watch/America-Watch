@@ -2,7 +2,7 @@ name: AWNE production
 on:
   pull_request:
     branches: [main]
-    paths: ['awne/**', 'awpe/**', '.github/workflows/awne.yml']
+    paths: ['awne/**', 'awpe/**', '.github/workflows/awne.yml', '.github/workflows/awne-packet-request.yml']
   workflow_dispatch:
     inputs:
       mode:
@@ -72,3 +72,5 @@ jobs:
           ref: main
           fetch-depth: 0
       - run: python3 -m awne.production intake "$GITHUB_REF"
+        env:
+          AWNE_PACKET_INTAKE_ENABLED: ${{ vars.AWNE_PACKET_INTAKE_ENABLED }}
