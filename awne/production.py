@@ -6,7 +6,7 @@ from tempfile import TemporaryDirectory
 import sys
 
 from awpe.articles import JST
-from awpe.engine import checkout_ref, git, remote_ref, write_json
+from awpe.engine import GitFailure, checkout_ref, git, remote_ref, write_json
 from awne.collector import collect
 from awne.editorial import unpack
 from awne.packet import build, finalize, load
@@ -111,7 +111,14 @@ def receive_drafts(root, workspace, *, editor_packet=False):
     processed.update(path.parent.name for path in (queue / "queue").glob("*/article.json")
                      if path.is_file() and not path.is_symlink())
     now = datetime.now(timezone.utc)
-    packets = recent_packets(root, workspace / "packets") if editor_packet else None
+    packets = None
+    if editor_packet:
+        try:
+            packets = recent_packets(root, workspace / "packets")
+        except (GitFailure, ValueError, KeyError, TypeError) as error:
+            reason = str(error) if isinstance(error, GitFailure) else type(error).__name__
+            print(json.dumps({"stage": "editorial_packet_lookup", "reason": reason}))
+            packets = {}
     unpacked_holds = unpack(editor / "editorial", drafts, processed=processed,
                             packets=packets, config=config, now=now)
     admitted, held = stage(root, queue, drafts, records, config, now, production=True)

@@ -259,3 +259,65 @@ class ProductionTest(unittest.TestCase):
         recovered = git(site, "ls-tree", "-r", "--name-only", "FETCH_HEAD").splitlines()
         self.assertIn(f"queue/{missed}/article.json", recovered)
         self.assertIn(f"queue/{missed}/article.html", recovered)
+
+    def test_packet_intake_recovers_saved_draft_once_from_packet_history(self):
+        from datetime import timedelta
+
+        helper = fixtures.EngineTest()
+        helper.setUp()
+        self.addCleanup(helper.doCleanups)
+        site = helper.root
+        queue_ref = CONFIG["queue_ref"]
+        git(site, "push", "origin", f"HEAD:{queue_ref}")
+        (site / "awpe").mkdir()
+        write_json(site / "awpe/config.json", CONFIG)
+        now = datetime.now(JST)
+        day = now.date().isoformat()
+
+        seed = site.parent / "packet-store"
+        git(site, "worktree", "add", "--detach", str(seed), "HEAD")
+        packet_path = seed / "editorial_packet.json"
+        candidates = [
+            {"candidate_id": name, "story_id": f"source-{name}", "source": "Example",
+             "category": "AI・技術", "published_at": now.isoformat(),
+             "url": f"https://example.gov/{name}"}
+            for name in ("first", "second")
+        ]
+        packet = {"packet_id": "valid", "can_edit": True, "max_submissions": 1,
+                  "generated_at": now.isoformat(), "date": day, "candidates": candidates,
+                  "expires_at": (now + timedelta(minutes=5)).isoformat()}
+        for record in (packet, dict(packet, packet_id="newer", candidates=[])):
+            write_json(packet_path, record)
+            git(seed, "add", packet_path.name)
+            git(seed, "commit", "-m", f"Seed packet {record['packet_id']}")
+        git(seed, "push", "origin", f"HEAD:{CANDIDATE_REF}")
+
+        editor = site.parent / "editor"
+        git(site, "worktree", "add", "--detach", str(editor), "HEAD")
+        inbox = editor / "editorial"
+        inbox.mkdir()
+        for candidate in candidates:
+            slug = f"{day}-{candidate['story_id']}"
+            write_json(inbox / f"{slug}.json", {
+                "packet_id": "valid", "candidate_id": candidate["candidate_id"],
+                "title": f"検証原稿 {candidate['candidate_id']}", "summary": "要約", "body": ["本文"],
+                "category": candidate["category"], "source_name": candidate["source"],
+                "source_published_at": candidate["published_at"], "source_url": candidate["url"],
+                "verified_at": now.isoformat(),
+            })
+        git(editor, "add", "editorial")
+        git(editor, "commit", "-m", "Save two drafts for one packet")
+        git(editor, "push", "origin", "HEAD:refs/heads/awne/editorial-inbox")
+
+        heads = []
+        for _ in range(2):
+            with TemporaryDirectory() as work:
+                receive_drafts(site, Path(work), editor_packet=True)
+            git(site, "fetch", "origin", queue_ref)
+            heads.append(git(site, "rev-parse", "FETCH_HEAD"))
+        self.assertEqual(heads[0], heads[1])
+        files = git(site, "ls-tree", "-r", "--name-only", heads[0], "--", "queue").splitlines()
+        self.assertEqual(files, [
+            f"queue/{day}-source-first/article.html",
+            f"queue/{day}-source-first/article.json",
+        ])
