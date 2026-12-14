@@ -493,18 +493,18 @@
   },
   "policies": {
     "15m": {
-      "remaining": 148,
-      "until": 1797224559,
+      "remaining": 147,
+      "until": 1797224560,
       "30_day": false
     },
     "24h": {
-      "remaining": 598,
-      "until": 1797310059,
+      "remaining": 597,
+      "until": 1797310060,
       "30_day": false
     },
     "30d": {
-      "remaining": 2613,
-      "until": 1798619714,
+      "remaining": 2612,
+      "until": 1798619715,
       "30_day": true
     }
   }
