@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-13T13:07:08.259092+00:00",
+  "checked_at": "2026-12-14T04:56:56.428375+00:00",
   "sources": [
     {
       "source": "Federal Reserve",
@@ -149,11 +149,131 @@
   "excluded_published_source": 3,
   "candidates": [
     {
+      "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25387/streamlining-mortgage-servicing-for-borrowers-experiencing-payment-difficulties-regulation-x",
+      "source": "Federal Register",
+      "title": "Streamlining Mortgage Servicing for Borrowers Experiencing Payment Difficulties; Regulation X",
+      "published_at": "2026-12-14T05:00:00+00:00",
+      "publication_date": "2026-12-14",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-14T04:56:56.428375+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25369/list-of-approved-spent-fuel-storage-casks-gns-gesellschaft-fr-nuklear-service-mbh-castor-geo69",
+      "source": "Federal Register",
+      "title": "List of Approved Spent Fuel Storage Casks: GNS Gesellschaft für Nuklear-Service mBH, CASTOR geo69, Certificate of Compliance No. 1052",
+      "published_at": "2026-12-14T05:00:00+00:00",
+      "publication_date": "2026-12-14",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-14T04:56:56.428375+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25361/approval-requirements-for-issuance-of-payment-stablecoins-by-subsidiaries-of-fdic-supervised-insured",
+      "source": "Federal Register",
+      "title": "Approval Requirements for Issuance of Payment Stablecoins by Subsidiaries of FDIC-Supervised Insured Depository Institutions and GENIUS Act Requirements and Standards for FDIC-Supervised Permitted Payment Stablecoin Issuers and Insured Depository Institutions",
+      "published_at": "2026-12-14T05:00:00+00:00",
+      "publication_date": "2026-12-14",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-14T04:56:56.428375+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25355/drawbridge-operation-regulation-canaveral-barge-canal-port-canaveral-fl",
+      "source": "Federal Register",
+      "title": "Drawbridge Operation Regulation; Canaveral Barge Canal, Port Canaveral, FL",
+      "published_at": "2026-12-14T05:00:00+00:00",
+      "publication_date": "2026-12-14",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-14T04:56:56.428375+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25352/temporary-modification-of-enforcement-security-zone-west-zone-palm-beach-fl",
+      "source": "Federal Register",
+      "title": "Temporary Modification of Enforcement; Security Zone; West Zone, Palm Beach, FL",
+      "published_at": "2026-12-14T05:00:00+00:00",
+      "publication_date": "2026-12-14",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-14T04:56:56.428375+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25351/security-zone-vip-visit-to-vizcaya-museum-miami-fl",
+      "source": "Federal Register",
+      "title": "Security Zone; VIP Visit to Vizcaya Museum, Miami, FL",
+      "published_at": "2026-12-14T05:00:00+00:00",
+      "publication_date": "2026-12-14",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-14T04:56:56.428375+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25349/incentive-awards-program",
+      "source": "Federal Register",
+      "title": "Incentive Awards Program",
+      "published_at": "2026-12-14T05:00:00+00:00",
+      "publication_date": "2026-12-14",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-14T04:56:56.428375+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25328/air-plan-partial-approval-and-partial-conditional-approval-south-carolina-minor-source-permit",
+      "source": "Federal Register",
+      "title": "Air Plan Partial Approval and Partial Conditional Approval; South Carolina; Minor Source Permit Program Revisions and Control of Oxides of Nitrogen and Source Testing Requirements; Correction",
+      "published_at": "2026-12-14T05:00:00+00:00",
+      "publication_date": "2026-12-14",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-14T04:56:56.428375+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25320/airworthiness-directives-airbus-sas-airplanes",
+      "source": "Federal Register",
+      "title": "Airworthiness Directives; Airbus SAS Airplanes",
+      "published_at": "2026-12-14T05:00:00+00:00",
+      "publication_date": "2026-12-14",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-14T04:56:56.428375+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25249/energy-conservation-program-energy-conservation-standards-for-consumer-conventional-cooking-products",
+      "source": "Federal Register",
+      "title": "Energy Conservation Program: Energy Conservation Standards for Consumer Conventional Cooking Products",
+      "published_at": "2026-12-14T05:00:00+00:00",
+      "publication_date": "2026-12-14",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-14T04:56:56.428375+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
       "url": "https://www.census.gov/econ/bfs/",
       "source": "Census Economic Indicators",
       "title": "Business Formation Statistics",
       "published_at": "2026-12-11T15:00:00+00:00",
-      "fetched_at": "2026-12-13T13:07:08.259092+00:00",
+      "fetched_at": "2026-12-14T04:56:56.428375+00:00",
       "category": "経済・金融・生活",
       "status": "unverified"
     },
@@ -162,16 +282,7 @@
       "source": "Department of Justice",
       "title": "Sex Traffickers in Massachusetts and South Carolina Sentenced to Over a Decade in Prison",
       "published_at": "2026-12-11T12:00:00+00:00",
-      "fetched_at": "2026-12-13T13:07:08.259092+00:00",
-      "category": "政治・選挙・司法",
-      "status": "unverified"
-    },
-    {
-      "url": "https://www.justice.gov/opa/pr/federal-court-appeals-affirms-former-cuban-military-sergeants-fraud-and-money-laundering",
-      "source": "Department of Justice",
-      "title": "Federal Court of Appeals Affirms Former Cuban Military Sergeant’s Fraud and Money Laundering Convictions",
-      "published_at": "2026-12-11T12:00:00+00:00",
-      "fetched_at": "2026-12-13T13:07:08.259092+00:00",
+      "fetched_at": "2026-12-14T04:56:56.428375+00:00",
       "category": "政治・選挙・司法",
       "status": "unverified"
     },
@@ -180,7 +291,7 @@
       "source": "CDC EID",
       "title": "In Memoriam: Frederick A. Murphy (1934–2026)",
       "published_at": "2026-12-11T05:00:00+00:00",
-      "fetched_at": "2026-12-13T13:07:08.259092+00:00",
+      "fetched_at": "2026-12-14T04:56:56.428375+00:00",
       "category": "健康・公衆衛生",
       "status": "unverified"
     },
@@ -189,7 +300,7 @@
       "source": "CDC EID",
       "title": "Orthonairovirus tachengense and O. parahemorrhagiae Infections, Asia Minor, 2025",
       "published_at": "2026-12-11T05:00:00+00:00",
-      "fetched_at": "2026-12-13T13:07:08.259092+00:00",
+      "fetched_at": "2026-12-14T04:56:56.428375+00:00",
       "category": "健康・公衆衛生",
       "status": "unverified"
     },
@@ -198,7 +309,7 @@
       "source": "CDC EID",
       "title": "Novel Orthonairovirus in Crocidurine Shrews, South Korea, 2022–2024",
       "published_at": "2026-12-11T05:00:00+00:00",
-      "fetched_at": "2026-12-13T13:07:08.259092+00:00",
+      "fetched_at": "2026-12-14T04:56:56.428375+00:00",
       "category": "健康・公衆衛生",
       "status": "unverified"
     },
@@ -207,7 +318,7 @@
       "source": "CDC EID",
       "title": "Cluster of Powassan Virus Disease at Tertiary Care Center, New York, USA, 2025",
       "published_at": "2026-12-11T05:00:00+00:00",
-      "fetched_at": "2026-12-13T13:07:08.259092+00:00",
+      "fetched_at": "2026-12-14T04:56:56.428375+00:00",
       "category": "健康・公衆衛生",
       "status": "unverified"
     },
@@ -216,7 +327,7 @@
       "source": "CDC EID",
       "title": "Early Disease Activity Assessment in Patients with Alveolar Echinococcosis, Switzerland",
       "published_at": "2026-12-11T05:00:00+00:00",
-      "fetched_at": "2026-12-13T13:07:08.259092+00:00",
+      "fetched_at": "2026-12-14T04:56:56.428375+00:00",
       "category": "健康・公衆衛生",
       "status": "unverified"
     },
@@ -225,7 +336,7 @@
       "source": "CDC EID",
       "title": "Vaccine-Derived Poliovirus Type 2 and Sabin Poliovirus Serotypes 1 and 3 in Wastewater, Ireland, 2022–2024",
       "published_at": "2026-12-11T05:00:00+00:00",
-      "fetched_at": "2026-12-13T13:07:08.259092+00:00",
+      "fetched_at": "2026-12-14T04:56:56.428375+00:00",
       "category": "健康・公衆衛生",
       "status": "unverified"
     },
@@ -234,7 +345,7 @@
       "source": "CDC EID",
       "title": "Lower Pathogenicity but Similar Genital Shedding of Monkeypox Virus Clade Ib versus Zoonotic Clade Ia in Rodent Model, 2025",
       "published_at": "2026-12-11T05:00:00+00:00",
-      "fetched_at": "2026-12-13T13:07:08.259092+00:00",
+      "fetched_at": "2026-12-14T04:56:56.428375+00:00",
       "category": "健康・公衆衛生",
       "status": "unverified"
     },
@@ -243,7 +354,7 @@
       "source": "CDC EID",
       "title": "Torque Teno Virus",
       "published_at": "2026-12-11T05:00:00+00:00",
-      "fetched_at": "2026-12-13T13:07:08.259092+00:00",
+      "fetched_at": "2026-12-14T04:56:56.428375+00:00",
       "category": "健康・公衆衛生",
       "status": "unverified"
     },
@@ -254,7 +365,7 @@
       "published_at": "2026-12-11T05:00:00+00:00",
       "publication_date": "2026-12-11",
       "publication_precision": "date",
-      "fetched_at": "2026-12-13T13:07:08.259092+00:00",
+      "fetched_at": "2026-12-14T04:56:56.428375+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -266,7 +377,7 @@
       "published_at": "2026-12-11T05:00:00+00:00",
       "publication_date": "2026-12-11",
       "publication_precision": "date",
-      "fetched_at": "2026-12-13T13:07:08.259092+00:00",
+      "fetched_at": "2026-12-14T04:56:56.428375+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -278,7 +389,7 @@
       "published_at": "2026-12-11T05:00:00+00:00",
       "publication_date": "2026-12-11",
       "publication_precision": "date",
-      "fetched_at": "2026-12-13T13:07:08.259092+00:00",
+      "fetched_at": "2026-12-14T04:56:56.428375+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -290,7 +401,7 @@
       "published_at": "2026-12-11T05:00:00+00:00",
       "publication_date": "2026-12-11",
       "publication_precision": "date",
-      "fetched_at": "2026-12-13T13:07:08.259092+00:00",
+      "fetched_at": "2026-12-14T04:56:56.428375+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -302,7 +413,7 @@
       "published_at": "2026-12-11T05:00:00+00:00",
       "publication_date": "2026-12-11",
       "publication_precision": "date",
-      "fetched_at": "2026-12-13T13:07:08.259092+00:00",
+      "fetched_at": "2026-12-14T04:56:56.428375+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -314,7 +425,7 @@
       "published_at": "2026-12-11T05:00:00+00:00",
       "publication_date": "2026-12-11",
       "publication_precision": "date",
-      "fetched_at": "2026-12-13T13:07:08.259092+00:00",
+      "fetched_at": "2026-12-14T04:56:56.428375+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -326,7 +437,7 @@
       "published_at": "2026-12-11T05:00:00+00:00",
       "publication_date": "2026-12-11",
       "publication_precision": "date",
-      "fetched_at": "2026-12-13T13:07:08.259092+00:00",
+      "fetched_at": "2026-12-14T04:56:56.428375+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -338,7 +449,7 @@
       "published_at": "2026-12-11T05:00:00+00:00",
       "publication_date": "2026-12-11",
       "publication_precision": "date",
-      "fetched_at": "2026-12-13T13:07:08.259092+00:00",
+      "fetched_at": "2026-12-14T04:56:56.428375+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -350,7 +461,7 @@
       "published_at": "2026-12-11T05:00:00+00:00",
       "publication_date": "2026-12-11",
       "publication_precision": "date",
-      "fetched_at": "2026-12-13T13:07:08.259092+00:00",
+      "fetched_at": "2026-12-14T04:56:56.428375+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -362,7 +473,7 @@
       "published_at": "2026-12-11T05:00:00+00:00",
       "publication_date": "2026-12-11",
       "publication_precision": "date",
-      "fetched_at": "2026-12-13T13:07:08.259092+00:00",
+      "fetched_at": "2026-12-14T04:56:56.428375+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -374,7 +485,7 @@
       "published_at": "2026-12-11T05:00:00+00:00",
       "publication_date": "2026-12-11",
       "publication_precision": "date",
-      "fetched_at": "2026-12-13T13:07:08.259092+00:00",
+      "fetched_at": "2026-12-14T04:56:56.428375+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -386,7 +497,7 @@
       "published_at": "2026-12-11T05:00:00+00:00",
       "publication_date": "2026-12-11",
       "publication_precision": "date",
-      "fetched_at": "2026-12-13T13:07:08.259092+00:00",
+      "fetched_at": "2026-12-14T04:56:56.428375+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -398,7 +509,7 @@
       "published_at": "2026-12-11T05:00:00+00:00",
       "publication_date": "2026-12-11",
       "publication_precision": "date",
-      "fetched_at": "2026-12-13T13:07:08.259092+00:00",
+      "fetched_at": "2026-12-14T04:56:56.428375+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -410,7 +521,7 @@
       "published_at": "2026-12-11T05:00:00+00:00",
       "publication_date": "2026-12-11",
       "publication_precision": "date",
-      "fetched_at": "2026-12-13T13:07:08.259092+00:00",
+      "fetched_at": "2026-12-14T04:56:56.428375+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -422,7 +533,7 @@
       "published_at": "2026-12-11T05:00:00+00:00",
       "publication_date": "2026-12-11",
       "publication_precision": "date",
-      "fetched_at": "2026-12-13T13:07:08.259092+00:00",
+      "fetched_at": "2026-12-14T04:56:56.428375+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -438,15 +549,6 @@
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
-    },
-    {
-      "url": "https://www.census.gov/services/index.html",
-      "source": "Census Economic Indicators",
-      "title": "Quarterly Services Survey",
-      "published_at": "2026-12-10T15:00:00+00:00",
-      "fetched_at": "2026-12-13T13:07:08.259092+00:00",
-      "category": "経済・金融・生活",
-      "status": "unverified"
     }
   ]
 }
