@@ -428,10 +428,12 @@
       "story": "cdc-powassan-ny-cluster-2025",
       "sha256": "14c8d935038a88cfb573f3f4b9c1c4e81b514d79742be1742f7b776647d62207",
       "text": "米NY州でマダニ媒介のポワッサン脳炎5例、免疫抑制患者2人が死亡\n米CDCの専門誌に12月11日早期公開された研究によると、2025年にニューヨーク州の一病院でポワッサンウイルスによる脳炎5例が確認された。免疫抑制治療を受けた2人は死亡した。\n\n詳細・出典はこちら👇\nhttps://america-watch.github.io/America-Watch/news/2026-12-14-cdc-powassan-ny-cluster.html",
-      "status": "published",
-      "updated": 1797224234,
-      "next_check": 1797225134,
-      "reason": "public_bytes_differ"
+      "status": "in_flight",
+      "updated": 1797224284,
+      "next_check": 1797224284,
+      "reason": null,
+      "first_attempt": 1797224284,
+      "sent_attempt": 1797224284
     }
   },
   "requests": [
@@ -480,10 +482,10 @@
     1797224282
   ],
   "attempts": [
-    1797000732,
     1797119875,
     1797167297,
-    1797167303
+    1797167303,
+    1797224284
   ],
   "queue_errors": {
     "2026-12-08-google-news-mrc-search-bias": "missing_submission_file"
