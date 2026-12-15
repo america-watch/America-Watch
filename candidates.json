@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-14T22:15:18.530169+00:00",
+  "checked_at": "2026-12-15T16:39:02.207226+00:00",
   "sources": [
     {
       "source": "Federal Reserve",
@@ -39,8 +39,8 @@
       "mode": "collect",
       "feed_url": "https://www.justice.gov/news/rss",
       "feed": "ok",
-      "entries": 1,
-      "dated_entries": 1,
+      "entries": 2,
+      "dated_entries": 2,
       "oldest": "2026-12-14T12:00:00+00:00",
       "newest": "2026-12-14T12:00:00+00:00"
     },
@@ -91,17 +91,17 @@
       "entries": 25,
       "dated_entries": 25,
       "oldest": "2026-12-11T05:00:00+00:00",
-      "newest": "2026-12-14T05:00:00+00:00"
+      "newest": "2026-12-15T05:00:00+00:00"
     },
     {
       "source": "CDC EID",
       "mode": "collect",
       "feed_url": "https://wwwnc.cdc.gov/eid/rss/upcoming.xml",
       "feed": "ok",
-      "entries": 34,
-      "dated_entries": 34,
+      "entries": 39,
+      "dated_entries": 39,
       "oldest": "2026-10-31T23:54:43+00:00",
-      "newest": "2026-12-14T21:06:34+00:00"
+      "newest": "2026-12-15T05:00:00+00:00"
     },
     {
       "source": "Census Economic Indicators",
@@ -149,12 +149,210 @@
   "excluded_published_source": 0,
   "candidates": [
     {
+      "url": "https://wwwnc.cdc.gov/eid/article/33/1/ac-3301_article",
+      "source": "CDC EID",
+      "title": "The Andean Cotopaxi Landscape and the Invisible Microbial Web",
+      "published_at": "2026-12-15T05:00:00+00:00",
+      "fetched_at": "2026-12-15T16:39:02.207226+00:00",
+      "category": "健康・公衆衛生",
+      "status": "unverified"
+    },
+    {
+      "url": "https://wwwnc.cdc.gov/eid/article/33/1/26-2239_article",
+      "source": "CDC EID",
+      "title": "Dermatophilosis Diagnostic Challenges and Potential Underrepresentation of 2026 Outbreak, the Netherlands (Response)",
+      "published_at": "2026-12-15T05:00:00+00:00",
+      "fetched_at": "2026-12-15T16:39:02.207226+00:00",
+      "category": "健康・公衆衛生",
+      "status": "unverified"
+    },
+    {
+      "url": "https://wwwnc.cdc.gov/eid/article/33/1/26-1672_article",
+      "source": "CDC EID",
+      "title": "Identification of Novel Mammalborne Orthohantavirus and Mammarenavirus by Deep Metatranscriptomics, Kansas, USA",
+      "published_at": "2026-12-15T05:00:00+00:00",
+      "fetched_at": "2026-12-15T16:39:02.207226+00:00",
+      "category": "健康・公衆衛生",
+      "status": "unverified"
+    },
+    {
+      "url": "https://wwwnc.cdc.gov/eid/article/33/1/26-1574_article",
+      "source": "CDC EID",
+      "title": "Avian Influenza A(H7N7) Virus Pneumonia in Duck Farmer, Taiwan, 2026",
+      "published_at": "2026-12-15T05:00:00+00:00",
+      "fetched_at": "2026-12-15T16:39:02.207226+00:00",
+      "category": "健康・公衆衛生",
+      "status": "unverified"
+    },
+    {
+      "url": "https://wwwnc.cdc.gov/eid/article/33/1/26-1119_article",
+      "source": "CDC EID",
+      "title": "Differential Viral Etiologies of Skin Lesions during Mpox Outbreaks, Democratic Republic of the Congo, 2023–2024",
+      "published_at": "2026-12-15T05:00:00+00:00",
+      "fetched_at": "2026-12-15T16:39:02.207226+00:00",
+      "category": "健康・公衆衛生",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25535/implementation-of-the-executive-order-entitled-zero-based-regulatory-budgeting-to-unleash-american",
+      "source": "Federal Register",
+      "title": "Implementation of the Executive Order Entitled “Zero-Based Regulatory Budgeting to Unleash American Energy”",
+      "published_at": "2026-12-15T05:00:00+00:00",
+      "publication_date": "2026-12-15",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-15T16:39:02.207226+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25524/authority-to-require-supervision-and-regulation-of-certain-nonbank-financial-companies",
+      "source": "Federal Register",
+      "title": "Authority To Require Supervision and Regulation of Certain Nonbank Financial Companies",
+      "published_at": "2026-12-15T05:00:00+00:00",
+      "publication_date": "2026-12-15",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-15T16:39:02.207226+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25509/establishment-of-class-d-and-modification-of-class-e-airspace-bend-municipal-airport-bend-or",
+      "source": "Federal Register",
+      "title": "Establishment of Class D and Modification of Class E Airspace; Bend Municipal Airport, Bend, OR",
+      "published_at": "2026-12-15T05:00:00+00:00",
+      "publication_date": "2026-12-15",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-15T16:39:02.207226+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25488/advisory-committee-on-reactor-safeguards-correction",
+      "source": "Federal Register",
+      "title": "Advisory Committee on Reactor Safeguards; Correction",
+      "published_at": "2026-12-15T05:00:00+00:00",
+      "publication_date": "2026-12-15",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-15T16:39:02.207226+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25487/differential-pay-for-prescribed-wildland-fire-activities-correction",
+      "source": "Federal Register",
+      "title": "Differential Pay for Prescribed Wildland Fire Activities; Correction",
+      "published_at": "2026-12-15T05:00:00+00:00",
+      "publication_date": "2026-12-15",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-15T16:39:02.207226+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25479/housing-opportunity-through-modernization-act-implementation-of-sections-102-and-104-further",
+      "source": "Federal Register",
+      "title": "Housing Opportunity Through Modernization Act: Implementation of Sections 102 and 104; Further Extension of Compliance Date",
+      "published_at": "2026-12-15T05:00:00+00:00",
+      "publication_date": "2026-12-15",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-15T16:39:02.207226+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25477/safety-zone-pasquotank-river-harbor-elizabeth-city-nc",
+      "source": "Federal Register",
+      "title": "Safety Zone; Pasquotank River Harbor, Elizabeth City, NC",
+      "published_at": "2026-12-15T05:00:00+00:00",
+      "publication_date": "2026-12-15",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-15T16:39:02.207226+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25469/rescinding-the-requirement-for-electronic-logging-device-operators-manual-located-in-commercial",
+      "source": "Federal Register",
+      "title": "Rescinding the Requirement for Electronic Logging Device Operator's Manual Located in Commercial Motor Vehicles; Technical Amendment",
+      "published_at": "2026-12-15T05:00:00+00:00",
+      "publication_date": "2026-12-15",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-15T16:39:02.207226+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25468/fees-for-commercial-drivers-license-information-system",
+      "source": "Federal Register",
+      "title": "Fees for Commercial Driver's License Information System",
+      "published_at": "2026-12-15T05:00:00+00:00",
+      "publication_date": "2026-12-15",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-15T16:39:02.207226+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25451/safety-zone-gulf-intracoastal-waterway-gulf-shores-al",
+      "source": "Federal Register",
+      "title": "Safety Zone; Gulf Intracoastal Waterway, Gulf Shores, AL",
+      "published_at": "2026-12-15T05:00:00+00:00",
+      "publication_date": "2026-12-15",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-15T16:39:02.207226+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25449/safety-zone-mississippi-river-new-orleans-la",
+      "source": "Federal Register",
+      "title": "Safety Zone; Mississippi River, New Orleans, LA",
+      "published_at": "2026-12-15T05:00:00+00:00",
+      "publication_date": "2026-12-15",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-15T16:39:02.207226+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25447/implementation-of-certain-controls-on-critical-quantum-and-semiconductor-technologies",
+      "source": "Federal Register",
+      "title": "Implementation of Certain Controls on Critical Quantum and Semiconductor Technologies",
+      "published_at": "2026-12-15T05:00:00+00:00",
+      "publication_date": "2026-12-15",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-15T16:39:02.207226+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
       "url": "https://wwwnc.cdc.gov/eid/article/33/1/26-2238_article",
       "source": "CDC EID",
       "title": "Dermatophilosis Diagnostic Challenges and Potential Underrepresentation of 2026 Outbreak, the Netherlands (Response)",
       "published_at": "2026-12-14T21:06:34+00:00",
-      "fetched_at": "2026-12-14T22:15:18.530169+00:00",
+      "fetched_at": "2026-12-15T16:39:02.207226+00:00",
       "category": "健康・公衆衛生",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.justice.gov/opa/pr/four-defendants-sentenced-total-143-months-prison-and-102m-restitution-roles-feeding-our",
+      "source": "Department of Justice",
+      "title": "Four Defendants Sentenced to Total of 143 Months in Prison and $10.2M in Restitution for Roles in Feeding Our Future Fraud Scheme",
+      "published_at": "2026-12-14T12:00:00+00:00",
+      "fetched_at": "2026-12-15T16:39:02.207226+00:00",
+      "category": "政治・選挙・司法",
       "status": "unverified"
     },
     {
@@ -167,11 +365,20 @@
       "status": "unverified"
     },
     {
+      "url": "https://www.justice.gov/opa/pr/5-cochran-crips-gang-members-indicted-racketeering-conspiracy-and-7-murders",
+      "source": "Department of Justice",
+      "title": "5 Cochran Crips Gang Members Indicted for Racketeering Conspiracy and 7 Murders",
+      "published_at": "2026-12-14T12:00:00+00:00",
+      "fetched_at": "2026-12-15T16:39:02.207226+00:00",
+      "category": "政治・選挙・司法",
+      "status": "unverified"
+    },
+    {
       "url": "https://wwwnc.cdc.gov/eid/article/33/1/26-1875_article",
       "source": "CDC EID",
       "title": "Perceptions of Facility Preparedness for Viral Hemorrhagic Fever, United States and Canada, 2025",
       "published_at": "2026-12-14T05:00:00+00:00",
-      "fetched_at": "2026-12-14T22:15:18.530169+00:00",
+      "fetched_at": "2026-12-15T16:39:02.207226+00:00",
       "category": "健康・公衆衛生",
       "status": "unverified"
     },
@@ -180,7 +387,7 @@
       "source": "CDC EID",
       "title": "When Everything Looks Like Malaria—the Role of Routine Malaria Surveillance and Expanded Access to Assays for High-Consequence Pathogens",
       "published_at": "2026-12-14T05:00:00+00:00",
-      "fetched_at": "2026-12-14T22:15:18.530169+00:00",
+      "fetched_at": "2026-12-15T16:39:02.207226+00:00",
       "category": "健康・公衆衛生",
       "status": "unverified"
     },
@@ -189,7 +396,7 @@
       "source": "CDC EID",
       "title": "Dermatophilosis Diagnostic Challenges and Potential Underrepresentation of 2026 Outbreak, the Netherlands",
       "published_at": "2026-12-14T05:00:00+00:00",
-      "fetched_at": "2026-12-14T22:15:18.530169+00:00",
+      "fetched_at": "2026-12-15T16:39:02.207226+00:00",
       "category": "健康・公衆衛生",
       "status": "unverified"
     },
@@ -198,7 +405,7 @@
       "source": "CDC EID",
       "title": "Vaccine Repurposing against Bundibugyo Virus",
       "published_at": "2026-12-14T05:00:00+00:00",
-      "fetched_at": "2026-12-14T22:15:18.530169+00:00",
+      "fetched_at": "2026-12-15T16:39:02.207226+00:00",
       "category": "健康・公衆衛生",
       "status": "unverified"
     },
@@ -207,7 +414,7 @@
       "source": "CDC EID",
       "title": "Mycobacterium conceptionense Bacteremia in Immunocompromised Host with Synovial Sarcoma, China, 2024",
       "published_at": "2026-12-14T05:00:00+00:00",
-      "fetched_at": "2026-12-14T22:15:18.530169+00:00",
+      "fetched_at": "2026-12-15T16:39:02.207226+00:00",
       "category": "健康・公衆衛生",
       "status": "unverified"
     },
@@ -216,7 +423,7 @@
       "source": "CDC EID",
       "title": "High Community Seroreactivity to Ebola and Crimean-Congo Hemorrhagic Fever Viruses, Uganda",
       "published_at": "2026-12-14T05:00:00+00:00",
-      "fetched_at": "2026-12-14T22:15:18.530169+00:00",
+      "fetched_at": "2026-12-15T16:39:02.207226+00:00",
       "category": "健康・公衆衛生",
       "status": "unverified"
     },
@@ -225,7 +432,7 @@
       "source": "CDC EID",
       "title": "Detection and Genomic Characterization of Novel Hantavirus in Dolphins, Australia",
       "published_at": "2026-12-14T05:00:00+00:00",
-      "fetched_at": "2026-12-14T22:15:18.530169+00:00",
+      "fetched_at": "2026-12-15T16:39:02.207226+00:00",
       "category": "健康・公衆衛生",
       "status": "unverified"
     },
@@ -234,7 +441,7 @@
       "source": "CDC EID",
       "title": "Genomic Evidence of Sustained Mayaro Virus Transmission in Roraima, Brazil, 2023–2025",
       "published_at": "2026-12-14T05:00:00+00:00",
-      "fetched_at": "2026-12-14T22:15:18.530169+00:00",
+      "fetched_at": "2026-12-15T16:39:02.207226+00:00",
       "category": "健康・公衆衛生",
       "status": "unverified"
     },
@@ -243,7 +450,7 @@
       "source": "CDC EID",
       "title": "Increased Plasmodium Detection using Sample-to-Answer Multipathogen PCR in Hospitalized Adults with Acute Febrile Illness, Uganda",
       "published_at": "2026-12-14T05:00:00+00:00",
-      "fetched_at": "2026-12-14T22:15:18.530169+00:00",
+      "fetched_at": "2026-12-15T16:39:02.207226+00:00",
       "category": "健康・公衆衛生",
       "status": "unverified"
     },
@@ -252,7 +459,7 @@
       "source": "CDC EID",
       "title": "High Symptomatic Chikungunya Attack Rate during 2024–2025 Outbreak, Réunion Island, France",
       "published_at": "2026-12-14T05:00:00+00:00",
-      "fetched_at": "2026-12-14T22:15:18.530169+00:00",
+      "fetched_at": "2026-12-15T16:39:02.207226+00:00",
       "category": "健康・公衆衛生",
       "status": "unverified"
     },
@@ -263,7 +470,7 @@
       "published_at": "2026-12-14T05:00:00+00:00",
       "publication_date": "2026-12-14",
       "publication_precision": "date",
-      "fetched_at": "2026-12-14T22:15:18.530169+00:00",
+      "fetched_at": "2026-12-15T16:39:02.207226+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -275,7 +482,7 @@
       "published_at": "2026-12-14T05:00:00+00:00",
       "publication_date": "2026-12-14",
       "publication_precision": "date",
-      "fetched_at": "2026-12-14T22:15:18.530169+00:00",
+      "fetched_at": "2026-12-15T16:39:02.207226+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -287,7 +494,7 @@
       "published_at": "2026-12-14T05:00:00+00:00",
       "publication_date": "2026-12-14",
       "publication_precision": "date",
-      "fetched_at": "2026-12-14T22:15:18.530169+00:00",
+      "fetched_at": "2026-12-15T16:39:02.207226+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -299,7 +506,7 @@
       "published_at": "2026-12-14T05:00:00+00:00",
       "publication_date": "2026-12-14",
       "publication_precision": "date",
-      "fetched_at": "2026-12-14T22:15:18.530169+00:00",
+      "fetched_at": "2026-12-15T16:39:02.207226+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -311,7 +518,7 @@
       "published_at": "2026-12-14T05:00:00+00:00",
       "publication_date": "2026-12-14",
       "publication_precision": "date",
-      "fetched_at": "2026-12-14T22:15:18.530169+00:00",
+      "fetched_at": "2026-12-15T16:39:02.207226+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -323,7 +530,7 @@
       "published_at": "2026-12-14T05:00:00+00:00",
       "publication_date": "2026-12-14",
       "publication_precision": "date",
-      "fetched_at": "2026-12-14T22:15:18.530169+00:00",
+      "fetched_at": "2026-12-15T16:39:02.207226+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -335,7 +542,7 @@
       "published_at": "2026-12-14T05:00:00+00:00",
       "publication_date": "2026-12-14",
       "publication_precision": "date",
-      "fetched_at": "2026-12-14T22:15:18.530169+00:00",
+      "fetched_at": "2026-12-15T16:39:02.207226+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -347,7 +554,7 @@
       "published_at": "2026-12-14T05:00:00+00:00",
       "publication_date": "2026-12-14",
       "publication_precision": "date",
-      "fetched_at": "2026-12-14T22:15:18.530169+00:00",
+      "fetched_at": "2026-12-15T16:39:02.207226+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -359,7 +566,7 @@
       "published_at": "2026-12-14T05:00:00+00:00",
       "publication_date": "2026-12-14",
       "publication_precision": "date",
-      "fetched_at": "2026-12-14T22:15:18.530169+00:00",
+      "fetched_at": "2026-12-15T16:39:02.207226+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -371,7 +578,7 @@
       "published_at": "2026-12-14T05:00:00+00:00",
       "publication_date": "2026-12-14",
       "publication_precision": "date",
-      "fetched_at": "2026-12-14T22:15:18.530169+00:00",
+      "fetched_at": "2026-12-15T16:39:02.207226+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
