@@ -7,6 +7,7 @@ from awne.collector import feed_items, FetchError
 from awne.v2 import Rehearsal, check_copy, similar
 from awne.verified import original, ORIGIN
 from awne.render import slug_for
+from awne.publication import GuardedEngine
 from awne.editorial import unpack
 from awne.submission import stage
 from awpe import test_engine as fixture
@@ -29,7 +30,8 @@ class Trial(unittest.TestCase):
     history = fixture.EngineTest.history
 
     def setUp(self):
-        fixture.EngineTest.setUp(self)
+        with patch.object(fixture, "Engine", GuardedEngine):
+            fixture.EngineTest.setUp(self)
         self.at = datetime.fromtimestamp(self.now, JST)
         self.queue.mkdir()
         git(self.queue, "init")
