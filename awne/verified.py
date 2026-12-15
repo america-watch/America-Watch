@@ -6,6 +6,7 @@ from urllib.error import HTTPError
 from urllib.request import build_opener, HTTPRedirectHandler, Request
 from urllib.robotparser import RobotFileParser
 
+from awne import energy
 from awne.collector import AGENT, MAX_BYTES, FetchError
 from awne.packet import excluded, normalized_title
 
@@ -89,16 +90,25 @@ class Release(HTMLParser):
             self.parts[-1] += data
 
 
-def original(row, request=read):
+def approved_origin(row):
     url = row["url"]
     match = RELEASE.fullmatch(url)
-    justice = row["source"] == "Department of Justice" and bool(OPA.fullmatch(url))
+    justice = (row["source"] == "Department of Justice" and bool(OPA.fullmatch(url))
+               and re.search(r"\b(?:indictment|indicted|charged)\b", row["title"], re.I)
+               and not re.search(r"\b(?:sentenced|convicted|acquitted|dismissed|pleads?|pleaded)\b", row["title"], re.I))
     fed = (row["source"] == "Federal Reserve" and match
            and match[1] == row["published_at"][:10].replace("-", "")
            and row["title"] == "Federal Reserve issues FOMC statement")
-    if excluded(row["source"], url) or not (justice or fed):
+    eia = row["source"] == energy.NAME and energy.ARTICLE.fullmatch(url)
+    if excluded(row["source"], url) or not (justice or fed or eia):
         raise FetchError("policy_hold")
-    origin = JUSTICE if justice else ORIGIN
+    return energy.ORIGIN if eia else JUSTICE if justice else ORIGIN
+
+
+def original(row, request=read):
+    origin = approved_origin(row)
+    url = row["url"]
+    justice = origin == JUSTICE
     robots = RobotFileParser()
     try:
         rules = request(origin + "/robots.txt")
@@ -109,6 +119,8 @@ def original(row, request=read):
     robots.parse(rules.splitlines())
     if not robots.can_fetch(AGENT, url) or robots.crawl_delay(AGENT) or robots.request_rate(AGENT):
         raise FetchError("robots_hold")
+    if origin == energy.ORIGIN:
+        return energy.extract(row, request(url))
     page = Release(justice)
     page.feed(request(url))
     page.close()
@@ -138,7 +150,7 @@ def fetch_reason(error):
     """Only publish known failure labels, never remote messages or response bodies."""
     allowed = {"redirect_hold", "unexpected_response", "too_large", "ambiguous_body",
                "unexpected_markup", "policy_hold", "robots_unavailable", "robots_hold",
-               "unsupported_release", "missing_date", "incomplete_or_restricted", "empty_body"}
+               "unsupported_release", "missing_date", "date_mismatch", "missing_credit", "incomplete_or_restricted", "empty_body"}
     if isinstance(error, FetchError) and str(error) in allowed:
         return str(error)
     if isinstance(error, HTTPError):
