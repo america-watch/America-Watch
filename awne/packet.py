@@ -36,7 +36,7 @@ def identity(url):
     return sha256(source_identity(url).encode()).hexdigest()[:24]
 
 
-def build(site, snapshot, inbox, queue, ledger, now):
+def build(site, snapshot, inbox, queue, ledger, now, *, history=None):
     """Return an editorial packet, failing closed if a required snapshot is unavailable."""
     day = now.astimezone(JST).date()
     expires = min(now + timedelta(hours=2),
@@ -67,6 +67,8 @@ def build(site, snapshot, inbox, queue, ledger, now):
     delivered = [dict(record["row"], story_id=record["story"])
                  for record in ledger["articles"].values()]
     rows = published + queued + received + delivered
+    if history is not None:
+        history.extend(rows)
     sources = published_sources(site)
     for row in rows:
         urls = row.get("verified_sources") or ([row["source_url"]] if row.get("source_url") else [])

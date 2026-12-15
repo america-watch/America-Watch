@@ -245,6 +245,7 @@ class Trial(unittest.TestCase):
                 source.update(url=f"https://example.org/story-{day}-{hour}",
                               published_at=now.isoformat(), title=f"Test {day} {hour}")
                 bot = self.connect()
+                editor.return_value = dict(COPY, title=f"仮想時計の試験記事 {day}-{hour}")
                 preview = bot.cycle(lambda: self.inputs, fixture.CONFIG, editor, lambda: now,
                                     lambda _: "Synthetic source for a clock test")
                 if hour >= 12:
