@@ -185,3 +185,80 @@ class Trial(unittest.TestCase):
         packet, text = self.bot.prepare(self.inputs, self.at, fetch)
         self.bot.edit(packet, text, Mock(side_effect=ValueError(text)), lambda: self.at)
         self.assertNotIn(b"Synthetic", self.path.read_bytes())
+
+    def tick(self, bot, editor, minutes=0, reader=fetch):
+        return bot.cycle(lambda: self.inputs, fixture.CONFIG, editor,
+                         lambda: self.at + timedelta(minutes=minutes), reader)
+
+    def test_crash_lease_and_recovery(self):
+        editor = Mock(side_effect=[SystemExit(), COPY])
+        with self.assertRaises(SystemExit):
+            self.tick(self.bot, editor)
+        second = self.connect()
+        self.assertIsNone(self.tick(second, editor, 6))
+        self.assertEqual(editor.call_count, 1)
+        validated = self.tick(second, editor, 8)
+        self.assertEqual(validated[0]["title"], COPY["title"])
+        self.assertEqual(self.tick(self.bot, editor, 9), validated)
+        self.assertEqual(editor.call_count, 2)
+        item, (manifest, _) = validated
+        write_json(self.inbox / (manifest["path"].split("/")[-1][:-5] + ".json"), item)
+        self.assertIsNone(self.tick(second, editor, 10))
+        self.assertEqual(second.db.execute("SELECT state FROM jobs").fetchone(), ("HANDOFF_SEEN",))
+
+    def test_crash_twice_never_calls_again(self):
+        editor = Mock(side_effect=SystemExit)
+        for minute in [0, 8]:
+            with self.assertRaises(SystemExit):
+                self.tick(self.connect(), editor, minute)
+        self.assertIsNone(self.tick(self.connect(), editor, 16))
+        self.assertEqual(editor.call_count, 2)
+        self.assertEqual(self.bot.db.execute("SELECT state,attempts FROM jobs").fetchone(), ("HOLD", 2))
+
+    def test_changed_source_after_timeout(self):
+        editor = Mock(side_effect=TimeoutError)
+        self.assertIsNone(self.tick(self.bot, editor))
+        self.assertIsNone(self.tick(self.connect(), editor, 2, lambda r: fetch(r) + "changed"))
+        editor.assert_called_once()
+        self.assertEqual(self.bot.db.execute("SELECT state FROM jobs").fetchone(), ("HOLD",))
+
+    def test_validation_recovery_without_source_or_editor(self):
+        editor = Mock(return_value=COPY)
+        with patch("awne.v2.render", side_effect=OSError), self.assertRaises(OSError):
+            self.tick(self.bot, editor)
+        reader = Mock(side_effect=AssertionError)
+        self.assertEqual(self.tick(self.connect(), editor, 1, reader)[0]["summary"], COPY["summary"])
+        editor.assert_called_once()
+        reader.assert_not_called()
+        self.assertIsNone(self.tick(self.bot, editor, 121))
+        self.assertEqual(self.bot.db.execute("SELECT state FROM jobs").fetchone(), ("HOLD",))
+
+    def test_virtual_three_days(self):
+        # Advance a test clock, not an elapsed-time soak test.
+        editor = Mock(return_value=COPY)
+        written = []
+        for day in range(3):
+            for hour in range(24):
+                now = self.at.replace(hour=0) + timedelta(days=day, hours=hour, minutes=7)
+                self.snapshot["checked_at"] = now.isoformat()
+                source = self.snapshot["candidates"][0]
+                source.update(url=f"https://example.org/story-{day}-{hour}",
+                              published_at=now.isoformat(), title=f"Test {day} {hour}")
+                bot = self.connect()
+                preview = bot.cycle(lambda: self.inputs, fixture.CONFIG, editor, lambda: now,
+                                    lambda _: "Synthetic source for a clock test")
+                if hour >= 12:
+                    self.assertIsNone(preview)
+                    continue
+                item, (manifest, _) = preview
+                self.assertEqual(manifest["date"], now.date().isoformat())
+                write_json(self.inbox / (manifest["path"].split("/")[-1][:-5] + ".json"), item)
+                written.append(manifest["path"])
+        self.assertEqual(len(set(written)), 36)
+        self.assertEqual(editor.call_count, 36)
+        self.assertEqual(self.bot.db.execute(
+            "SELECT COUNT(*) FROM jobs WHERE state='HANDOFF_SEEN'").fetchone(), (36,))
+
+    def test_untrusted_fetch_error_is_not_logged(self):
+        self.tick(self.bot, Mock(), reader=Mock(side_effect=FetchError("PRIVATE CONTENT")))
+        self.assertNotIn(b"PRIVATE CONTENT", self.path.read_bytes())

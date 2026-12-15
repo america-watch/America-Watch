@@ -132,3 +132,15 @@ def original(row, request=read):
             or re.search("copyright|subscribe to|sign in|paywall", body, re.I)):
         raise FetchError("incomplete_or_restricted")
     return body
+
+
+def fetch_reason(error):
+    """Only publish known failure labels, never remote messages or response bodies."""
+    allowed = {"redirect_hold", "unexpected_response", "too_large", "ambiguous_body",
+               "unexpected_markup", "policy_hold", "robots_unavailable", "robots_hold",
+               "unsupported_release", "missing_date", "incomplete_or_restricted", "empty_body"}
+    if isinstance(error, FetchError) and str(error) in allowed:
+        return str(error)
+    if isinstance(error, HTTPError):
+        return f"http_{error.code}" if isinstance(error.code, int) else "http_error"
+    return type(error).__name__

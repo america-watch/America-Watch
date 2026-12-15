@@ -122,3 +122,119 @@ test_pipeline (awne.test_v2.Trial.test_pipeline) ... ok
 Ran 1 test in 0.522s
 
 OK
+
+Round 2 — offline unit and integration tests
+test_access_hold_stays_off_network_in_collection_and_probe (awne.test_awne.CollectorTest.test_access_hold_stays_off_network_in_collection_and_probe) ... ok
+test_federal_register_is_date_only_and_requires_overlap_review (awne.test_awne.CollectorTest.test_federal_register_is_date_only_and_requires_overlap_review) ... ok
+test_federal_register_pdf_and_article_share_source_identity (awne.test_awne.CollectorTest.test_federal_register_pdf_and_article_share_source_identity) ... ok
+test_feed_timeout_is_isolated_and_retried (awne.test_awne.CollectorTest.test_feed_timeout_is_isolated_and_retried) ... ok
+test_tracking_removed_and_expired_candidates_dropped (awne.test_awne.CollectorTest.test_tracking_removed_and_expired_candidates_dropped) ... ok
+test_atomic_and_idempotent_handoff (awne.test_awne.IntakeTest.test_atomic_and_idempotent_handoff) ... ok
+test_bad_sources_and_daily_limit (awne.test_awne.IntakeTest.test_bad_sources_and_daily_limit) ... ok
+test_conflicting_push_preserves_draft_and_can_restage (awne.test_awne.IntakeTest.test_conflicting_push_preserves_draft_and_can_restage) ... ok
+test_malformed_manifest_and_bad_metadata_are_held (awne.test_awne.IntakeTest.test_malformed_manifest_and_bad_metadata_are_held) ... ok
+test_processed_transfer_is_skipped_before_parsing (awne.test_awne.IntakeTest.test_processed_transfer_is_skipped_before_parsing) ... ok
+test_single_transfer_expands_and_validates (awne.test_awne.IntakeTest.test_single_transfer_expands_and_validates) ... ok
+test_candidate_store_initializes_and_keeps_previous_snapshot (awne.test_awne.ProductionTest.test_candidate_store_initializes_and_keeps_previous_snapshot) ... ok
+test_no_candidate_push_for_timestamp_only_changes (awne.test_awne.ProductionTest.test_no_candidate_push_for_timestamp_only_changes) ... ok
+test_packet_intake_recovers_saved_draft_once_from_packet_history (awne.test_awne.ProductionTest.test_packet_intake_recovers_saved_draft_once_from_packet_history) ... AWNE: candidate snapshot unchanged; no Git update
+{"staged": ["news/2026-12-15-source-first.html"], "held": {"2026-12-15-source-second": "packet_submission_limit"}}
+{"admitted": ["news/2026-12-15-source-first.html"]}
+{"staged": [], "held": {"2026-12-15-source-second": "packet_submission_limit"}}
+::warning::news/2026-12-15-source-first.html published public_bytes_differ
+::warning::news/2026-12-15-source-first.html published public_bytes_differ
+ok
+test_packet_request_is_bound_to_head_and_deduplicated (awne.test_awne.ProductionTest.test_packet_request_is_bound_to_head_and_deduplicated) ... ok
+test_production_gate_keeps_each_job_independent (awne.test_awne.ProductionTest.test_production_gate_keeps_each_job_independent) ... ok
+test_production_intake_reads_only_the_new_inbox_and_preserves_trial (awne.test_awne.ProductionTest.test_production_intake_reads_only_the_new_inbox_and_preserves_trial) ... ok
+test_lightweight_inbox_renders_and_validates_for_awpe (awne.test_packet.PacketTest.test_lightweight_inbox_renders_and_validates_for_awpe) ... ok
+test_packet_excludes_blocked_and_duplicate_sources (awne.test_packet.PacketTest.test_packet_excludes_blocked_and_duplicate_sources) ... ok
+test_bound_retry (awne.test_v2.Trial.test_bound_retry) ... ok
+test_busy_writer_and_midnight (awne.test_v2.Trial.test_busy_writer_and_midnight) ... ok
+test_capacity_change_and_restart (awne.test_v2.Trial.test_capacity_change_and_restart) ... ok
+test_changed_source_after_timeout (awne.test_v2.Trial.test_changed_source_after_timeout) ... ok
+test_copy_and_topic (awne.test_v2.Trial.test_copy_and_topic) ... ok
+test_crash_lease_and_recovery (awne.test_v2.Trial.test_crash_lease_and_recovery) ... ok
+test_crash_twice_never_calls_again (awne.test_v2.Trial.test_crash_twice_never_calls_again) ... ok
+test_expiry (awne.test_v2.Trial.test_expiry) ... ok
+test_justice_release (awne.test_v2.Trial.test_justice_release) ... ok
+test_missing_decision (awne.test_v2.Trial.test_missing_decision) ... ok
+test_next_source_after_failure (awne.test_v2.Trial.test_next_source_after_failure) ... ok
+test_no_snippet_fallback (awne.test_v2.Trial.test_no_snippet_fallback) ... ok
+test_pipeline (awne.test_v2.Trial.test_pipeline) ... ok
+test_robots_paywall_and_exclusions (awne.test_v2.Trial.test_robots_paywall_and_exclusions) ... ok
+test_untrusted_fetch_error_is_not_logged (awne.test_v2.Trial.test_untrusted_fetch_error_is_not_logged) ... ok
+test_untrusted_model_error_is_not_logged (awne.test_v2.Trial.test_untrusted_model_error_is_not_logged) ... ok
+test_validation_recovery_without_source_or_editor (awne.test_v2.Trial.test_validation_recovery_without_source_or_editor) ... ok
+test_virtual_three_days (awne.test_v2.Trial.test_virtual_three_days) ... ok
+test_wrong_model (awne.test_v2.Trial.test_wrong_model) ... ok
+test_incomplete_and_unfamiliar_statements (awne.test_facts.BriefTest.test_incomplete_and_unfamiliar_statements) ... ok
+test_majority_and_alternative (awne.test_facts.BriefTest.test_majority_and_alternative) ... ok
+test_nonbreaking_hyphen_and_hold_vote (awne.test_facts.BriefTest.test_nonbreaking_hyphen_and_hold_vote) ... ok
+test_charge_and_presumption (awne.test_facts.FactsTest.test_charge_and_presumption) ... ok
+test_dissent_is_not_decision (awne.test_facts.FactsTest.test_dissent_is_not_decision) ... ok
+test_equivalent_units (awne.test_facts.FactsTest.test_equivalent_units) ... ok
+test_metrics_do_not_leak_untrusted_text (awne.test_facts.FactsTest.test_metrics_do_not_leak_untrusted_text) ... ok
+test_other_decisions (awne.test_facts.FactsTest.test_other_decisions) ... ok
+test_wrong_range (awne.test_facts.FactsTest.test_wrong_range) ... ok
+test_multiple_quota_headers_and_retry_after (awpe.test_engine.BufferTest.test_multiple_quota_headers_and_retry_after) ... ok
+test_mutation_error_message_is_not_exposed (awpe.test_engine.BufferTest.test_mutation_error_message_is_not_exposed) ... ok
+test_quota_window_is_matched_by_policy_duration (awpe.test_engine.BufferTest.test_quota_window_is_matched_by_policy_duration) ... ok
+test_ambiguous_push_with_checkpoint_already_present_is_success (awpe.test_engine.CheckpointTest.test_ambiguous_push_with_checkpoint_already_present_is_success) ... ok
+test_conflict_does_not_overwrite_newer_remote (awpe.test_engine.CheckpointTest.test_conflict_does_not_overwrite_newer_remote) ... ok
+test_transport_retry_only_when_remote_still_at_parent (awpe.test_engine.CheckpointTest.test_transport_retry_only_when_remote_still_at_parent) ... ok
+test_production_requires_both_reviewed_flags_and_honors_emergency_stop (awpe.test_engine.CutoverTest.test_production_requires_both_reviewed_flags_and_honors_emergency_stop) ... ok
+test_429_retries_after_cooldown (awpe.test_engine.EngineTest.test_429_retries_after_cooldown) ... {"packet": "test", "eligible": 0, "hold_reason": "NO_CANDIDATE"}
+{"request_id": "request-test-01", "packet_commit": "1852be96fcd7add7074d915bfef8265930977c35"}
+{"request_id": "request-test-01", "status": "already_processed", "packet_commit": "1852be96fcd7add7074d915bfef8265930977c35"}
+{"staged": ["news/2026-12-15-real-test.html"], "held": {"2026-12-15-rehearsal": "rehearsal_draft"}}
+{"admitted": ["news/2026-12-15-real-test.html"]}
+{"staged": [], "held": {"2026-12-15-rehearsal": "rehearsal_draft"}}
+{"staged": ["news/2026-12-15-missed-event.html"], "held": {"2026-12-15-rehearsal": "rehearsal_draft"}}
+{"admitted": ["news/2026-12-15-missed-event.html"]}
+::warning::buffer_http_429
+::warning::news/2026-12-04-test.html published buffer_http_429
+ok
+test_atomic_publish_before_delivery_and_rerun (awpe.test_engine.EngineTest.test_atomic_publish_before_delivery_and_rerun) ... ok
+test_canonical_and_source_link_are_required (awpe.test_engine.EngineTest.test_canonical_and_source_link_are_required) ... ok
+test_crash_after_mutation_waits_without_retry (awpe.test_engine.EngineTest.test_crash_after_mutation_waits_without_retry) ... ::warning::news/2026-12-04-test.html unknown buffer_history_no_match
+ok
+test_deleted_ledger_cannot_be_used (awpe.test_engine.EngineTest.test_deleted_ledger_cannot_be_used) ... ok
+test_key_expiry_stops_engine (awpe.test_engine.EngineTest.test_key_expiry_stops_engine) ... ::warning::Buffer API key expiry 2026-12-04 (0 JST days remaining)
+ok
+test_known_async_failure_retries_same_id_once_then_uses_next_article (awpe.test_engine.EngineTest.test_known_async_failure_retries_same_id_once_then_uses_next_article) ... ::warning::news/2026-12-04-test.html held buffer_post_error
+ok
+test_legacy_index_path_blocked (awpe.test_engine.EngineTest.test_legacy_index_path_blocked) ... ::warning::Queue submission HOLD (duplicate_article_or_story)
+ok
+test_pages_build_request_error_leaves_existing_retry (awpe.test_engine.EngineTest.test_pages_build_request_error_leaves_existing_retry) ... ::warning::news/2026-12-04-test.html published public_bytes_differ
+::error::pages_build_http_503
+ok
+test_pages_catches_up_in_same_run_before_buffer_send (awpe.test_engine.EngineTest.test_pages_catches_up_in_same_run_before_buffer_send) ... ::warning::news/2026-12-04-test.html published public_bytes_differ
+ok
+test_public_lag_requests_build_and_blocks_buffer (awpe.test_engine.EngineTest.test_public_lag_requests_build_and_blocks_buffer) ... ::warning::news/2026-12-04-test.html published public_bytes_differ
+::warning::news/2026-12-04-test.html published public_bytes_differ
+ok
+test_public_verifier_rejects_modified_local_html (awpe.test_engine.EngineTest.test_public_verifier_rejects_modified_local_html) ... ok
+test_recovers_after_main_push_before_ledger_update (awpe.test_engine.EngineTest.test_recovers_after_main_push_before_ledger_update) ... ok
+test_shared_and_local_api_budgets (awpe.test_engine.EngineTest.test_shared_and_local_api_budgets) ... ::warning::Buffer dispatch HOLD (shared quota unavailable or reserved)
+ok
+test_two_per_run_and_jst_daily_limit (awpe.test_engine.EngineTest.test_two_per_run_and_jst_daily_limit) ... ok
+test_two_publications_share_one_ledger_checkpoint (awpe.test_engine.EngineTest.test_two_publications_share_one_ledger_checkpoint) ... ok
+test_uncertain_retry_does_not_repeat_mutation (awpe.test_engine.EngineTest.test_uncertain_retry_does_not_repeat_mutation) ... ::warning::buffer_transport_or_json
+::warning::news/2026-12-04-test.html unknown buffer_transport_or_json
+::warning::news/2026-12-04-test.html held buffer_post_error
+ok
+test_unknown_response_is_reconciled_without_resend (awpe.test_engine.EngineTest.test_unknown_response_is_reconciled_without_resend) ... ::warning::buffer_transport_or_json
+::warning::news/2026-12-04-test.html unknown buffer_transport_or_json
+::warning::news/2026-12-04-test.html unknown buffer_history_no_match
+ok
+test_unverified_source_blocked (awpe.test_engine.EngineTest.test_unverified_source_blocked) ... ::warning::Queue submission HOLD (missing_verified_sources)
+ok
+test_x_budget_with_long_japanese_and_ascii (awpe.test_engine.EngineTest.test_x_budget_with_long_japanese_and_ascii) ... ok
+test_x_formatter_avoids_duplicate_text_and_extra_link (awpe.test_engine.EngineTest.test_x_formatter_avoids_duplicate_text_and_extra_link) ... ok
+test_x_post_sends_article_summary_with_link (awpe.test_engine.EngineTest.test_x_post_sends_article_summary_with_link) ... ok
+
+----------------------------------------------------------------------
+Ran 76 tests in 60.587s
+
+OK
