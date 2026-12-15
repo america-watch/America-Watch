@@ -38,7 +38,7 @@ def check_copy(copy, text):
 
 
 def edit_reason(exc):
-    safe = {"energy_evidence_missing", "energy_conflict", "energy_unverified_copy",
+    safe = {"unsupported_number", "sentence_mismatch", "energy_evidence_missing", "energy_conflict", "energy_unverified_copy",
             "invalid_copy", "invalid_paragraphs", "invalid_text", "source_overlap",
             "missing_rate_cut", "missing_charge_status", "missing_japanese_prose",
             "ambiguous_decision", "missing_rate_hike", "missing_target_range",

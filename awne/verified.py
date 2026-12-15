@@ -6,7 +6,8 @@ from urllib.error import HTTPError
 from urllib.request import build_opener, HTTPRedirectHandler, Request
 from urllib.robotparser import RobotFileParser
 
-from awne import energy
+from awne import energy, nasa
+from awne.facts import prison_months
 from awne.collector import AGENT, MAX_BYTES, FetchError
 from awne.packet import excluded, normalized_title
 
@@ -92,10 +93,15 @@ class Release(HTMLParser):
 
 def approved_origin(row):
     url = row["url"]
+    if row["source"] == nasa.NAME and nasa.URL.fullmatch(url):
+        return nasa.ORIGIN
     match = RELEASE.fullmatch(url)
     justice = (row["source"] == "Department of Justice" and bool(OPA.fullmatch(url))
                and re.search(r"\b(?:indictment|indicted|charged)\b", row["title"], re.I)
                and not re.search(r"\b(?:sentenced|convicted|acquitted|dismissed|pleads?|pleaded)\b", row["title"], re.I))
+    if (row["source"] == "Department of Justice" and OPA.fullmatch(url)
+            and " sentenced for " in row["title"].casefold()):
+        justice = True
     fed = (row["source"] == "Federal Reserve" and match
            and match[1] == row["published_at"][:10].replace("-", "")
            and row["title"] == "Federal Reserve issues FOMC statement")
@@ -119,6 +125,8 @@ def original(row, request=read):
     robots.parse(rules.splitlines())
     if not robots.can_fetch(AGENT, url) or robots.crawl_delay(AGENT) or robots.request_rate(AGENT):
         raise FetchError("robots_hold")
+    if origin == nasa.ORIGIN:
+        return nasa.extract(row, request(url))
     if origin == energy.ORIGIN:
         return energy.extract(row, request(url))
     page = Release(justice)
@@ -128,7 +136,12 @@ def original(row, request=read):
     if justice:
         title = "Office of Public Affairs | " + row["title"] + " | United States Department of Justice"
         day = page.date
-        if len(page.parts) < 3 or not re.search(r"indictment|charged", body, re.I):
+        sentencing = " sentenced for " in row["title"].casefold()
+        if sentencing and not prison_months(body):
+            raise FetchError("unsupported_release")
+        if not sentencing and prison_months(body):
+            raise FetchError("unsupported_release")
+        if len(page.parts) < 3 or (not sentencing and not re.search(r"indictment|charged", body, re.I)):
             raise FetchError("unsupported_release")
     else:
         title = "Federal Reserve Board - " + row["title"]

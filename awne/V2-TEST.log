@@ -828,3 +828,186 @@ test_x_post_sends_article_summary_with_link (test_engine.EngineTest.test_x_post_
 Ran 29 tests in 10.100s
 
 OK
+
+Round 7 — isolated individual private editing trials (after parser and eligibility fixes)
+{"jst": "2026-12-16", "candidate": "78fd77c2905aa798c1fd7581", "edits": 1, "local_html_bytes": 2877, "cumulative_mock_sends": 1, "rerun_sends": 0}
+{"jst": "2026-12-16", "candidate": "b19ba3fb57d0a65d60e324d0", "edits": 1, "local_html_bytes": 2986, "cumulative_mock_sends": 1, "rerun_sends": 0}
+{"jst": "2026-12-16", "candidate": "f713cad26e4481b829f0b87a", "edits": 1, "local_html_bytes": 2872, "cumulative_mock_sends": 1, "rerun_sends": 0}
+
+Round 7 — offline tests
+test_access_hold_stays_off_network_in_collection_and_probe (test_awne.CollectorTest.test_access_hold_stays_off_network_in_collection_and_probe) ... ok
+test_federal_register_is_date_only_and_requires_overlap_review (test_awne.CollectorTest.test_federal_register_is_date_only_and_requires_overlap_review) ... ok
+test_federal_register_pdf_and_article_share_source_identity (test_awne.CollectorTest.test_federal_register_pdf_and_article_share_source_identity) ... ok
+test_feed_timeout_is_isolated_and_retried (test_awne.CollectorTest.test_feed_timeout_is_isolated_and_retried) ... ok
+test_tracking_removed_and_expired_candidates_dropped (test_awne.CollectorTest.test_tracking_removed_and_expired_candidates_dropped) ... ok
+test_atomic_and_idempotent_handoff (test_awne.IntakeTest.test_atomic_and_idempotent_handoff) ... ok
+test_bad_sources_and_daily_limit (test_awne.IntakeTest.test_bad_sources_and_daily_limit) ... ok
+test_conflicting_push_preserves_draft_and_can_restage (test_awne.IntakeTest.test_conflicting_push_preserves_draft_and_can_restage) ... ok
+test_malformed_manifest_and_bad_metadata_are_held (test_awne.IntakeTest.test_malformed_manifest_and_bad_metadata_are_held) ... ok
+test_processed_transfer_is_skipped_before_parsing (test_awne.IntakeTest.test_processed_transfer_is_skipped_before_parsing) ... ok
+test_single_transfer_expands_and_validates (test_awne.IntakeTest.test_single_transfer_expands_and_validates) ... ok
+test_candidate_store_initializes_and_keeps_previous_snapshot (test_awne.ProductionTest.test_candidate_store_initializes_and_keeps_previous_snapshot) ... ok
+test_no_candidate_push_for_timestamp_only_changes (test_awne.ProductionTest.test_no_candidate_push_for_timestamp_only_changes) ... ok
+test_packet_intake_recovers_saved_draft_once_from_packet_history (test_awne.ProductionTest.test_packet_intake_recovers_saved_draft_once_from_packet_history) ... AWNE: candidate snapshot unchanged; no Git update
+{"staged": ["news/2026-12-16-source-first.html"], "held": {"2026-12-16-source-second": "packet_submission_limit"}}
+{"admitted": ["news/2026-12-16-source-first.html"]}
+{"staged": [], "held": {"2026-12-16-source-second": "packet_submission_limit"}}
+::warning::news/2026-12-16-source-first.html published public_bytes_differ
+::warning::news/2026-12-16-source-first.html published public_bytes_differ
+ok
+test_packet_request_is_bound_to_head_and_deduplicated (test_awne.ProductionTest.test_packet_request_is_bound_to_head_and_deduplicated) ... ok
+test_production_gate_keeps_each_job_independent (test_awne.ProductionTest.test_production_gate_keeps_each_job_independent) ... ok
+test_production_intake_reads_only_the_new_inbox_and_preserves_trial (test_awne.ProductionTest.test_production_intake_reads_only_the_new_inbox_and_preserves_trial) ... ok
+test_closed_url_policy (test_energy.EnergyTest.test_closed_url_policy) ... ok
+test_comparison_and_status (test_energy.EnergyTest.test_comparison_and_status) ... ok
+test_credit_and_graphics_excluded (test_energy.EnergyTest.test_credit_and_graphics_excluded) ... ok
+test_missing_feed_case_never_fetches_article (test_energy.EnergyTest.test_missing_feed_case_never_fetches_article) ... ok
+test_old_charge_in_sentencing_story_is_not_a_new_indictment (test_energy.EnergyTest.test_old_charge_in_sentencing_story_is_not_a_new_indictment) ... ok
+test_page_binding (test_energy.EnergyTest.test_page_binding) ... ok
+test_policy_before_packet_limit (test_energy.EnergyTest.test_policy_before_packet_limit) ... ok
+test_incomplete_and_unfamiliar_statements (test_facts.BriefTest.test_incomplete_and_unfamiliar_statements) ... ok
+test_majority_and_alternative (test_facts.BriefTest.test_majority_and_alternative) ... ok
+test_nonbreaking_hyphen_and_hold_vote (test_facts.BriefTest.test_nonbreaking_hyphen_and_hold_vote) ... ok
+test_charge_and_presumption (test_facts.FactsTest.test_charge_and_presumption) ... ok
+test_dissent_is_not_decision (test_facts.FactsTest.test_dissent_is_not_decision) ... ok
+test_equivalent_units (test_facts.FactsTest.test_equivalent_units) ... ok
+test_metrics_do_not_leak_untrusted_text (test_facts.FactsTest.test_metrics_do_not_leak_untrusted_text) ... ok
+test_other_decisions (test_facts.FactsTest.test_other_decisions) ... ok
+test_wrong_range (test_facts.FactsTest.test_wrong_range) ... ok
+test_lightweight_inbox_renders_and_validates_for_awpe (test_packet.PacketTest.test_lightweight_inbox_renders_and_validates_for_awpe) ... ok
+test_packet_excludes_blocked_and_duplicate_sources (test_packet.PacketTest.test_packet_excludes_blocked_and_duplicate_sources) ... ok
+test_mock_private_delivery (test_private_trial.PrivateTest.test_mock_private_delivery) ... ok
+test_nasa_text (test_private_trial.PrivateTest.test_nasa_text) ... ok
+test_no_fallback (test_private_trial.PrivateTest.test_no_fallback) ... ok
+test_private_only (test_private_trial.PrivateTest.test_private_only) ... ok
+test_sentence_is_not_an_indictment (test_private_trial.PrivateTest.test_sentence_is_not_an_indictment) ... ok
+test_unsupported_values (test_private_trial.PrivateTest.test_unsupported_values) ... ok
+test_clock_rolls_over_during_screening (test_publication.PublicationTest.test_clock_rolls_over_during_screening) ... {"packet": "test", "eligible": 0, "hold_reason": "NO_CANDIDATE"}
+{"request_id": "request-test-01", "packet_commit": "ee5a14f8e8de574ffe8d4d0de23de832471592fd"}
+{"request_id": "request-test-01", "status": "already_processed", "packet_commit": "ee5a14f8e8de574ffe8d4d0de23de832471592fd"}
+{"staged": ["news/2026-12-16-real-test.html"], "held": {"2026-12-16-rehearsal": "rehearsal_draft"}}
+{"admitted": ["news/2026-12-16-real-test.html"]}
+{"staged": [], "held": {"2026-12-16-rehearsal": "rehearsal_draft"}}
+{"staged": ["news/2026-12-16-missed-event.html"], "held": {"2026-12-16-rehearsal": "rehearsal_draft"}}
+{"admitted": ["news/2026-12-16-missed-event.html"]}
+::warning::news/2026-12-04-test.html held publication_day_changed
+ok
+test_conflict_loses_last_slot (test_publication.PublicationTest.test_conflict_loses_last_slot) ... ::warning::V2 main advanced, rechecking publication once
+::warning::news/2026-12-04-test.html held publication_daily_limit
+ok
+test_conflict_retries_once_if_room (test_publication.PublicationTest.test_conflict_retries_once_if_room) ... ::warning::V2 main advanced, rechecking publication once
+ok
+test_day_boundary (test_publication.PublicationTest.test_day_boundary) ... ::warning::news/2026-12-04-test.html staged jst_boundary
+::warning::news/2026-12-04-test.html held publication_day_changed
+ok
+test_ledger_changes_before_publication (test_publication.PublicationTest.test_ledger_changes_before_publication) ... ok
+test_limit_after_admission (test_publication.PublicationTest.test_limit_after_admission) ... ::warning::news/2026-12-04-test.html held publication_daily_limit
+ok
+test_lost_main_ack_recovers_from_remote (test_publication.PublicationTest.test_lost_main_ack_recovers_from_remote) ... ok
+test_recovery_even_at_limit (test_publication.PublicationTest.test_recovery_even_at_limit) ... ok
+test_same_topic_appears_after_staging (test_publication.PublicationTest.test_same_topic_appears_after_staging) ... ::warning::news/2026-12-04-test.html held publication_possible_duplicate
+ok
+test_source_published_under_other_path (test_publication.PublicationTest.test_source_published_under_other_path) ... ::warning::news/2026-12-04-test.html held publication_duplicate_source
+ok
+test_two_conflicts_leave_durable_staging (test_publication.PublicationTest.test_two_conflicts_leave_durable_staging) ... ::warning::V2 main advanced, rechecking publication once
+ok
+test_two_staged_one_slot (test_publication.PublicationTest.test_two_staged_one_slot) ... ::warning::news/2026-12-04-test-second.html held publication_daily_limit
+ok
+test_restricted_article_never_reaches_staging (test_replay.ReplayTest.test_restricted_article_never_reaches_staging) ... ok
+test_tampered_remote_bytes_prevent_delivery (test_replay.ReplayTest.test_tampered_remote_bytes_prevent_delivery) ... ::warning::news/2024-09-19-source-013762f63e2b871e6e51bdf1.html published public_bytes_differ
+::warning::news/2024-09-19-source-013762f63e2b871e6e51bdf1.html published public_bytes_differ
+ok
+test_three_decisions_on_one_ledger (test_replay.ReplayTest.test_three_decisions_on_one_ledger) ... ok
+test_unknown_delivery_reconciles_from_history (test_replay.ReplayTest.test_unknown_delivery_reconciles_from_history) ... ::warning::buffer_transport_or_json
+::warning::news/2024-09-19-source-013762f63e2b871e6e51bdf1.html unknown buffer_transport_or_json
+::warning::news/2024-09-19-source-013762f63e2b871e6e51bdf1.html unknown buffer_history_no_match
+ok
+test_failure_does_not_store_text (test_soak.SoakTest.test_failure_does_not_store_text) ... ok
+test_interruption_never_replays (test_soak.SoakTest.test_interruption_never_replays) ... ok
+test_no_journal_or_wrong_clock (test_soak.SoakTest.test_no_journal_or_wrong_clock) ... ok
+test_persistent_reservation (test_soak.SoakTest.test_persistent_reservation) ... ok
+test_phases_require_elapsed_time (test_soak.SoakTest.test_phases_require_elapsed_time) ... ok
+test_developments (test_topics.TopicTests.test_developments) ... ok
+test_four_stores_prevent_edit (test_topics.TopicTests.test_four_stores_prevent_edit) ... ok
+test_late_competing_article_retains_draft (test_topics.TopicTests.test_late_competing_article_retains_draft) ... ok
+test_rate_aliases_and_dates (test_topics.TopicTests.test_rate_aliases_and_dates) ... ok
+test_recheck_on_retry_before_second_fetch (test_topics.TopicTests.test_recheck_on_retry_before_second_fetch) ... ok
+test_rewording (test_topics.TopicTests.test_rewording) ... ok
+test_validated_draft_blocks_competing_editor (test_topics.TopicTests.test_validated_draft_blocks_competing_editor) ... ok
+test_bound_retry (test_v2.Trial.test_bound_retry) ... ok
+test_busy_writer_and_midnight (test_v2.Trial.test_busy_writer_and_midnight) ... ok
+test_capacity_change_and_restart (test_v2.Trial.test_capacity_change_and_restart) ... ok
+test_changed_source_after_timeout (test_v2.Trial.test_changed_source_after_timeout) ... ok
+test_copy_and_topic (test_v2.Trial.test_copy_and_topic) ... ok
+test_crash_lease_and_recovery (test_v2.Trial.test_crash_lease_and_recovery) ... ok
+test_crash_twice_never_calls_again (test_v2.Trial.test_crash_twice_never_calls_again) ... ok
+test_expiry (test_v2.Trial.test_expiry) ... ok
+test_justice_release (test_v2.Trial.test_justice_release) ... ok
+test_missing_decision (test_v2.Trial.test_missing_decision) ... ok
+test_next_source_after_failure (test_v2.Trial.test_next_source_after_failure) ... ok
+test_no_snippet_fallback (test_v2.Trial.test_no_snippet_fallback) ... ok
+test_pipeline (test_v2.Trial.test_pipeline) ... ok
+test_robots_paywall_and_exclusions (test_v2.Trial.test_robots_paywall_and_exclusions) ... ok
+test_untrusted_fetch_error_is_not_logged (test_v2.Trial.test_untrusted_fetch_error_is_not_logged) ... ok
+test_untrusted_model_error_is_not_logged (test_v2.Trial.test_untrusted_model_error_is_not_logged) ... ok
+test_validation_recovery_without_source_or_editor (test_v2.Trial.test_validation_recovery_without_source_or_editor) ... ok
+test_virtual_three_days (test_v2.Trial.test_virtual_three_days) ... ok
+test_wrong_model (test_v2.Trial.test_wrong_model) ... ok
+
+----------------------------------------------------------------------
+Ran 88 tests in 21.645s
+
+OK
+test_multiple_quota_headers_and_retry_after (test_engine.BufferTest.test_multiple_quota_headers_and_retry_after) ... ok
+test_mutation_error_message_is_not_exposed (test_engine.BufferTest.test_mutation_error_message_is_not_exposed) ... ok
+test_quota_window_is_matched_by_policy_duration (test_engine.BufferTest.test_quota_window_is_matched_by_policy_duration) ... ok
+test_ambiguous_push_with_checkpoint_already_present_is_success (test_engine.CheckpointTest.test_ambiguous_push_with_checkpoint_already_present_is_success) ... ok
+test_conflict_does_not_overwrite_newer_remote (test_engine.CheckpointTest.test_conflict_does_not_overwrite_newer_remote) ... ok
+test_transport_retry_only_when_remote_still_at_parent (test_engine.CheckpointTest.test_transport_retry_only_when_remote_still_at_parent) ... ok
+test_production_requires_both_reviewed_flags_and_honors_emergency_stop (test_engine.CutoverTest.test_production_requires_both_reviewed_flags_and_honors_emergency_stop) ... ok
+test_429_retries_after_cooldown (test_engine.EngineTest.test_429_retries_after_cooldown) ... ::warning::buffer_http_429
+::warning::news/2026-12-04-test.html published buffer_http_429
+ok
+test_atomic_publish_before_delivery_and_rerun (test_engine.EngineTest.test_atomic_publish_before_delivery_and_rerun) ... ok
+test_canonical_and_source_link_are_required (test_engine.EngineTest.test_canonical_and_source_link_are_required) ... ok
+test_crash_after_mutation_waits_without_retry (test_engine.EngineTest.test_crash_after_mutation_waits_without_retry) ... ::warning::news/2026-12-04-test.html unknown buffer_history_no_match
+ok
+test_deleted_ledger_cannot_be_used (test_engine.EngineTest.test_deleted_ledger_cannot_be_used) ... ok
+test_key_expiry_stops_engine (test_engine.EngineTest.test_key_expiry_stops_engine) ... ::warning::Buffer API key expiry 2026-12-04 (0 JST days remaining)
+ok
+test_known_async_failure_retries_same_id_once_then_uses_next_article (test_engine.EngineTest.test_known_async_failure_retries_same_id_once_then_uses_next_article) ... ::warning::news/2026-12-04-test.html held buffer_post_error
+ok
+test_legacy_index_path_blocked (test_engine.EngineTest.test_legacy_index_path_blocked) ... ::warning::Queue submission HOLD (duplicate_article_or_story)
+ok
+test_pages_build_request_error_leaves_existing_retry (test_engine.EngineTest.test_pages_build_request_error_leaves_existing_retry) ... ::warning::news/2026-12-04-test.html published public_bytes_differ
+::error::pages_build_http_503
+ok
+test_pages_catches_up_in_same_run_before_buffer_send (test_engine.EngineTest.test_pages_catches_up_in_same_run_before_buffer_send) ... ::warning::news/2026-12-04-test.html published public_bytes_differ
+ok
+test_public_lag_requests_build_and_blocks_buffer (test_engine.EngineTest.test_public_lag_requests_build_and_blocks_buffer) ... ::warning::news/2026-12-04-test.html published public_bytes_differ
+::warning::news/2026-12-04-test.html published public_bytes_differ
+ok
+test_public_verifier_rejects_modified_local_html (test_engine.EngineTest.test_public_verifier_rejects_modified_local_html) ... ok
+test_recovers_after_main_push_before_ledger_update (test_engine.EngineTest.test_recovers_after_main_push_before_ledger_update) ... ok
+test_shared_and_local_api_budgets (test_engine.EngineTest.test_shared_and_local_api_budgets) ... ::warning::Buffer dispatch HOLD (shared quota unavailable or reserved)
+ok
+test_two_per_run_and_jst_daily_limit (test_engine.EngineTest.test_two_per_run_and_jst_daily_limit) ... ok
+test_two_publications_share_one_ledger_checkpoint (test_engine.EngineTest.test_two_publications_share_one_ledger_checkpoint) ... ok
+test_uncertain_retry_does_not_repeat_mutation (test_engine.EngineTest.test_uncertain_retry_does_not_repeat_mutation) ... ::warning::buffer_transport_or_json
+::warning::news/2026-12-04-test.html unknown buffer_transport_or_json
+::warning::news/2026-12-04-test.html held buffer_post_error
+ok
+test_unknown_response_is_reconciled_without_resend (test_engine.EngineTest.test_unknown_response_is_reconciled_without_resend) ... ::warning::buffer_transport_or_json
+::warning::news/2026-12-04-test.html unknown buffer_transport_or_json
+::warning::news/2026-12-04-test.html unknown buffer_history_no_match
+ok
+test_unverified_source_blocked (test_engine.EngineTest.test_unverified_source_blocked) ... ::warning::Queue submission HOLD (missing_verified_sources)
+ok
+test_x_budget_with_long_japanese_and_ascii (test_engine.EngineTest.test_x_budget_with_long_japanese_and_ascii) ... ok
+test_x_formatter_avoids_duplicate_text_and_extra_link (test_engine.EngineTest.test_x_formatter_avoids_duplicate_text_and_extra_link) ... ok
+test_x_post_sends_article_summary_with_link (test_engine.EngineTest.test_x_post_sends_article_summary_with_link) ... ok
+
+----------------------------------------------------------------------
+Ran 29 tests in 9.330s
+
+OK

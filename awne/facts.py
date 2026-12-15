@@ -33,7 +33,20 @@ def decision(text):
         raise ValueError("ambiguous_decision") from None
 
 
+def prison_months(text):
+    """Only a single explicit custodial sentence in the opening paragraph."""
+    first = text.split("\n", 1)[0]
+    matches = re.findall(r"\bwas sentenced(?: today)? to ([1-9]\d{0,2}) (months?|years?) in prison\b", first, re.I)
+    if len(matches) != 1 or NOTICE.search(text):
+        return None
+    count, unit = matches[0]
+    return int(count) * (12 if unit.lower().startswith("year") else 1)
+
+
 def guidance(text):
+    term = prison_months(text)
+    if term:
+        return f"\n判決の発表。見出しまたは要約に禁錮{term}カ月と明記。判決の確定や新たな起訴を推測しない。"
     rate = decision(text)
     if rate:
         action, amount, bounds = rate
@@ -62,7 +75,13 @@ def check_facts(parts, text):
             ranges = re.findall(r"(\d+(?:\.\d+)?)\s*%?\s*(?:〜|~|から|[-–])\s*(\d+(?:\.\d+)?)\s*%", lead)
             if {(Fraction(lo), Fraction(hi)) for lo, hi in ranges} != {bounds}:
                 raise ValueError("missing_target_range")
-    if CHARGE.search(text):
+    term = prison_months(text)
+    if term:
+        stated = re.findall(r"(?:禁錮|拘禁刑|懲役)(\d+)カ月", full)
+        if (f"禁錮{term}カ月" not in lead or set(stated) != {str(term)}
+                or re.search("確定|起訴|無罪|執行猶予|求刑", lead)):
+            raise ValueError("sentence_mismatch")
+    elif CHARGE.search(text):
         if "起訴" not in lead or re.search("不起訴|起訴せず|起訴しなかった|起訴を見送", full):
             raise ValueError("missing_charge_status")
         if re.search("有罪判決|有罪が確定|有罪と認定|実刑判決|刑を宣告", full):

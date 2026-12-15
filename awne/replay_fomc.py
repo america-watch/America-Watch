@@ -53,13 +53,19 @@ def run_one(trial, day, index, fetch):
            f"<pubDate>{published.isoformat()}</pubDate></item></channel></rss>")
     rows = feed_items(rss, dict(name="Federal Reserve", category="経済・金融・生活"), ORIGIN, now)
     trial.snapshot.update(checked_at=now.isoformat(), candidates=rows)
-    editor = Mock(side_effect=brief)
+    return process(trial, day, index, fetch, brief, lambda: now)
+
+
+def process(trial, day, index, fetch, compose, clock):
+    editor = Mock(side_effect=compose)
     bot = trial.connect()
     config = trial.engine.config
-    preview = bot.cycle(lambda: trial.inputs, config, editor, lambda: now, fetch)
+    preview = bot.cycle(lambda: trial.inputs, config, editor, clock, fetch)
     if not preview:
         reason = bot.db.execute("SELECT reason FROM events ORDER BY rowid DESC LIMIT 1").fetchone()
         raise RuntimeError(reason[0] if reason else "no_candidate")
+    now = clock()
+    trial.now = int(now.timestamp())
     item, (row, html) = preview
     cid = item["candidate_id"]
     packet = json.loads(bot.db.execute("SELECT packet FROM jobs WHERE id=?", (cid,)).fetchone()[0])
@@ -81,7 +87,7 @@ def run_one(trial, day, index, fetch):
     trial.assertEqual(git_bytes(trial.root, path), html.encode())
     trial.assertEqual(trial.ledger.data["articles"][path]["status"], "sent")
     trial.assertEqual(trial.engine.buffer.send.call_count, index)
-    trial.assertIsNone(trial.connect().cycle(lambda: trial.inputs, config, editor, lambda: now, fetch))
+    trial.assertIsNone(trial.connect().cycle(lambda: trial.inputs, config, editor, clock, fetch))
     editor.assert_called_once()
     return dict(release=day, jst=row["date"], candidate=cid, edits=editor.call_count,
                 local_html_bytes=len(html.encode()), cumulative_mock_sends=index, rerun_sends=0)
