@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-15T16:39:02.207226+00:00",
+  "checked_at": "2026-12-16T07:57:16.368159+00:00",
   "sources": [
     {
       "source": "Federal Reserve",
@@ -39,10 +39,10 @@
       "mode": "collect",
       "feed_url": "https://www.justice.gov/news/rss",
       "feed": "ok",
-      "entries": 2,
-      "dated_entries": 2,
-      "oldest": "2026-12-14T12:00:00+00:00",
-      "newest": "2026-12-14T12:00:00+00:00"
+      "entries": 1,
+      "dated_entries": 1,
+      "oldest": "2026-12-15T12:00:00+00:00",
+      "newest": "2026-12-15T12:00:00+00:00"
     },
     {
       "source": "Department of State",
@@ -149,11 +149,20 @@
   "excluded_published_source": 0,
   "candidates": [
     {
+      "url": "https://www.justice.gov/opa/pr/ohio-missionary-sentenced-33-years-prison-sexually-abusing-children-haiti",
+      "source": "Department of Justice",
+      "title": "Ohio Missionary Sentenced to 33 Years in Prison for Sexually Abusing Children in Haiti",
+      "published_at": "2026-12-15T12:00:00+00:00",
+      "fetched_at": "2026-12-16T07:57:16.368159+00:00",
+      "category": "政治・選挙・司法",
+      "status": "unverified"
+    },
+    {
       "url": "https://wwwnc.cdc.gov/eid/article/33/1/ac-3301_article",
       "source": "CDC EID",
       "title": "The Andean Cotopaxi Landscape and the Invisible Microbial Web",
       "published_at": "2026-12-15T05:00:00+00:00",
-      "fetched_at": "2026-12-15T16:39:02.207226+00:00",
+      "fetched_at": "2026-12-16T07:57:16.368159+00:00",
       "category": "健康・公衆衛生",
       "status": "unverified"
     },
@@ -162,7 +171,7 @@
       "source": "CDC EID",
       "title": "Dermatophilosis Diagnostic Challenges and Potential Underrepresentation of 2026 Outbreak, the Netherlands (Response)",
       "published_at": "2026-12-15T05:00:00+00:00",
-      "fetched_at": "2026-12-15T16:39:02.207226+00:00",
+      "fetched_at": "2026-12-16T07:57:16.368159+00:00",
       "category": "健康・公衆衛生",
       "status": "unverified"
     },
@@ -171,7 +180,7 @@
       "source": "CDC EID",
       "title": "Identification of Novel Mammalborne Orthohantavirus and Mammarenavirus by Deep Metatranscriptomics, Kansas, USA",
       "published_at": "2026-12-15T05:00:00+00:00",
-      "fetched_at": "2026-12-15T16:39:02.207226+00:00",
+      "fetched_at": "2026-12-16T07:57:16.368159+00:00",
       "category": "健康・公衆衛生",
       "status": "unverified"
     },
@@ -180,7 +189,7 @@
       "source": "CDC EID",
       "title": "Avian Influenza A(H7N7) Virus Pneumonia in Duck Farmer, Taiwan, 2026",
       "published_at": "2026-12-15T05:00:00+00:00",
-      "fetched_at": "2026-12-15T16:39:02.207226+00:00",
+      "fetched_at": "2026-12-16T07:57:16.368159+00:00",
       "category": "健康・公衆衛生",
       "status": "unverified"
     },
@@ -189,7 +198,7 @@
       "source": "CDC EID",
       "title": "Differential Viral Etiologies of Skin Lesions during Mpox Outbreaks, Democratic Republic of the Congo, 2023–2024",
       "published_at": "2026-12-15T05:00:00+00:00",
-      "fetched_at": "2026-12-15T16:39:02.207226+00:00",
+      "fetched_at": "2026-12-16T07:57:16.368159+00:00",
       "category": "健康・公衆衛生",
       "status": "unverified"
     },
@@ -200,7 +209,7 @@
       "published_at": "2026-12-15T05:00:00+00:00",
       "publication_date": "2026-12-15",
       "publication_precision": "date",
-      "fetched_at": "2026-12-15T16:39:02.207226+00:00",
+      "fetched_at": "2026-12-16T07:57:16.368159+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -212,7 +221,7 @@
       "published_at": "2026-12-15T05:00:00+00:00",
       "publication_date": "2026-12-15",
       "publication_precision": "date",
-      "fetched_at": "2026-12-15T16:39:02.207226+00:00",
+      "fetched_at": "2026-12-16T07:57:16.368159+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -224,7 +233,7 @@
       "published_at": "2026-12-15T05:00:00+00:00",
       "publication_date": "2026-12-15",
       "publication_precision": "date",
-      "fetched_at": "2026-12-15T16:39:02.207226+00:00",
+      "fetched_at": "2026-12-16T07:57:16.368159+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -236,7 +245,7 @@
       "published_at": "2026-12-15T05:00:00+00:00",
       "publication_date": "2026-12-15",
       "publication_precision": "date",
-      "fetched_at": "2026-12-15T16:39:02.207226+00:00",
+      "fetched_at": "2026-12-16T07:57:16.368159+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -248,7 +257,7 @@
       "published_at": "2026-12-15T05:00:00+00:00",
       "publication_date": "2026-12-15",
       "publication_precision": "date",
-      "fetched_at": "2026-12-15T16:39:02.207226+00:00",
+      "fetched_at": "2026-12-16T07:57:16.368159+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -260,7 +269,7 @@
       "published_at": "2026-12-15T05:00:00+00:00",
       "publication_date": "2026-12-15",
       "publication_precision": "date",
-      "fetched_at": "2026-12-15T16:39:02.207226+00:00",
+      "fetched_at": "2026-12-16T07:57:16.368159+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -272,7 +281,7 @@
       "published_at": "2026-12-15T05:00:00+00:00",
       "publication_date": "2026-12-15",
       "publication_precision": "date",
-      "fetched_at": "2026-12-15T16:39:02.207226+00:00",
+      "fetched_at": "2026-12-16T07:57:16.368159+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -284,7 +293,7 @@
       "published_at": "2026-12-15T05:00:00+00:00",
       "publication_date": "2026-12-15",
       "publication_precision": "date",
-      "fetched_at": "2026-12-15T16:39:02.207226+00:00",
+      "fetched_at": "2026-12-16T07:57:16.368159+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -296,7 +305,7 @@
       "published_at": "2026-12-15T05:00:00+00:00",
       "publication_date": "2026-12-15",
       "publication_precision": "date",
-      "fetched_at": "2026-12-15T16:39:02.207226+00:00",
+      "fetched_at": "2026-12-16T07:57:16.368159+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -308,7 +317,7 @@
       "published_at": "2026-12-15T05:00:00+00:00",
       "publication_date": "2026-12-15",
       "publication_precision": "date",
-      "fetched_at": "2026-12-15T16:39:02.207226+00:00",
+      "fetched_at": "2026-12-16T07:57:16.368159+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -320,7 +329,7 @@
       "published_at": "2026-12-15T05:00:00+00:00",
       "publication_date": "2026-12-15",
       "publication_precision": "date",
-      "fetched_at": "2026-12-15T16:39:02.207226+00:00",
+      "fetched_at": "2026-12-16T07:57:16.368159+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -332,7 +341,7 @@
       "published_at": "2026-12-15T05:00:00+00:00",
       "publication_date": "2026-12-15",
       "publication_precision": "date",
-      "fetched_at": "2026-12-15T16:39:02.207226+00:00",
+      "fetched_at": "2026-12-16T07:57:16.368159+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -342,7 +351,7 @@
       "source": "CDC EID",
       "title": "Dermatophilosis Diagnostic Challenges and Potential Underrepresentation of 2026 Outbreak, the Netherlands (Response)",
       "published_at": "2026-12-14T21:06:34+00:00",
-      "fetched_at": "2026-12-15T16:39:02.207226+00:00",
+      "fetched_at": "2026-12-16T07:57:16.368159+00:00",
       "category": "健康・公衆衛生",
       "status": "unverified"
     },
@@ -378,7 +387,7 @@
       "source": "CDC EID",
       "title": "Perceptions of Facility Preparedness for Viral Hemorrhagic Fever, United States and Canada, 2025",
       "published_at": "2026-12-14T05:00:00+00:00",
-      "fetched_at": "2026-12-15T16:39:02.207226+00:00",
+      "fetched_at": "2026-12-16T07:57:16.368159+00:00",
       "category": "健康・公衆衛生",
       "status": "unverified"
     },
@@ -387,7 +396,7 @@
       "source": "CDC EID",
       "title": "When Everything Looks Like Malaria—the Role of Routine Malaria Surveillance and Expanded Access to Assays for High-Consequence Pathogens",
       "published_at": "2026-12-14T05:00:00+00:00",
-      "fetched_at": "2026-12-15T16:39:02.207226+00:00",
+      "fetched_at": "2026-12-16T07:57:16.368159+00:00",
       "category": "健康・公衆衛生",
       "status": "unverified"
     },
@@ -396,7 +405,7 @@
       "source": "CDC EID",
       "title": "Dermatophilosis Diagnostic Challenges and Potential Underrepresentation of 2026 Outbreak, the Netherlands",
       "published_at": "2026-12-14T05:00:00+00:00",
-      "fetched_at": "2026-12-15T16:39:02.207226+00:00",
+      "fetched_at": "2026-12-16T07:57:16.368159+00:00",
       "category": "健康・公衆衛生",
       "status": "unverified"
     },
@@ -405,7 +414,7 @@
       "source": "CDC EID",
       "title": "Vaccine Repurposing against Bundibugyo Virus",
       "published_at": "2026-12-14T05:00:00+00:00",
-      "fetched_at": "2026-12-15T16:39:02.207226+00:00",
+      "fetched_at": "2026-12-16T07:57:16.368159+00:00",
       "category": "健康・公衆衛生",
       "status": "unverified"
     },
@@ -414,7 +423,7 @@
       "source": "CDC EID",
       "title": "Mycobacterium conceptionense Bacteremia in Immunocompromised Host with Synovial Sarcoma, China, 2024",
       "published_at": "2026-12-14T05:00:00+00:00",
-      "fetched_at": "2026-12-15T16:39:02.207226+00:00",
+      "fetched_at": "2026-12-16T07:57:16.368159+00:00",
       "category": "健康・公衆衛生",
       "status": "unverified"
     },
@@ -423,7 +432,7 @@
       "source": "CDC EID",
       "title": "High Community Seroreactivity to Ebola and Crimean-Congo Hemorrhagic Fever Viruses, Uganda",
       "published_at": "2026-12-14T05:00:00+00:00",
-      "fetched_at": "2026-12-15T16:39:02.207226+00:00",
+      "fetched_at": "2026-12-16T07:57:16.368159+00:00",
       "category": "健康・公衆衛生",
       "status": "unverified"
     },
@@ -432,7 +441,7 @@
       "source": "CDC EID",
       "title": "Detection and Genomic Characterization of Novel Hantavirus in Dolphins, Australia",
       "published_at": "2026-12-14T05:00:00+00:00",
-      "fetched_at": "2026-12-15T16:39:02.207226+00:00",
+      "fetched_at": "2026-12-16T07:57:16.368159+00:00",
       "category": "健康・公衆衛生",
       "status": "unverified"
     },
@@ -441,7 +450,7 @@
       "source": "CDC EID",
       "title": "Genomic Evidence of Sustained Mayaro Virus Transmission in Roraima, Brazil, 2023–2025",
       "published_at": "2026-12-14T05:00:00+00:00",
-      "fetched_at": "2026-12-15T16:39:02.207226+00:00",
+      "fetched_at": "2026-12-16T07:57:16.368159+00:00",
       "category": "健康・公衆衛生",
       "status": "unverified"
     },
@@ -450,7 +459,7 @@
       "source": "CDC EID",
       "title": "Increased Plasmodium Detection using Sample-to-Answer Multipathogen PCR in Hospitalized Adults with Acute Febrile Illness, Uganda",
       "published_at": "2026-12-14T05:00:00+00:00",
-      "fetched_at": "2026-12-15T16:39:02.207226+00:00",
+      "fetched_at": "2026-12-16T07:57:16.368159+00:00",
       "category": "健康・公衆衛生",
       "status": "unverified"
     },
@@ -459,7 +468,7 @@
       "source": "CDC EID",
       "title": "High Symptomatic Chikungunya Attack Rate during 2024–2025 Outbreak, Réunion Island, France",
       "published_at": "2026-12-14T05:00:00+00:00",
-      "fetched_at": "2026-12-15T16:39:02.207226+00:00",
+      "fetched_at": "2026-12-16T07:57:16.368159+00:00",
       "category": "健康・公衆衛生",
       "status": "unverified"
     },
@@ -470,7 +479,7 @@
       "published_at": "2026-12-14T05:00:00+00:00",
       "publication_date": "2026-12-14",
       "publication_precision": "date",
-      "fetched_at": "2026-12-15T16:39:02.207226+00:00",
+      "fetched_at": "2026-12-16T07:57:16.368159+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -482,7 +491,7 @@
       "published_at": "2026-12-14T05:00:00+00:00",
       "publication_date": "2026-12-14",
       "publication_precision": "date",
-      "fetched_at": "2026-12-15T16:39:02.207226+00:00",
+      "fetched_at": "2026-12-16T07:57:16.368159+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -494,7 +503,7 @@
       "published_at": "2026-12-14T05:00:00+00:00",
       "publication_date": "2026-12-14",
       "publication_precision": "date",
-      "fetched_at": "2026-12-15T16:39:02.207226+00:00",
+      "fetched_at": "2026-12-16T07:57:16.368159+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -506,7 +515,7 @@
       "published_at": "2026-12-14T05:00:00+00:00",
       "publication_date": "2026-12-14",
       "publication_precision": "date",
-      "fetched_at": "2026-12-15T16:39:02.207226+00:00",
+      "fetched_at": "2026-12-16T07:57:16.368159+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -518,7 +527,7 @@
       "published_at": "2026-12-14T05:00:00+00:00",
       "publication_date": "2026-12-14",
       "publication_precision": "date",
-      "fetched_at": "2026-12-15T16:39:02.207226+00:00",
+      "fetched_at": "2026-12-16T07:57:16.368159+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -530,7 +539,7 @@
       "published_at": "2026-12-14T05:00:00+00:00",
       "publication_date": "2026-12-14",
       "publication_precision": "date",
-      "fetched_at": "2026-12-15T16:39:02.207226+00:00",
+      "fetched_at": "2026-12-16T07:57:16.368159+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -542,7 +551,7 @@
       "published_at": "2026-12-14T05:00:00+00:00",
       "publication_date": "2026-12-14",
       "publication_precision": "date",
-      "fetched_at": "2026-12-15T16:39:02.207226+00:00",
+      "fetched_at": "2026-12-16T07:57:16.368159+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -554,7 +563,7 @@
       "published_at": "2026-12-14T05:00:00+00:00",
       "publication_date": "2026-12-14",
       "publication_precision": "date",
-      "fetched_at": "2026-12-15T16:39:02.207226+00:00",
+      "fetched_at": "2026-12-16T07:57:16.368159+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -566,7 +575,7 @@
       "published_at": "2026-12-14T05:00:00+00:00",
       "publication_date": "2026-12-14",
       "publication_precision": "date",
-      "fetched_at": "2026-12-15T16:39:02.207226+00:00",
+      "fetched_at": "2026-12-16T07:57:16.368159+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -578,7 +587,7 @@
       "published_at": "2026-12-14T05:00:00+00:00",
       "publication_date": "2026-12-14",
       "publication_precision": "date",
-      "fetched_at": "2026-12-15T16:39:02.207226+00:00",
+      "fetched_at": "2026-12-16T07:57:16.368159+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
