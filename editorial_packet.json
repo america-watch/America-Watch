@@ -1,25 +1,11 @@
 {
-  "generated_at": "2026-12-17T20:43:39.379268+00:00",
+  "generated_at": "2026-12-17T22:01:26.092068+00:00",
   "date": "2026-12-18",
-  "candidate_store_updated_at": "2026-12-17T20:43:38.810490+00:00",
-  "expires_at": "2026-12-17T22:43:39.379268+00:00",
+  "candidate_store_updated_at": "2026-12-17T22:01:21.303371+00:00",
+  "expires_at": "2026-12-18T00:01:26.092068+00:00",
   "can_edit": true,
   "hold_reason": null,
   "candidates": [
-    {
-      "candidate_id": "8180dba282188de889496521",
-      "story_id": "source-8180dba282188de889496521",
-      "title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
-      "source": "Federal Reserve",
-      "published_at": "2026-12-17T20:30:00+00:00",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
-      "category": "経済・金融・生活",
-      "summary": "",
-      "source_status": "eligible",
-      "duplicate_check": "no_exact_match",
-      "priority_reason": "newest_first",
-      "priority": 1
-    },
     {
       "candidate_id": "716d09a45ee613454462f4ec",
       "story_id": "source-716d09a45ee613454462f4ec",
@@ -32,7 +18,7 @@
       "source_status": "eligible",
       "duplicate_check": "no_exact_match",
       "priority_reason": "newest_first",
-      "priority": 2
+      "priority": 1
     },
     {
       "candidate_id": "1908d4b44d849fd5465a8b5b",
@@ -46,7 +32,7 @@
       "source_status": "eligible",
       "duplicate_check": "no_exact_match",
       "priority_reason": "newest_first",
-      "priority": 3
+      "priority": 2
     },
     {
       "candidate_id": "abe57cef2fc379aa72f86d77",
@@ -60,7 +46,7 @@
       "source_status": "eligible",
       "duplicate_check": "no_exact_match",
       "priority_reason": "newest_first",
-      "priority": 4
+      "priority": 3
     },
     {
       "candidate_id": "5ed75e7def5971c0f047035b",
@@ -74,7 +60,7 @@
       "source_status": "eligible",
       "duplicate_check": "no_exact_match",
       "priority_reason": "newest_first",
-      "priority": 5
+      "priority": 4
     },
     {
       "candidate_id": "479f335b146c7a7fa49ed92f",
@@ -88,15 +74,29 @@
       "source_status": "eligible",
       "duplicate_check": "no_exact_match",
       "priority_reason": "newest_first",
+      "priority": 5
+    },
+    {
+      "candidate_id": "87cd48aa0993a42d6b490b69",
+      "story_id": "source-87cd48aa0993a42d6b490b69",
+      "title": "North Carolina Man Sentenced to 4 Years in Prison for Distributing Videos Depicting Monkey Torture and Mutilation",
+      "source": "Department of Justice",
+      "published_at": "2026-12-17T12:00:00+00:00",
+      "url": "https://www.justice.gov/opa/pr/north-carolina-man-sentenced-4-years-prison-distributing-videos-depicting-monkey-torture-and",
+      "category": "政治・選挙・司法",
+      "summary": "",
+      "source_status": "eligible",
+      "duplicate_check": "no_exact_match",
+      "priority_reason": "newest_first",
       "priority": 6
     },
     {
-      "candidate_id": "560f9b41d1f272dcc2c77e6a",
-      "story_id": "source-560f9b41d1f272dcc2c77e6a",
-      "title": "Former U.S. Marine Corps Pilot Extradited to the United States to Face Charges for Providing Defense Services to the Chinese Military",
+      "candidate_id": "2a4f4a7e4809b9b7f3a7d28a",
+      "story_id": "source-2a4f4a7e4809b9b7f3a7d28a",
+      "title": "Marathon Pipe Line Agrees to Pay More Than $7M Penalty for Pipeline Ruptures in Illinois and Indiana and Take Action to Prevent Future Discharges",
       "source": "Department of Justice",
       "published_at": "2026-12-17T12:00:00+00:00",
-      "url": "https://www.justice.gov/opa/pr/former-us-marine-corps-pilot-extradited-united-states-face-charges-providing-defense",
+      "url": "https://www.justice.gov/opa/pr/marathon-pipe-line-agrees-pay-more-7m-penalty-pipeline-ruptures-illinois-and-indiana-and",
       "category": "政治・選挙・司法",
       "summary": "",
       "source_status": "eligible",
@@ -105,13 +105,13 @@
       "priority": 7
     },
     {
-      "candidate_id": "e1b8c9c6cf625c5526dc8e73",
-      "story_id": "source-e1b8c9c6cf625c5526dc8e73",
-      "title": "Safety Zone; Bodega Bay Bar Closure, Bodega Bay, CA",
-      "source": "Federal Register",
-      "published_at": "2026-12-17T05:00:00+00:00",
-      "url": "https://www.federalregister.gov/documents/2026/12/17/2026-25760/safety-zone-bodega-bay-bar-closure-bodega-bay-ca",
-      "category": null,
+      "candidate_id": "9485c932eafc1bd513983b84",
+      "story_id": "source-9485c932eafc1bd513983b84",
+      "title": "Justice Department and Federal Trade Commission Issue Joint Statement on the HSR Reportability of Reverse Acquihires",
+      "source": "Department of Justice",
+      "published_at": "2026-12-17T12:00:00+00:00",
+      "url": "https://www.justice.gov/opa/pr/justice-department-and-federal-trade-commission-issue-joint-statement-hsr-reportability",
+      "category": "政治・選挙・司法",
       "summary": "",
       "source_status": "eligible",
       "duplicate_check": "no_exact_match",
@@ -120,11 +120,11 @@
     }
   ],
   "max_submissions": 1,
-  "published_today": 0,
-  "inbox_today": 0,
-  "queued_today": 0,
-  "unique_today": 0,
-  "remaining_today": 12,
-  "packet_id": "677719325a3b3d88a1ec8a20",
-  "request_id": "recovery-20261218-0543"
+  "published_today": 1,
+  "inbox_today": 1,
+  "queued_today": 1,
+  "unique_today": 1,
+  "remaining_today": 11,
+  "packet_id": "8ca3d27e6e852a4983505f8b",
+  "request_id": "awne-20261218-0700"
 }
