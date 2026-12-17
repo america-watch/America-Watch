@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-17T00:51:19.770938+00:00",
+  "checked_at": "2026-12-17T07:03:06.568865+00:00",
   "sources": [
     {
       "source": "Federal Reserve",
@@ -153,7 +153,7 @@
       "source": "Census Economic Indicators",
       "title": "Manufacturing and Trade Inventories and Sales",
       "published_at": "2026-12-16T15:00:00+00:00",
-      "fetched_at": "2026-12-17T00:51:19.770938+00:00",
+      "fetched_at": "2026-12-17T07:03:06.568865+00:00",
       "category": "経済・金融・生活",
       "status": "unverified"
     },
@@ -162,7 +162,7 @@
       "source": "Census Economic Indicators",
       "title": "Advance Monthly Sales for Retail and Food Services",
       "published_at": "2026-12-16T13:30:00+00:00",
-      "fetched_at": "2026-12-17T00:51:19.770938+00:00",
+      "fetched_at": "2026-12-17T07:03:06.568865+00:00",
       "category": "経済・金融・生活",
       "status": "unverified"
     },
@@ -171,7 +171,7 @@
       "source": "Department of Justice",
       "title": "Mississippi Man Sentenced to Prison for Tax Evasion",
       "published_at": "2026-12-16T12:00:00+00:00",
-      "fetched_at": "2026-12-17T00:51:19.770938+00:00",
+      "fetched_at": "2026-12-17T07:03:06.568865+00:00",
       "category": "政治・選挙・司法",
       "status": "unverified"
     },
@@ -189,7 +189,7 @@
       "source": "Department of Justice",
       "title": "Justice Department Opens Investigations of Passaic and Paterson Police Departments Regarding Alleged Unconstitutional Permit Delays",
       "published_at": "2026-12-16T12:00:00+00:00",
-      "fetched_at": "2026-12-17T00:51:19.770938+00:00",
+      "fetched_at": "2026-12-17T07:03:06.568865+00:00",
       "category": "政治・選挙・司法",
       "status": "unverified"
     },
@@ -209,7 +209,7 @@
       "published_at": "2026-12-16T05:00:00+00:00",
       "publication_date": "2026-12-16",
       "publication_precision": "date",
-      "fetched_at": "2026-12-17T00:51:19.770938+00:00",
+      "fetched_at": "2026-12-17T07:03:06.568865+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -221,7 +221,7 @@
       "published_at": "2026-12-16T05:00:00+00:00",
       "publication_date": "2026-12-16",
       "publication_precision": "date",
-      "fetched_at": "2026-12-17T00:51:19.770938+00:00",
+      "fetched_at": "2026-12-17T07:03:06.568865+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -233,7 +233,7 @@
       "published_at": "2026-12-16T05:00:00+00:00",
       "publication_date": "2026-12-16",
       "publication_precision": "date",
-      "fetched_at": "2026-12-17T00:51:19.770938+00:00",
+      "fetched_at": "2026-12-17T07:03:06.568865+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -245,7 +245,7 @@
       "published_at": "2026-12-16T05:00:00+00:00",
       "publication_date": "2026-12-16",
       "publication_precision": "date",
-      "fetched_at": "2026-12-17T00:51:19.770938+00:00",
+      "fetched_at": "2026-12-17T07:03:06.568865+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -264,7 +264,7 @@
       "source": "CDC EID",
       "title": "The Andean Cotopaxi Landscape and the Invisible Microbial Web",
       "published_at": "2026-12-15T05:00:00+00:00",
-      "fetched_at": "2026-12-17T00:51:19.770938+00:00",
+      "fetched_at": "2026-12-17T07:03:06.568865+00:00",
       "category": "健康・公衆衛生",
       "status": "unverified"
     },
@@ -273,7 +273,7 @@
       "source": "CDC EID",
       "title": "Dermatophilosis Diagnostic Challenges and Potential Underrepresentation of 2026 Outbreak, the Netherlands (Response)",
       "published_at": "2026-12-15T05:00:00+00:00",
-      "fetched_at": "2026-12-17T00:51:19.770938+00:00",
+      "fetched_at": "2026-12-17T07:03:06.568865+00:00",
       "category": "健康・公衆衛生",
       "status": "unverified"
     },
@@ -282,7 +282,7 @@
       "source": "CDC EID",
       "title": "Identification of Novel Mammalborne Orthohantavirus and Mammarenavirus by Deep Metatranscriptomics, Kansas, USA",
       "published_at": "2026-12-15T05:00:00+00:00",
-      "fetched_at": "2026-12-17T00:51:19.770938+00:00",
+      "fetched_at": "2026-12-17T07:03:06.568865+00:00",
       "category": "健康・公衆衛生",
       "status": "unverified"
     },
@@ -291,7 +291,7 @@
       "source": "CDC EID",
       "title": "Avian Influenza A(H7N7) Virus Pneumonia in Duck Farmer, Taiwan, 2026",
       "published_at": "2026-12-15T05:00:00+00:00",
-      "fetched_at": "2026-12-17T00:51:19.770938+00:00",
+      "fetched_at": "2026-12-17T07:03:06.568865+00:00",
       "category": "健康・公衆衛生",
       "status": "unverified"
     },
@@ -300,7 +300,7 @@
       "source": "CDC EID",
       "title": "Differential Viral Etiologies of Skin Lesions during Mpox Outbreaks, Democratic Republic of the Congo, 2023–2024",
       "published_at": "2026-12-15T05:00:00+00:00",
-      "fetched_at": "2026-12-17T00:51:19.770938+00:00",
+      "fetched_at": "2026-12-17T07:03:06.568865+00:00",
       "category": "健康・公衆衛生",
       "status": "unverified"
     },
@@ -311,7 +311,7 @@
       "published_at": "2026-12-15T05:00:00+00:00",
       "publication_date": "2026-12-15",
       "publication_precision": "date",
-      "fetched_at": "2026-12-17T00:51:19.770938+00:00",
+      "fetched_at": "2026-12-17T07:03:06.568865+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -323,7 +323,7 @@
       "published_at": "2026-12-15T05:00:00+00:00",
       "publication_date": "2026-12-15",
       "publication_precision": "date",
-      "fetched_at": "2026-12-17T00:51:19.770938+00:00",
+      "fetched_at": "2026-12-17T07:03:06.568865+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -335,7 +335,7 @@
       "published_at": "2026-12-15T05:00:00+00:00",
       "publication_date": "2026-12-15",
       "publication_precision": "date",
-      "fetched_at": "2026-12-17T00:51:19.770938+00:00",
+      "fetched_at": "2026-12-17T07:03:06.568865+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -347,7 +347,7 @@
       "published_at": "2026-12-15T05:00:00+00:00",
       "publication_date": "2026-12-15",
       "publication_precision": "date",
-      "fetched_at": "2026-12-17T00:51:19.770938+00:00",
+      "fetched_at": "2026-12-17T07:03:06.568865+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -359,7 +359,7 @@
       "published_at": "2026-12-15T05:00:00+00:00",
       "publication_date": "2026-12-15",
       "publication_precision": "date",
-      "fetched_at": "2026-12-17T00:51:19.770938+00:00",
+      "fetched_at": "2026-12-17T07:03:06.568865+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -371,7 +371,7 @@
       "published_at": "2026-12-15T05:00:00+00:00",
       "publication_date": "2026-12-15",
       "publication_precision": "date",
-      "fetched_at": "2026-12-17T00:51:19.770938+00:00",
+      "fetched_at": "2026-12-17T07:03:06.568865+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -383,7 +383,7 @@
       "published_at": "2026-12-15T05:00:00+00:00",
       "publication_date": "2026-12-15",
       "publication_precision": "date",
-      "fetched_at": "2026-12-17T00:51:19.770938+00:00",
+      "fetched_at": "2026-12-17T07:03:06.568865+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -395,7 +395,7 @@
       "published_at": "2026-12-15T05:00:00+00:00",
       "publication_date": "2026-12-15",
       "publication_precision": "date",
-      "fetched_at": "2026-12-17T00:51:19.770938+00:00",
+      "fetched_at": "2026-12-17T07:03:06.568865+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -407,7 +407,7 @@
       "published_at": "2026-12-15T05:00:00+00:00",
       "publication_date": "2026-12-15",
       "publication_precision": "date",
-      "fetched_at": "2026-12-17T00:51:19.770938+00:00",
+      "fetched_at": "2026-12-17T07:03:06.568865+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -419,7 +419,7 @@
       "published_at": "2026-12-15T05:00:00+00:00",
       "publication_date": "2026-12-15",
       "publication_precision": "date",
-      "fetched_at": "2026-12-17T00:51:19.770938+00:00",
+      "fetched_at": "2026-12-17T07:03:06.568865+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -431,7 +431,7 @@
       "published_at": "2026-12-15T05:00:00+00:00",
       "publication_date": "2026-12-15",
       "publication_precision": "date",
-      "fetched_at": "2026-12-17T00:51:19.770938+00:00",
+      "fetched_at": "2026-12-17T07:03:06.568865+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -443,7 +443,7 @@
       "published_at": "2026-12-15T05:00:00+00:00",
       "publication_date": "2026-12-15",
       "publication_precision": "date",
-      "fetched_at": "2026-12-17T00:51:19.770938+00:00",
+      "fetched_at": "2026-12-17T07:03:06.568865+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -453,7 +453,7 @@
       "source": "CDC EID",
       "title": "Dermatophilosis Diagnostic Challenges and Potential Underrepresentation of 2026 Outbreak, the Netherlands (Response)",
       "published_at": "2026-12-14T21:06:34+00:00",
-      "fetched_at": "2026-12-17T00:51:19.770938+00:00",
+      "fetched_at": "2026-12-17T07:03:06.568865+00:00",
       "category": "健康・公衆衛生",
       "status": "unverified"
     },
@@ -483,216 +483,6 @@
       "fetched_at": "2026-12-15T16:39:02.207226+00:00",
       "category": "政治・選挙・司法",
       "status": "unverified"
-    },
-    {
-      "url": "https://wwwnc.cdc.gov/eid/article/33/1/26-1875_article",
-      "source": "CDC EID",
-      "title": "Perceptions of Facility Preparedness for Viral Hemorrhagic Fever, United States and Canada, 2025",
-      "published_at": "2026-12-14T05:00:00+00:00",
-      "fetched_at": "2026-12-17T00:51:19.770938+00:00",
-      "category": "健康・公衆衛生",
-      "status": "unverified"
-    },
-    {
-      "url": "https://wwwnc.cdc.gov/eid/article/33/1/26-1781_article",
-      "source": "CDC EID",
-      "title": "When Everything Looks Like Malaria—the Role of Routine Malaria Surveillance and Expanded Access to Assays for High-Consequence Pathogens",
-      "published_at": "2026-12-14T05:00:00+00:00",
-      "fetched_at": "2026-12-17T00:51:19.770938+00:00",
-      "category": "健康・公衆衛生",
-      "status": "unverified"
-    },
-    {
-      "url": "https://wwwnc.cdc.gov/eid/article/33/1/26-1374_article",
-      "source": "CDC EID",
-      "title": "Dermatophilosis Diagnostic Challenges and Potential Underrepresentation of 2026 Outbreak, the Netherlands",
-      "published_at": "2026-12-14T05:00:00+00:00",
-      "fetched_at": "2026-12-17T00:51:19.770938+00:00",
-      "category": "健康・公衆衛生",
-      "status": "unverified"
-    },
-    {
-      "url": "https://wwwnc.cdc.gov/eid/article/33/1/26-1256_article",
-      "source": "CDC EID",
-      "title": "Vaccine Repurposing against Bundibugyo Virus",
-      "published_at": "2026-12-14T05:00:00+00:00",
-      "fetched_at": "2026-12-17T00:51:19.770938+00:00",
-      "category": "健康・公衆衛生",
-      "status": "unverified"
-    },
-    {
-      "url": "https://wwwnc.cdc.gov/eid/article/33/1/26-1092_article",
-      "source": "CDC EID",
-      "title": "Mycobacterium conceptionense Bacteremia in Immunocompromised Host with Synovial Sarcoma, China, 2024",
-      "published_at": "2026-12-14T05:00:00+00:00",
-      "fetched_at": "2026-12-17T00:51:19.770938+00:00",
-      "category": "健康・公衆衛生",
-      "status": "unverified"
-    },
-    {
-      "url": "https://wwwnc.cdc.gov/eid/article/33/1/26-1037_article",
-      "source": "CDC EID",
-      "title": "High Community Seroreactivity to Ebola and Crimean-Congo Hemorrhagic Fever Viruses, Uganda",
-      "published_at": "2026-12-14T05:00:00+00:00",
-      "fetched_at": "2026-12-17T00:51:19.770938+00:00",
-      "category": "健康・公衆衛生",
-      "status": "unverified"
-    },
-    {
-      "url": "https://wwwnc.cdc.gov/eid/article/33/1/26-1028_article",
-      "source": "CDC EID",
-      "title": "Detection and Genomic Characterization of Novel Hantavirus in Dolphins, Australia",
-      "published_at": "2026-12-14T05:00:00+00:00",
-      "fetched_at": "2026-12-17T00:51:19.770938+00:00",
-      "category": "健康・公衆衛生",
-      "status": "unverified"
-    },
-    {
-      "url": "https://wwwnc.cdc.gov/eid/article/33/1/26-0606_article",
-      "source": "CDC EID",
-      "title": "Genomic Evidence of Sustained Mayaro Virus Transmission in Roraima, Brazil, 2023–2025",
-      "published_at": "2026-12-14T05:00:00+00:00",
-      "fetched_at": "2026-12-17T00:51:19.770938+00:00",
-      "category": "健康・公衆衛生",
-      "status": "unverified"
-    },
-    {
-      "url": "https://wwwnc.cdc.gov/eid/article/33/1/26-0535_article",
-      "source": "CDC EID",
-      "title": "Increased Plasmodium Detection using Sample-to-Answer Multipathogen PCR in Hospitalized Adults with Acute Febrile Illness, Uganda",
-      "published_at": "2026-12-14T05:00:00+00:00",
-      "fetched_at": "2026-12-17T00:51:19.770938+00:00",
-      "category": "健康・公衆衛生",
-      "status": "unverified"
-    },
-    {
-      "url": "https://wwwnc.cdc.gov/eid/article/33/1/25-1460_article",
-      "source": "CDC EID",
-      "title": "High Symptomatic Chikungunya Attack Rate during 2024–2025 Outbreak, Réunion Island, France",
-      "published_at": "2026-12-14T05:00:00+00:00",
-      "fetched_at": "2026-12-17T00:51:19.770938+00:00",
-      "category": "健康・公衆衛生",
-      "status": "unverified"
-    },
-    {
-      "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25387/streamlining-mortgage-servicing-for-borrowers-experiencing-payment-difficulties-regulation-x",
-      "source": "Federal Register",
-      "title": "Streamlining Mortgage Servicing for Borrowers Experiencing Payment Difficulties; Regulation X",
-      "published_at": "2026-12-14T05:00:00+00:00",
-      "publication_date": "2026-12-14",
-      "publication_precision": "date",
-      "fetched_at": "2026-12-17T00:51:19.770938+00:00",
-      "category": null,
-      "status": "unverified",
-      "requires_document_hunter_check": true
-    },
-    {
-      "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25369/list-of-approved-spent-fuel-storage-casks-gns-gesellschaft-fr-nuklear-service-mbh-castor-geo69",
-      "source": "Federal Register",
-      "title": "List of Approved Spent Fuel Storage Casks: GNS Gesellschaft für Nuklear-Service mBH, CASTOR geo69, Certificate of Compliance No. 1052",
-      "published_at": "2026-12-14T05:00:00+00:00",
-      "publication_date": "2026-12-14",
-      "publication_precision": "date",
-      "fetched_at": "2026-12-17T00:51:19.770938+00:00",
-      "category": null,
-      "status": "unverified",
-      "requires_document_hunter_check": true
-    },
-    {
-      "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25361/approval-requirements-for-issuance-of-payment-stablecoins-by-subsidiaries-of-fdic-supervised-insured",
-      "source": "Federal Register",
-      "title": "Approval Requirements for Issuance of Payment Stablecoins by Subsidiaries of FDIC-Supervised Insured Depository Institutions and GENIUS Act Requirements and Standards for FDIC-Supervised Permitted Payment Stablecoin Issuers and Insured Depository Institutions",
-      "published_at": "2026-12-14T05:00:00+00:00",
-      "publication_date": "2026-12-14",
-      "publication_precision": "date",
-      "fetched_at": "2026-12-17T00:51:19.770938+00:00",
-      "category": null,
-      "status": "unverified",
-      "requires_document_hunter_check": true
-    },
-    {
-      "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25355/drawbridge-operation-regulation-canaveral-barge-canal-port-canaveral-fl",
-      "source": "Federal Register",
-      "title": "Drawbridge Operation Regulation; Canaveral Barge Canal, Port Canaveral, FL",
-      "published_at": "2026-12-14T05:00:00+00:00",
-      "publication_date": "2026-12-14",
-      "publication_precision": "date",
-      "fetched_at": "2026-12-17T00:51:19.770938+00:00",
-      "category": null,
-      "status": "unverified",
-      "requires_document_hunter_check": true
-    },
-    {
-      "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25352/temporary-modification-of-enforcement-security-zone-west-zone-palm-beach-fl",
-      "source": "Federal Register",
-      "title": "Temporary Modification of Enforcement; Security Zone; West Zone, Palm Beach, FL",
-      "published_at": "2026-12-14T05:00:00+00:00",
-      "publication_date": "2026-12-14",
-      "publication_precision": "date",
-      "fetched_at": "2026-12-17T00:51:19.770938+00:00",
-      "category": null,
-      "status": "unverified",
-      "requires_document_hunter_check": true
-    },
-    {
-      "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25351/security-zone-vip-visit-to-vizcaya-museum-miami-fl",
-      "source": "Federal Register",
-      "title": "Security Zone; VIP Visit to Vizcaya Museum, Miami, FL",
-      "published_at": "2026-12-14T05:00:00+00:00",
-      "publication_date": "2026-12-14",
-      "publication_precision": "date",
-      "fetched_at": "2026-12-17T00:51:19.770938+00:00",
-      "category": null,
-      "status": "unverified",
-      "requires_document_hunter_check": true
-    },
-    {
-      "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25349/incentive-awards-program",
-      "source": "Federal Register",
-      "title": "Incentive Awards Program",
-      "published_at": "2026-12-14T05:00:00+00:00",
-      "publication_date": "2026-12-14",
-      "publication_precision": "date",
-      "fetched_at": "2026-12-17T00:51:19.770938+00:00",
-      "category": null,
-      "status": "unverified",
-      "requires_document_hunter_check": true
-    },
-    {
-      "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25328/air-plan-partial-approval-and-partial-conditional-approval-south-carolina-minor-source-permit",
-      "source": "Federal Register",
-      "title": "Air Plan Partial Approval and Partial Conditional Approval; South Carolina; Minor Source Permit Program Revisions and Control of Oxides of Nitrogen and Source Testing Requirements; Correction",
-      "published_at": "2026-12-14T05:00:00+00:00",
-      "publication_date": "2026-12-14",
-      "publication_precision": "date",
-      "fetched_at": "2026-12-17T00:51:19.770938+00:00",
-      "category": null,
-      "status": "unverified",
-      "requires_document_hunter_check": true
-    },
-    {
-      "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25320/airworthiness-directives-airbus-sas-airplanes",
-      "source": "Federal Register",
-      "title": "Airworthiness Directives; Airbus SAS Airplanes",
-      "published_at": "2026-12-14T05:00:00+00:00",
-      "publication_date": "2026-12-14",
-      "publication_precision": "date",
-      "fetched_at": "2026-12-17T00:51:19.770938+00:00",
-      "category": null,
-      "status": "unverified",
-      "requires_document_hunter_check": true
-    },
-    {
-      "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25249/energy-conservation-program-energy-conservation-standards-for-consumer-conventional-cooking-products",
-      "source": "Federal Register",
-      "title": "Energy Conservation Program: Energy Conservation Standards for Consumer Conventional Cooking Products",
-      "published_at": "2026-12-14T05:00:00+00:00",
-      "publication_date": "2026-12-14",
-      "publication_precision": "date",
-      "fetched_at": "2026-12-16T07:57:16.368159+00:00",
-      "category": null,
-      "status": "unverified",
-      "requires_document_hunter_check": true
     }
   ]
 }
