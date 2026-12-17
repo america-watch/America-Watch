@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-17T19:39:07.106637+00:00",
+  "checked_at": "2026-12-17T20:43:38.810490+00:00",
   "sources": [
     {
       "source": "Federal Reserve",
@@ -8,8 +8,8 @@
       "feed": "ok",
       "entries": 20,
       "dated_entries": 20,
-      "oldest": "2026-11-09T21:00:00+00:00",
-      "newest": "2026-12-17T16:00:00+00:00"
+      "oldest": "2026-11-12T16:00:00+00:00",
+      "newest": "2026-12-17T20:30:00+00:00"
     },
     {
       "source": "Bureau of Labor Statistics",
@@ -39,10 +39,10 @@
       "mode": "collect",
       "feed_url": "https://www.justice.gov/news/rss",
       "feed": "ok",
-      "entries": 1,
-      "dated_entries": 1,
-      "oldest": "2026-12-17T12:00:00+00:00",
-      "newest": "2026-12-17T12:00:00+00:00"
+      "entries": 0,
+      "dated_entries": 0,
+      "oldest": null,
+      "newest": null
     },
     {
       "source": "Department of State",
@@ -130,8 +130,8 @@
       "feed": "ok",
       "entries": 40,
       "dated_entries": 40,
-      "oldest": "2026-02-19T12:00:00+00:00",
-      "newest": "2026-12-09T12:00:00+00:00"
+      "oldest": "2026-03-19T12:00:00+00:00",
+      "newest": "2026-12-17T12:00:00+00:00"
     },
     {
       "source": "BEA official release index",
@@ -149,11 +149,20 @@
   "excluded_published_source": 0,
   "candidates": [
     {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
+      "source": "Federal Reserve",
+      "title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
+      "published_at": "2026-12-17T20:30:00+00:00",
+      "fetched_at": "2026-12-17T20:43:38.810490+00:00",
+      "category": "経済・金融・生活",
+      "status": "unverified"
+    },
+    {
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm",
       "source": "Federal Reserve",
       "title": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
       "published_at": "2026-12-17T16:00:00+00:00",
-      "fetched_at": "2026-12-17T19:39:07.106637+00:00",
+      "fetched_at": "2026-12-17T20:43:38.810490+00:00",
       "category": "経済・金融・生活",
       "status": "unverified"
     },
@@ -162,7 +171,7 @@
       "source": "Federal Reserve",
       "title": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
       "published_at": "2026-12-17T16:00:00+00:00",
-      "fetched_at": "2026-12-17T19:39:07.106637+00:00",
+      "fetched_at": "2026-12-17T20:43:38.810490+00:00",
       "category": "経済・金融・生活",
       "status": "unverified"
     },
@@ -171,7 +180,7 @@
       "source": "EIA Today in Energy",
       "title": "Global seaborne diesel exports recovered in October",
       "published_at": "2026-12-17T14:00:00+00:00",
-      "fetched_at": "2026-12-17T19:39:07.106637+00:00",
+      "fetched_at": "2026-12-17T20:43:38.810490+00:00",
       "category": "経済・金融・生活",
       "status": "unverified"
     },
@@ -180,8 +189,17 @@
       "source": "Census Economic Indicators",
       "title": "New Residential Construction",
       "published_at": "2026-12-17T13:30:00+00:00",
-      "fetched_at": "2026-12-17T19:39:07.106637+00:00",
+      "fetched_at": "2026-12-17T20:43:38.810490+00:00",
       "category": "経済・金融・生活",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.nist.gov/news-events/news/2026/12/nist-initiates-effort-help-distinguish-deepfakes-real-evidence",
+      "source": "NIST",
+      "title": "NIST Initiates Effort to Help Distinguish Deepfakes From Real Evidence",
+      "published_at": "2026-12-17T12:00:00+00:00",
+      "fetched_at": "2026-12-17T20:43:38.810490+00:00",
+      "category": "AI・技術",
       "status": "unverified"
     },
     {
@@ -200,7 +218,7 @@
       "published_at": "2026-12-17T05:00:00+00:00",
       "publication_date": "2026-12-17",
       "publication_precision": "date",
-      "fetched_at": "2026-12-17T19:39:07.106637+00:00",
+      "fetched_at": "2026-12-17T20:43:38.810490+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -212,7 +230,7 @@
       "published_at": "2026-12-17T05:00:00+00:00",
       "publication_date": "2026-12-17",
       "publication_precision": "date",
-      "fetched_at": "2026-12-17T19:39:07.106637+00:00",
+      "fetched_at": "2026-12-17T20:43:38.810490+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -224,7 +242,7 @@
       "published_at": "2026-12-17T05:00:00+00:00",
       "publication_date": "2026-12-17",
       "publication_precision": "date",
-      "fetched_at": "2026-12-17T19:39:07.106637+00:00",
+      "fetched_at": "2026-12-17T20:43:38.810490+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -236,7 +254,7 @@
       "published_at": "2026-12-17T05:00:00+00:00",
       "publication_date": "2026-12-17",
       "publication_precision": "date",
-      "fetched_at": "2026-12-17T19:39:07.106637+00:00",
+      "fetched_at": "2026-12-17T20:43:38.810490+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -248,7 +266,7 @@
       "published_at": "2026-12-17T05:00:00+00:00",
       "publication_date": "2026-12-17",
       "publication_precision": "date",
-      "fetched_at": "2026-12-17T19:39:07.106637+00:00",
+      "fetched_at": "2026-12-17T20:43:38.810490+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -260,7 +278,7 @@
       "published_at": "2026-12-17T05:00:00+00:00",
       "publication_date": "2026-12-17",
       "publication_precision": "date",
-      "fetched_at": "2026-12-17T19:39:07.106637+00:00",
+      "fetched_at": "2026-12-17T20:43:38.810490+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -272,7 +290,7 @@
       "published_at": "2026-12-17T05:00:00+00:00",
       "publication_date": "2026-12-17",
       "publication_precision": "date",
-      "fetched_at": "2026-12-17T19:39:07.106637+00:00",
+      "fetched_at": "2026-12-17T20:43:38.810490+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -284,7 +302,7 @@
       "published_at": "2026-12-17T05:00:00+00:00",
       "publication_date": "2026-12-17",
       "publication_precision": "date",
-      "fetched_at": "2026-12-17T19:39:07.106637+00:00",
+      "fetched_at": "2026-12-17T20:43:38.810490+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -296,7 +314,7 @@
       "published_at": "2026-12-17T05:00:00+00:00",
       "publication_date": "2026-12-17",
       "publication_precision": "date",
-      "fetched_at": "2026-12-17T19:39:07.106637+00:00",
+      "fetched_at": "2026-12-17T20:43:38.810490+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -308,7 +326,7 @@
       "published_at": "2026-12-17T05:00:00+00:00",
       "publication_date": "2026-12-17",
       "publication_precision": "date",
-      "fetched_at": "2026-12-17T19:39:07.106637+00:00",
+      "fetched_at": "2026-12-17T20:43:38.810490+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -318,7 +336,7 @@
       "source": "Census Economic Indicators",
       "title": "Manufacturing and Trade Inventories and Sales",
       "published_at": "2026-12-16T15:00:00+00:00",
-      "fetched_at": "2026-12-17T19:39:07.106637+00:00",
+      "fetched_at": "2026-12-17T20:43:38.810490+00:00",
       "category": "経済・金融・生活",
       "status": "unverified"
     },
@@ -327,7 +345,7 @@
       "source": "Census Economic Indicators",
       "title": "Advance Monthly Sales for Retail and Food Services",
       "published_at": "2026-12-16T13:30:00+00:00",
-      "fetched_at": "2026-12-17T19:39:07.106637+00:00",
+      "fetched_at": "2026-12-17T20:43:38.810490+00:00",
       "category": "経済・金融・生活",
       "status": "unverified"
     },
@@ -374,7 +392,7 @@
       "published_at": "2026-12-16T05:00:00+00:00",
       "publication_date": "2026-12-16",
       "publication_precision": "date",
-      "fetched_at": "2026-12-17T19:39:07.106637+00:00",
+      "fetched_at": "2026-12-17T20:43:38.810490+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -386,7 +404,7 @@
       "published_at": "2026-12-16T05:00:00+00:00",
       "publication_date": "2026-12-16",
       "publication_precision": "date",
-      "fetched_at": "2026-12-17T19:39:07.106637+00:00",
+      "fetched_at": "2026-12-17T20:43:38.810490+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -398,7 +416,7 @@
       "published_at": "2026-12-16T05:00:00+00:00",
       "publication_date": "2026-12-16",
       "publication_precision": "date",
-      "fetched_at": "2026-12-17T19:39:07.106637+00:00",
+      "fetched_at": "2026-12-17T20:43:38.810490+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -410,7 +428,7 @@
       "published_at": "2026-12-16T05:00:00+00:00",
       "publication_date": "2026-12-16",
       "publication_precision": "date",
-      "fetched_at": "2026-12-17T19:39:07.106637+00:00",
+      "fetched_at": "2026-12-17T20:43:38.810490+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -429,7 +447,7 @@
       "source": "CDC EID",
       "title": "The Andean Cotopaxi Landscape and the Invisible Microbial Web",
       "published_at": "2026-12-15T05:00:00+00:00",
-      "fetched_at": "2026-12-17T19:39:07.106637+00:00",
+      "fetched_at": "2026-12-17T20:43:38.810490+00:00",
       "category": "健康・公衆衛生",
       "status": "unverified"
     },
@@ -438,7 +456,7 @@
       "source": "CDC EID",
       "title": "Dermatophilosis Diagnostic Challenges and Potential Underrepresentation of 2026 Outbreak, the Netherlands (Response)",
       "published_at": "2026-12-15T05:00:00+00:00",
-      "fetched_at": "2026-12-17T19:39:07.106637+00:00",
+      "fetched_at": "2026-12-17T20:43:38.810490+00:00",
       "category": "健康・公衆衛生",
       "status": "unverified"
     },
@@ -447,7 +465,7 @@
       "source": "CDC EID",
       "title": "Identification of Novel Mammalborne Orthohantavirus and Mammarenavirus by Deep Metatranscriptomics, Kansas, USA",
       "published_at": "2026-12-15T05:00:00+00:00",
-      "fetched_at": "2026-12-17T19:39:07.106637+00:00",
+      "fetched_at": "2026-12-17T20:43:38.810490+00:00",
       "category": "健康・公衆衛生",
       "status": "unverified"
     },
@@ -456,7 +474,7 @@
       "source": "CDC EID",
       "title": "Avian Influenza A(H7N7) Virus Pneumonia in Duck Farmer, Taiwan, 2026",
       "published_at": "2026-12-15T05:00:00+00:00",
-      "fetched_at": "2026-12-17T19:39:07.106637+00:00",
+      "fetched_at": "2026-12-17T20:43:38.810490+00:00",
       "category": "健康・公衆衛生",
       "status": "unverified"
     },
@@ -465,7 +483,7 @@
       "source": "CDC EID",
       "title": "Differential Viral Etiologies of Skin Lesions during Mpox Outbreaks, Democratic Republic of the Congo, 2023–2024",
       "published_at": "2026-12-15T05:00:00+00:00",
-      "fetched_at": "2026-12-17T19:39:07.106637+00:00",
+      "fetched_at": "2026-12-17T20:43:38.810490+00:00",
       "category": "健康・公衆衛生",
       "status": "unverified"
     },
@@ -476,7 +494,7 @@
       "published_at": "2026-12-15T05:00:00+00:00",
       "publication_date": "2026-12-15",
       "publication_precision": "date",
-      "fetched_at": "2026-12-17T19:39:07.106637+00:00",
+      "fetched_at": "2026-12-17T20:43:38.810490+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -488,7 +506,7 @@
       "published_at": "2026-12-15T05:00:00+00:00",
       "publication_date": "2026-12-15",
       "publication_precision": "date",
-      "fetched_at": "2026-12-17T19:39:07.106637+00:00",
+      "fetched_at": "2026-12-17T20:43:38.810490+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -500,7 +518,7 @@
       "published_at": "2026-12-15T05:00:00+00:00",
       "publication_date": "2026-12-15",
       "publication_precision": "date",
-      "fetched_at": "2026-12-17T19:39:07.106637+00:00",
+      "fetched_at": "2026-12-17T20:43:38.810490+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -512,7 +530,7 @@
       "published_at": "2026-12-15T05:00:00+00:00",
       "publication_date": "2026-12-15",
       "publication_precision": "date",
-      "fetched_at": "2026-12-17T19:39:07.106637+00:00",
+      "fetched_at": "2026-12-17T20:43:38.810490+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -524,7 +542,7 @@
       "published_at": "2026-12-15T05:00:00+00:00",
       "publication_date": "2026-12-15",
       "publication_precision": "date",
-      "fetched_at": "2026-12-17T19:39:07.106637+00:00",
+      "fetched_at": "2026-12-17T20:43:38.810490+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -536,7 +554,7 @@
       "published_at": "2026-12-15T05:00:00+00:00",
       "publication_date": "2026-12-15",
       "publication_precision": "date",
-      "fetched_at": "2026-12-17T19:39:07.106637+00:00",
+      "fetched_at": "2026-12-17T20:43:38.810490+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -548,7 +566,7 @@
       "published_at": "2026-12-15T05:00:00+00:00",
       "publication_date": "2026-12-15",
       "publication_precision": "date",
-      "fetched_at": "2026-12-17T19:39:07.106637+00:00",
+      "fetched_at": "2026-12-17T20:43:38.810490+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -560,7 +578,7 @@
       "published_at": "2026-12-15T05:00:00+00:00",
       "publication_date": "2026-12-15",
       "publication_precision": "date",
-      "fetched_at": "2026-12-17T19:39:07.106637+00:00",
+      "fetched_at": "2026-12-17T20:43:38.810490+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -572,7 +590,7 @@
       "published_at": "2026-12-15T05:00:00+00:00",
       "publication_date": "2026-12-15",
       "publication_precision": "date",
-      "fetched_at": "2026-12-17T19:39:07.106637+00:00",
+      "fetched_at": "2026-12-17T20:43:38.810490+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -584,7 +602,7 @@
       "published_at": "2026-12-15T05:00:00+00:00",
       "publication_date": "2026-12-15",
       "publication_precision": "date",
-      "fetched_at": "2026-12-17T19:39:07.106637+00:00",
+      "fetched_at": "2026-12-17T20:43:38.810490+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -596,7 +614,7 @@
       "published_at": "2026-12-15T05:00:00+00:00",
       "publication_date": "2026-12-15",
       "publication_precision": "date",
-      "fetched_at": "2026-12-17T19:39:07.106637+00:00",
+      "fetched_at": "2026-12-17T20:43:38.810490+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -618,7 +636,7 @@
       "source": "CDC EID",
       "title": "Dermatophilosis Diagnostic Challenges and Potential Underrepresentation of 2026 Outbreak, the Netherlands (Response)",
       "published_at": "2026-12-14T21:06:34+00:00",
-      "fetched_at": "2026-12-17T19:39:07.106637+00:00",
+      "fetched_at": "2026-12-17T20:43:38.810490+00:00",
       "category": "健康・公衆衛生",
       "status": "unverified"
     }
