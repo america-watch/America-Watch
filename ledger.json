@@ -448,10 +448,12 @@
       "story": "source-8180dba282188de889496521",
       "sha256": "aba3a8e2253a5aa8f354d65dbad284306e627841168368a367ef8aaba27fc016",
       "text": "米FRB、銀行規制の金額基準20項目超を見直す案　5年ごとに調整\n米連邦準備制度理事会（FRB）は12月17日、銀行規制に用いる20項目超の固定金額基準を見直し、経済の変化に合わせて5年ごとに自動調整する案を公表した。\n\n詳細・出典はこちら👇\nhttps://america-watch.github.io/America-Watch/news/2026-12-18-source-8180dba282188de889496521.html",
-      "status": "published",
-      "updated": 1797540279,
-      "next_check": 1797541179,
-      "reason": "public_bytes_differ"
+      "status": "in_flight",
+      "updated": 1797540329,
+      "next_check": 1797540329,
+      "reason": null,
+      "first_attempt": 1797540329,
+      "sent_attempt": 1797540329
     }
   },
   "requests": [
@@ -502,10 +504,7 @@
     1797540327
   ],
   "attempts": [
-    1797119875,
-    1797167297,
-    1797167303,
-    1797224284
+    1797540329
   ],
   "queue_errors": {
     "2026-12-08-google-news-mrc-search-bias": "missing_submission_file"
