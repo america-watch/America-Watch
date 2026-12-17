@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-17T07:03:06.568865+00:00",
+  "checked_at": "2026-12-17T14:09:30.845087+00:00",
   "sources": [
     {
       "source": "Federal Reserve",
@@ -90,8 +90,8 @@
       "feed": "ok",
       "entries": 25,
       "dated_entries": 25,
-      "oldest": "2026-12-14T05:00:00+00:00",
-      "newest": "2026-12-16T05:00:00+00:00"
+      "oldest": "2026-12-15T05:00:00+00:00",
+      "newest": "2026-12-17T05:00:00+00:00"
     },
     {
       "source": "CDC EID",
@@ -111,17 +111,17 @@
       "entries": 18,
       "dated_entries": 18,
       "oldest": "2026-10-28T14:00:00+00:00",
-      "newest": "2026-12-16T15:00:00+00:00"
+      "newest": "2026-12-17T13:30:00+00:00"
     },
     {
       "source": "EIA Today in Energy",
       "mode": "collect",
       "feed_url": "https://www.eia.gov/rss/todayinenergy.xml",
       "feed": "ok",
-      "entries": 18,
-      "dated_entries": 18,
+      "entries": 19,
+      "dated_entries": 19,
       "oldest": "2026-11-03T14:00:00+00:00",
-      "newest": "2026-12-09T14:00:00+00:00"
+      "newest": "2026-12-17T14:00:00+00:00"
     },
     {
       "source": "NIST",
@@ -149,11 +149,149 @@
   "excluded_published_source": 0,
   "candidates": [
     {
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68624",
+      "source": "EIA Today in Energy",
+      "title": "Global seaborne diesel exports recovered in October",
+      "published_at": "2026-12-17T14:00:00+00:00",
+      "fetched_at": "2026-12-17T14:09:30.845087+00:00",
+      "category": "経済・金融・生活",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.census.gov/construction/nrc/index.html",
+      "source": "Census Economic Indicators",
+      "title": "New Residential Construction",
+      "published_at": "2026-12-17T13:30:00+00:00",
+      "fetched_at": "2026-12-17T14:09:30.845087+00:00",
+      "category": "経済・金融・生活",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/17/2026-25760/safety-zone-bodega-bay-bar-closure-bodega-bay-ca",
+      "source": "Federal Register",
+      "title": "Safety Zone; Bodega Bay Bar Closure, Bodega Bay, CA",
+      "published_at": "2026-12-17T05:00:00+00:00",
+      "publication_date": "2026-12-17",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-17T14:09:30.845087+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/17/2026-25722/regulation-d-reserve-requirements-of-depository-institutions",
+      "source": "Federal Register",
+      "title": "Regulation D: Reserve Requirements of Depository Institutions",
+      "published_at": "2026-12-17T05:00:00+00:00",
+      "publication_date": "2026-12-17",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-17T14:09:30.845087+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/17/2026-25721/regulation-a-extensions-of-credit-by-federal-reserve-banks",
+      "source": "Federal Register",
+      "title": "Regulation A: Extensions of Credit by Federal Reserve Banks",
+      "published_at": "2026-12-17T05:00:00+00:00",
+      "publication_date": "2026-12-17",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-17T14:09:30.845087+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/17/2026-25720/radio-broadcasting-services-various-locations",
+      "source": "Federal Register",
+      "title": "Radio Broadcasting Services; Various Locations",
+      "published_at": "2026-12-17T05:00:00+00:00",
+      "publication_date": "2026-12-17",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-17T14:09:30.845087+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/17/2026-25699/safety-zone-fireworks-display-illinois-river-grafton-il",
+      "source": "Federal Register",
+      "title": "Safety Zone; Fireworks Display, Illinois River, Grafton, IL",
+      "published_at": "2026-12-17T05:00:00+00:00",
+      "publication_date": "2026-12-17",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-17T14:09:30.845087+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/17/2026-25698/enrollment-fee-payment-methods-under-tricare-prime-and-select-for-retirees-and-their-dependents",
+      "source": "Federal Register",
+      "title": "Enrollment Fee Payment Methods Under TRICARE Prime and Select for Retirees and Their Dependents; Finalization of Interim Final Rule",
+      "published_at": "2026-12-17T05:00:00+00:00",
+      "publication_date": "2026-12-17",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-17T14:09:30.845087+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/17/2026-25691/nevada-codification-and-incorporation-by-reference-of-approved-underground-storage-tank-program",
+      "source": "Federal Register",
+      "title": "Nevada: Codification and Incorporation by Reference of Approved Underground Storage Tank Program; Withdrawal",
+      "published_at": "2026-12-17T05:00:00+00:00",
+      "publication_date": "2026-12-17",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-17T14:09:30.845087+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/17/2026-25688/partial-approval-and-partial-disapproval-of-air-quality-state-implementation-plans-arizona",
+      "source": "Federal Register",
+      "title": "Partial Approval and Partial Disapproval of Air Quality State Implementation Plans; Arizona; Prevention of Significant Deterioration Infrastructure Requirements for the 2012 Fine Particulate Matter National Ambient Air Quality Standard",
+      "published_at": "2026-12-17T05:00:00+00:00",
+      "publication_date": "2026-12-17",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-17T14:09:30.845087+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/17/2026-25662/medical-devices-clinical-chemistry-and-clinical-toxicology-devices-classification-of-the-integrated",
+      "source": "Federal Register",
+      "title": "Medical Devices; Clinical Chemistry and Clinical Toxicology Devices; Classification of the Integrated Continuous Glucose Monitoring System With Sensor Containing Dexamethasone (or One of Its Ester Forms)",
+      "published_at": "2026-12-17T05:00:00+00:00",
+      "publication_date": "2026-12-17",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-17T14:09:30.845087+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/17/2026-25628/medical-devices-dental-devices-classification-of-the-dental-image-analyzer",
+      "source": "Federal Register",
+      "title": "Medical Devices; Dental Devices; Classification of the Dental Image Analyzer",
+      "published_at": "2026-12-17T05:00:00+00:00",
+      "publication_date": "2026-12-17",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-17T14:09:30.845087+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
       "url": "https://www.census.gov/mtis/index.html",
       "source": "Census Economic Indicators",
       "title": "Manufacturing and Trade Inventories and Sales",
       "published_at": "2026-12-16T15:00:00+00:00",
-      "fetched_at": "2026-12-17T07:03:06.568865+00:00",
+      "fetched_at": "2026-12-17T14:09:30.845087+00:00",
       "category": "経済・金融・生活",
       "status": "unverified"
     },
@@ -162,7 +300,7 @@
       "source": "Census Economic Indicators",
       "title": "Advance Monthly Sales for Retail and Food Services",
       "published_at": "2026-12-16T13:30:00+00:00",
-      "fetched_at": "2026-12-17T07:03:06.568865+00:00",
+      "fetched_at": "2026-12-17T14:09:30.845087+00:00",
       "category": "経済・金融・生活",
       "status": "unverified"
     },
@@ -171,7 +309,7 @@
       "source": "Department of Justice",
       "title": "Mississippi Man Sentenced to Prison for Tax Evasion",
       "published_at": "2026-12-16T12:00:00+00:00",
-      "fetched_at": "2026-12-17T07:03:06.568865+00:00",
+      "fetched_at": "2026-12-17T14:09:30.845087+00:00",
       "category": "政治・選挙・司法",
       "status": "unverified"
     },
@@ -189,7 +327,7 @@
       "source": "Department of Justice",
       "title": "Justice Department Opens Investigations of Passaic and Paterson Police Departments Regarding Alleged Unconstitutional Permit Delays",
       "published_at": "2026-12-16T12:00:00+00:00",
-      "fetched_at": "2026-12-17T07:03:06.568865+00:00",
+      "fetched_at": "2026-12-17T14:09:30.845087+00:00",
       "category": "政治・選挙・司法",
       "status": "unverified"
     },
@@ -209,7 +347,7 @@
       "published_at": "2026-12-16T05:00:00+00:00",
       "publication_date": "2026-12-16",
       "publication_precision": "date",
-      "fetched_at": "2026-12-17T07:03:06.568865+00:00",
+      "fetched_at": "2026-12-17T14:09:30.845087+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -221,7 +359,7 @@
       "published_at": "2026-12-16T05:00:00+00:00",
       "publication_date": "2026-12-16",
       "publication_precision": "date",
-      "fetched_at": "2026-12-17T07:03:06.568865+00:00",
+      "fetched_at": "2026-12-17T14:09:30.845087+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -233,7 +371,7 @@
       "published_at": "2026-12-16T05:00:00+00:00",
       "publication_date": "2026-12-16",
       "publication_precision": "date",
-      "fetched_at": "2026-12-17T07:03:06.568865+00:00",
+      "fetched_at": "2026-12-17T14:09:30.845087+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -245,7 +383,7 @@
       "published_at": "2026-12-16T05:00:00+00:00",
       "publication_date": "2026-12-16",
       "publication_precision": "date",
-      "fetched_at": "2026-12-17T07:03:06.568865+00:00",
+      "fetched_at": "2026-12-17T14:09:30.845087+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -264,7 +402,7 @@
       "source": "CDC EID",
       "title": "The Andean Cotopaxi Landscape and the Invisible Microbial Web",
       "published_at": "2026-12-15T05:00:00+00:00",
-      "fetched_at": "2026-12-17T07:03:06.568865+00:00",
+      "fetched_at": "2026-12-17T14:09:30.845087+00:00",
       "category": "健康・公衆衛生",
       "status": "unverified"
     },
@@ -273,7 +411,7 @@
       "source": "CDC EID",
       "title": "Dermatophilosis Diagnostic Challenges and Potential Underrepresentation of 2026 Outbreak, the Netherlands (Response)",
       "published_at": "2026-12-15T05:00:00+00:00",
-      "fetched_at": "2026-12-17T07:03:06.568865+00:00",
+      "fetched_at": "2026-12-17T14:09:30.845087+00:00",
       "category": "健康・公衆衛生",
       "status": "unverified"
     },
@@ -282,7 +420,7 @@
       "source": "CDC EID",
       "title": "Identification of Novel Mammalborne Orthohantavirus and Mammarenavirus by Deep Metatranscriptomics, Kansas, USA",
       "published_at": "2026-12-15T05:00:00+00:00",
-      "fetched_at": "2026-12-17T07:03:06.568865+00:00",
+      "fetched_at": "2026-12-17T14:09:30.845087+00:00",
       "category": "健康・公衆衛生",
       "status": "unverified"
     },
@@ -291,7 +429,7 @@
       "source": "CDC EID",
       "title": "Avian Influenza A(H7N7) Virus Pneumonia in Duck Farmer, Taiwan, 2026",
       "published_at": "2026-12-15T05:00:00+00:00",
-      "fetched_at": "2026-12-17T07:03:06.568865+00:00",
+      "fetched_at": "2026-12-17T14:09:30.845087+00:00",
       "category": "健康・公衆衛生",
       "status": "unverified"
     },
@@ -300,7 +438,7 @@
       "source": "CDC EID",
       "title": "Differential Viral Etiologies of Skin Lesions during Mpox Outbreaks, Democratic Republic of the Congo, 2023–2024",
       "published_at": "2026-12-15T05:00:00+00:00",
-      "fetched_at": "2026-12-17T07:03:06.568865+00:00",
+      "fetched_at": "2026-12-17T14:09:30.845087+00:00",
       "category": "健康・公衆衛生",
       "status": "unverified"
     },
@@ -311,7 +449,7 @@
       "published_at": "2026-12-15T05:00:00+00:00",
       "publication_date": "2026-12-15",
       "publication_precision": "date",
-      "fetched_at": "2026-12-17T07:03:06.568865+00:00",
+      "fetched_at": "2026-12-17T14:09:30.845087+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -323,7 +461,7 @@
       "published_at": "2026-12-15T05:00:00+00:00",
       "publication_date": "2026-12-15",
       "publication_precision": "date",
-      "fetched_at": "2026-12-17T07:03:06.568865+00:00",
+      "fetched_at": "2026-12-17T14:09:30.845087+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -335,7 +473,7 @@
       "published_at": "2026-12-15T05:00:00+00:00",
       "publication_date": "2026-12-15",
       "publication_precision": "date",
-      "fetched_at": "2026-12-17T07:03:06.568865+00:00",
+      "fetched_at": "2026-12-17T14:09:30.845087+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -347,7 +485,7 @@
       "published_at": "2026-12-15T05:00:00+00:00",
       "publication_date": "2026-12-15",
       "publication_precision": "date",
-      "fetched_at": "2026-12-17T07:03:06.568865+00:00",
+      "fetched_at": "2026-12-17T14:09:30.845087+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -359,7 +497,7 @@
       "published_at": "2026-12-15T05:00:00+00:00",
       "publication_date": "2026-12-15",
       "publication_precision": "date",
-      "fetched_at": "2026-12-17T07:03:06.568865+00:00",
+      "fetched_at": "2026-12-17T14:09:30.845087+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -371,7 +509,7 @@
       "published_at": "2026-12-15T05:00:00+00:00",
       "publication_date": "2026-12-15",
       "publication_precision": "date",
-      "fetched_at": "2026-12-17T07:03:06.568865+00:00",
+      "fetched_at": "2026-12-17T14:09:30.845087+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -383,7 +521,7 @@
       "published_at": "2026-12-15T05:00:00+00:00",
       "publication_date": "2026-12-15",
       "publication_precision": "date",
-      "fetched_at": "2026-12-17T07:03:06.568865+00:00",
+      "fetched_at": "2026-12-17T14:09:30.845087+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -395,7 +533,7 @@
       "published_at": "2026-12-15T05:00:00+00:00",
       "publication_date": "2026-12-15",
       "publication_precision": "date",
-      "fetched_at": "2026-12-17T07:03:06.568865+00:00",
+      "fetched_at": "2026-12-17T14:09:30.845087+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -407,7 +545,7 @@
       "published_at": "2026-12-15T05:00:00+00:00",
       "publication_date": "2026-12-15",
       "publication_precision": "date",
-      "fetched_at": "2026-12-17T07:03:06.568865+00:00",
+      "fetched_at": "2026-12-17T14:09:30.845087+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -419,7 +557,7 @@
       "published_at": "2026-12-15T05:00:00+00:00",
       "publication_date": "2026-12-15",
       "publication_precision": "date",
-      "fetched_at": "2026-12-17T07:03:06.568865+00:00",
+      "fetched_at": "2026-12-17T14:09:30.845087+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -431,7 +569,7 @@
       "published_at": "2026-12-15T05:00:00+00:00",
       "publication_date": "2026-12-15",
       "publication_precision": "date",
-      "fetched_at": "2026-12-17T07:03:06.568865+00:00",
+      "fetched_at": "2026-12-17T14:09:30.845087+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -453,35 +591,8 @@
       "source": "CDC EID",
       "title": "Dermatophilosis Diagnostic Challenges and Potential Underrepresentation of 2026 Outbreak, the Netherlands (Response)",
       "published_at": "2026-12-14T21:06:34+00:00",
-      "fetched_at": "2026-12-17T07:03:06.568865+00:00",
+      "fetched_at": "2026-12-17T14:09:30.845087+00:00",
       "category": "健康・公衆衛生",
-      "status": "unverified"
-    },
-    {
-      "url": "https://www.justice.gov/opa/pr/four-defendants-sentenced-total-143-months-prison-and-102m-restitution-roles-feeding-our",
-      "source": "Department of Justice",
-      "title": "Four Defendants Sentenced to Total of 143 Months in Prison and $10.2M in Restitution for Roles in Feeding Our Future Fraud Scheme",
-      "published_at": "2026-12-14T12:00:00+00:00",
-      "fetched_at": "2026-12-15T16:39:02.207226+00:00",
-      "category": "政治・選挙・司法",
-      "status": "unverified"
-    },
-    {
-      "url": "https://www.justice.gov/opa/pr/dual-us-and-russian-citizen-indicted-conspiring-violate-sanctions",
-      "source": "Department of Justice",
-      "title": "Dual U.S. and Russian Citizen Indicted for Conspiring to Violate Sanctions",
-      "published_at": "2026-12-14T12:00:00+00:00",
-      "fetched_at": "2026-12-14T22:15:18.530169+00:00",
-      "category": "政治・選挙・司法",
-      "status": "unverified"
-    },
-    {
-      "url": "https://www.justice.gov/opa/pr/5-cochran-crips-gang-members-indicted-racketeering-conspiracy-and-7-murders",
-      "source": "Department of Justice",
-      "title": "5 Cochran Crips Gang Members Indicted for Racketeering Conspiracy and 7 Murders",
-      "published_at": "2026-12-14T12:00:00+00:00",
-      "fetched_at": "2026-12-15T16:39:02.207226+00:00",
-      "category": "政治・選挙・司法",
       "status": "unverified"
     }
   ]
