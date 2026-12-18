@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-18T02:58:33.254472+00:00",
+  "generated_at": "2026-12-18T08:00:38.852690+00:00",
   "date": "2026-12-18",
-  "candidate_store_updated_at": "2026-12-18T01:01:53.719354+00:00",
-  "expires_at": "2026-12-18T04:58:33.254472+00:00",
+  "candidate_store_updated_at": "2026-12-18T08:00:37.159311+00:00",
+  "expires_at": "2026-12-18T10:00:38.852690+00:00",
   "can_edit": true,
   "hold_reason": null,
   "candidates": [
@@ -125,6 +125,6 @@
   "queued_today": 1,
   "unique_today": 1,
   "remaining_today": 11,
-  "packet_id": "b7eba37baed892cab30b04ec",
-  "request_id": "awne-20261218-1200"
+  "packet_id": "8c200fbf5931ce674928df65",
+  "request_id": "awne-20261218-1700"
 }
