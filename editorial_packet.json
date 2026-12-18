@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-17T22:01:26.092068+00:00",
+  "generated_at": "2026-12-18T01:01:56.849447+00:00",
   "date": "2026-12-18",
-  "candidate_store_updated_at": "2026-12-17T22:01:21.303371+00:00",
-  "expires_at": "2026-12-18T00:01:26.092068+00:00",
+  "candidate_store_updated_at": "2026-12-18T01:01:53.719354+00:00",
+  "expires_at": "2026-12-18T03:01:56.849447+00:00",
   "can_edit": true,
   "hold_reason": null,
   "candidates": [
@@ -77,6 +77,20 @@
       "priority": 5
     },
     {
+      "candidate_id": "5e30b61735132f3fbaa73776",
+      "story_id": "source-5e30b61735132f3fbaa73776",
+      "title": "Russian National Sentenced to Over 8 Years in Federal Prison for Cyberattacks on Oil and Gas Infrastructure, Fraud and ID Theft",
+      "source": "Department of Justice",
+      "published_at": "2026-12-17T12:00:00+00:00",
+      "url": "https://www.justice.gov/opa/pr/russian-national-sentenced-over-8-years-federal-prison-cyberattacks-oil-and-gas",
+      "category": "政治・選挙・司法",
+      "summary": "",
+      "source_status": "eligible",
+      "duplicate_check": "no_exact_match",
+      "priority_reason": "newest_first",
+      "priority": 6
+    },
+    {
       "candidate_id": "87cd48aa0993a42d6b490b69",
       "story_id": "source-87cd48aa0993a42d6b490b69",
       "title": "North Carolina Man Sentenced to 4 Years in Prison for Distributing Videos Depicting Monkey Torture and Mutilation",
@@ -88,7 +102,7 @@
       "source_status": "eligible",
       "duplicate_check": "no_exact_match",
       "priority_reason": "newest_first",
-      "priority": 6
+      "priority": 7
     },
     {
       "candidate_id": "2a4f4a7e4809b9b7f3a7d28a",
@@ -97,20 +111,6 @@
       "source": "Department of Justice",
       "published_at": "2026-12-17T12:00:00+00:00",
       "url": "https://www.justice.gov/opa/pr/marathon-pipe-line-agrees-pay-more-7m-penalty-pipeline-ruptures-illinois-and-indiana-and",
-      "category": "政治・選挙・司法",
-      "summary": "",
-      "source_status": "eligible",
-      "duplicate_check": "no_exact_match",
-      "priority_reason": "newest_first",
-      "priority": 7
-    },
-    {
-      "candidate_id": "9485c932eafc1bd513983b84",
-      "story_id": "source-9485c932eafc1bd513983b84",
-      "title": "Justice Department and Federal Trade Commission Issue Joint Statement on the HSR Reportability of Reverse Acquihires",
-      "source": "Department of Justice",
-      "published_at": "2026-12-17T12:00:00+00:00",
-      "url": "https://www.justice.gov/opa/pr/justice-department-and-federal-trade-commission-issue-joint-statement-hsr-reportability",
       "category": "政治・選挙・司法",
       "summary": "",
       "source_status": "eligible",
@@ -125,6 +125,6 @@
   "queued_today": 1,
   "unique_today": 1,
   "remaining_today": 11,
-  "packet_id": "8ca3d27e6e852a4983505f8b",
-  "request_id": "awne-20261218-0700"
+  "packet_id": "c5b5791cf04f7382d4477600",
+  "request_id": "awne-20261218-1000"
 }
