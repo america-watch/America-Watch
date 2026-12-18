@@ -5,7 +5,7 @@ import json
 import unicodedata
 from urllib.parse import urlsplit
 
-from awne.collector import MAX_AGE, published_sources, source_identity
+from awne.collector import FetchError, MAX_AGE, published_sources, safe_url, source_identity
 from awpe.articles import JST
 from awpe.engine import DAILY_LIMIT, index_rows
 
@@ -24,6 +24,33 @@ def excluded(source, url):
     return normalized_title(source) in EXCLUDED or any(
         host == domain or host.endswith("." + domain) for domain in EXCLUDED_DOMAINS
     )
+
+
+MAX_PER_SOURCE = 2
+
+
+def candidate_fields(row):
+    """Match the mandatory metadata requirements of the packet-bound intake."""
+    if not isinstance(row, dict) or any(
+        not isinstance(row.get(key), str) or not row[key].strip()
+        for key in ("url", "source", "title", "published_at", "category")
+    ):
+        return None
+    try:
+        host = safe_url(row["url"]).hostname
+        published = datetime.fromisoformat(row["published_at"])
+        if published.tzinfo is None:
+            return None
+    except (FetchError, ValueError, TypeError):
+        return None
+    return host, published
+
+
+def document_hunter_candidate(row, host):
+    return (row.get("requires_document_hunter_check") is True
+            or normalized_title(row["source"]) == "federal register"
+            or any(host == domain or host.endswith("." + domain)
+                   for domain in ("federalregister.gov", "govinfo.gov")))
 
 
 def load(path):
@@ -89,19 +116,48 @@ def build(site, snapshot, inbox, queue, ledger, now):
     allowed = {state["source"] for state in snapshot["sources"] if state["feed"] == "ok"}
     seen_titles = set()
     seen_candidates = set()
-    for row in sorted(snapshot["candidates"], key=lambda value: datetime.fromisoformat(value["published_at"]),
-                      reverse=True):
-        url, source = row["url"], row["source"]
-        published_at = datetime.fromisoformat(row["published_at"])
-        if source not in allowed or excluded(source, url) or not timedelta(0) <= now - published_at <= MAX_AGE:
+    exclusions = {}
+    def skip(reason):
+        exclusions[reason] = exclusions.get(reason, 0) + 1
+
+    candidates = []
+    for row in snapshot["candidates"]:
+        fields = candidate_fields(row)
+        if fields is None:
+            skip("invalid_metadata")
             continue
+        host, published_at = fields
+        url, source = row["url"], row["source"]
+        if document_hunter_candidate(row, host):
+            skip("document_hunter_review")
+            continue
+        if excluded(source, url):
+            skip("source_excluded")
+            continue
+        if source not in allowed:
+            skip("source_not_ready")
+            continue
+        if not timedelta(0) <= now - published_at <= MAX_AGE:
+            skip("outside_freshness_window")
+            continue
+        candidates.append((published_at, row))
+
+    source_counts = {}
+    for _, row in sorted(candidates, key=lambda value: value[0], reverse=True):
+        url, source = row["url"], row["source"]
+        source_group = normalized_title(source)
         source_key = source_identity(url)
         candidate = identity(url)
         story = "source-" + candidate
         title = normalized_title(row["title"])
         if (source_key in sources or candidate in seen_ids or story in stories or title in titles
                 or title in seen_titles or candidate in seen_candidates):
+            skip("duplicate")
             continue
+        if source_counts.get(source_group, 0) >= MAX_PER_SOURCE:
+            skip("source_limit")
+            continue
+        source_counts[source_group] = source_counts.get(source_group, 0) + 1
         seen_candidates.add(candidate)
         seen_titles.add(title)
         packet["candidates"].append({
@@ -113,10 +169,11 @@ def build(site, snapshot, inbox, queue, ledger, now):
         })
         if len(packet["candidates"]) == 8:
             break
+    packet["candidate_exclusions"] = exclusions
     packet["can_edit"] = bool(packet["candidates"])
     packet["max_submissions"] = int(packet["can_edit"])
     if not packet["can_edit"]:
-        packet["hold_reason"] = "NO_CANDIDATE"
+        packet["hold_reason"] = "NO_ELIGIBLE_CANDIDATE"
     return finalize(packet)
 
 

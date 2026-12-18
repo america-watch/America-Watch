@@ -157,6 +157,12 @@ class ProductionTest(unittest.TestCase):
         self.assertFalse(enabled("intake", flags, "refs/heads/main"))
         self.assertFalse(enabled("collect", flags, "refs/heads/awne/production-review"))
         self.assertFalse(enabled("collect", {"collect_enabled": "true"}, "refs/heads/main"))
+        self.assertTrue(enabled("packet-request", flags, "refs/heads/main"))
+        disabled_request = dict(flags, packet_request_enabled=False)
+        self.assertTrue(enabled("collect", disabled_request, "refs/heads/main"))
+        self.assertFalse(enabled("packet-request", disabled_request, "refs/heads/main"))
+        self.assertFalse(enabled("packet-request", dict(flags, collect_enabled=False),
+                                 "refs/heads/main"))
 
     def test_candidate_store_initializes_and_keeps_previous_snapshot(self):
         helper = fixtures.EngineTest()
@@ -259,6 +265,42 @@ class ProductionTest(unittest.TestCase):
         recovered = git(site, "ls-tree", "-r", "--name-only", "FETCH_HEAD").splitlines()
         self.assertIn(f"queue/{missed}/article.json", recovered)
         self.assertIn(f"queue/{missed}/article.html", recovered)
+
+    def test_collect_prepares_packet_without_request_branch(self):
+        helper = fixtures.EngineTest()
+        helper.setUp()
+        self.addCleanup(helper.doCleanups)
+        site = helper.root
+        (site / "awpe").mkdir()
+        write_json(site / "awpe/config.json", CONFIG)
+        for name, ref in (("queue", CONFIG["queue_ref"]),
+                          ("editorial", "refs/heads/awne/editorial-inbox")):
+            branch = site.parent / ("seed-" + name)
+            git(site, "worktree", "add", "--detach", str(branch), "HEAD")
+            (branch / name).mkdir()
+            (branch / name / ".keep").write_text("")
+            git(branch, "add", name)
+            git(branch, "commit", "-m", "Seed empty " + name)
+            git(branch, "push", "origin", "HEAD:" + ref)
+        def collect_stub(action, path, root):
+            now = datetime.now(timezone.utc)
+            write_json(path, {"checked_at": now.isoformat(), "sources": [
+                {"source": "Example", "feed": "ok"}], "candidates": [
+                {"source": "Example", "url": "https://example.org/new", "title": "News",
+                 "category": "AI・技術", "published_at": now.isoformat()}]})
+        with patch("awne.production.collect", side_effect=collect_stub):
+            with TemporaryDirectory() as work:
+                collect_and_save(site, Path(work), editor_packet=True)
+        git(site, "fetch", "origin", CANDIDATE_REF)
+        packet = json.loads(git(site, "show", "FETCH_HEAD:editorial_packet.json"))
+        self.assertTrue(packet["can_edit"])
+        self.assertNotIn("request_id", packet)
+        self.assertEqual(packet["candidates"][0]["url"], "https://example.org/new")
+        self.assertEqual(packet["max_submissions"], 1)
+        self.assertEqual(set(git(site, "diff-tree", "--root", "--no-commit-id", "--name-only",
+                                 "-r", "FETCH_HEAD").splitlines()),
+                         {"candidates.json", "editorial_packet.json"})
+        self.assertFalse(git(site, "ls-remote", "origin", "refs/heads/awne/packet-requests"))
 
     def test_packet_intake_recovers_saved_draft_once_from_packet_history(self):
         from datetime import timedelta
