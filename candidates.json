@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-18T13:00:18.934076+00:00",
+  "checked_at": "2026-12-18T16:44:01.824157+00:00",
   "sources": [
     {
       "source": "Federal Reserve",
@@ -39,10 +39,10 @@
       "mode": "collect",
       "feed_url": "https://www.justice.gov/news/rss",
       "feed": "ok",
-      "entries": 0,
-      "dated_entries": 0,
-      "oldest": null,
-      "newest": null
+      "entries": 2,
+      "dated_entries": 2,
+      "oldest": "2026-12-18T12:00:00+00:00",
+      "newest": "2026-12-18T12:00:00+00:00"
     },
     {
       "source": "Department of State",
@@ -98,10 +98,10 @@
       "mode": "collect",
       "feed_url": "https://wwwnc.cdc.gov/eid/rss/upcoming.xml",
       "feed": "ok",
-      "entries": 39,
-      "dated_entries": 39,
+      "entries": 40,
+      "dated_entries": 40,
       "oldest": "2026-10-31T23:54:43+00:00",
-      "newest": "2026-12-15T05:00:00+00:00"
+      "newest": "2026-12-18T05:00:00+00:00"
     },
     {
       "source": "Census Economic Indicators",
@@ -118,10 +118,10 @@
       "mode": "collect",
       "feed_url": "https://www.eia.gov/rss/todayinenergy.xml",
       "feed": "ok",
-      "entries": 19,
-      "dated_entries": 19,
+      "entries": 20,
+      "dated_entries": 20,
       "oldest": "2026-11-03T14:00:00+00:00",
-      "newest": "2026-12-17T14:00:00+00:00"
+      "newest": "2026-12-18T14:00:00+00:00"
     },
     {
       "source": "NIST",
@@ -130,8 +130,8 @@
       "feed": "ok",
       "entries": 40,
       "dated_entries": 40,
-      "oldest": "2026-03-19T12:00:00+00:00",
-      "newest": "2026-12-17T12:00:00+00:00"
+      "oldest": "2026-03-23T12:00:00+00:00",
+      "newest": "2026-12-18T12:00:00+00:00"
     },
     {
       "source": "BEA official release index",
@@ -142,12 +142,57 @@
       "feed": "ok",
       "entries": 4,
       "dated_entries": 4,
-      "oldest": "2026-11-25T05:00:00+00:00",
-      "newest": "2026-12-10T05:00:00+00:00"
+      "oldest": "2026-12-02T05:00:00+00:00",
+      "newest": "2026-12-18T05:00:00+00:00"
     }
   ],
   "excluded_published_source": 1,
   "candidates": [
+    {
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68644",
+      "source": "EIA Today in Energy",
+      "title": "Operators plan to increase nuclear capacity by 1 gigawatt by 2034 from planned uprates",
+      "published_at": "2026-12-18T14:00:00+00:00",
+      "fetched_at": "2026-12-18T16:44:01.824157+00:00",
+      "category": "経済・金融・生活",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.nist.gov/news-events/news/2026/12/nist-report-assesses-wind-damage-hurricane-ians-landfall-florida",
+      "source": "NIST",
+      "title": "NIST Report Assesses Wind Damage From Hurricane Ian’s Landfall in Florida",
+      "published_at": "2026-12-18T12:00:00+00:00",
+      "fetched_at": "2026-12-18T16:44:01.824157+00:00",
+      "category": "AI・技術",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.justice.gov/opa/pr/washington-state-man-sentenced-receipt-and-distribution-child-sexual-abuse-material",
+      "source": "Department of Justice",
+      "title": "Washington State Man Sentenced for Receipt and Distribution of Child Sexual Abuse Material",
+      "published_at": "2026-12-18T12:00:00+00:00",
+      "fetched_at": "2026-12-18T16:44:01.824157+00:00",
+      "category": "政治・選挙・司法",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.justice.gov/opa/pr/minnesota-man-pleads-guilty-receipt-and-possession-child-sexual-abuse-material",
+      "source": "Department of Justice",
+      "title": "Minnesota Man Pleads Guilty to Receipt and Possession of Child Sexual Abuse Material",
+      "published_at": "2026-12-18T12:00:00+00:00",
+      "fetched_at": "2026-12-18T16:44:01.824157+00:00",
+      "category": "政治・選挙・司法",
+      "status": "unverified"
+    },
+    {
+      "url": "https://wwwnc.cdc.gov/eid/article/33/2/26-1497_article",
+      "source": "CDC EID",
+      "title": "Expansion of Panton-Valentine Leukocidin–Negative ST953-IV MRSA, Australia, 2022–2023",
+      "published_at": "2026-12-18T05:00:00+00:00",
+      "fetched_at": "2026-12-18T16:44:01.824157+00:00",
+      "category": "健康・公衆衛生",
+      "status": "unverified"
+    },
     {
       "url": "https://www.federalregister.gov/documents/2026/12/18/2026-25926/trump-accounts-correction",
       "source": "Federal Register",
@@ -155,7 +200,7 @@
       "published_at": "2026-12-18T05:00:00+00:00",
       "publication_date": "2026-12-18",
       "publication_precision": "date",
-      "fetched_at": "2026-12-18T13:00:18.934076+00:00",
+      "fetched_at": "2026-12-18T16:44:01.824157+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -167,7 +212,7 @@
       "published_at": "2026-12-18T05:00:00+00:00",
       "publication_date": "2026-12-18",
       "publication_precision": "date",
-      "fetched_at": "2026-12-18T13:00:18.934076+00:00",
+      "fetched_at": "2026-12-18T16:44:01.824157+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -179,7 +224,7 @@
       "published_at": "2026-12-18T05:00:00+00:00",
       "publication_date": "2026-12-18",
       "publication_precision": "date",
-      "fetched_at": "2026-12-18T13:00:18.934076+00:00",
+      "fetched_at": "2026-12-18T16:44:01.824157+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -191,7 +236,7 @@
       "published_at": "2026-12-18T05:00:00+00:00",
       "publication_date": "2026-12-18",
       "publication_precision": "date",
-      "fetched_at": "2026-12-18T13:00:18.934076+00:00",
+      "fetched_at": "2026-12-18T16:44:01.824157+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -203,7 +248,7 @@
       "published_at": "2026-12-18T05:00:00+00:00",
       "publication_date": "2026-12-18",
       "publication_precision": "date",
-      "fetched_at": "2026-12-18T13:00:18.934076+00:00",
+      "fetched_at": "2026-12-18T16:44:01.824157+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -215,7 +260,7 @@
       "published_at": "2026-12-18T05:00:00+00:00",
       "publication_date": "2026-12-18",
       "publication_precision": "date",
-      "fetched_at": "2026-12-18T13:00:18.934076+00:00",
+      "fetched_at": "2026-12-18T16:44:01.824157+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -227,7 +272,7 @@
       "published_at": "2026-12-18T05:00:00+00:00",
       "publication_date": "2026-12-18",
       "publication_precision": "date",
-      "fetched_at": "2026-12-18T13:00:18.934076+00:00",
+      "fetched_at": "2026-12-18T16:44:01.824157+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -239,7 +284,7 @@
       "published_at": "2026-12-18T05:00:00+00:00",
       "publication_date": "2026-12-18",
       "publication_precision": "date",
-      "fetched_at": "2026-12-18T13:00:18.934076+00:00",
+      "fetched_at": "2026-12-18T16:44:01.824157+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -251,7 +296,7 @@
       "published_at": "2026-12-18T05:00:00+00:00",
       "publication_date": "2026-12-18",
       "publication_precision": "date",
-      "fetched_at": "2026-12-18T13:00:18.934076+00:00",
+      "fetched_at": "2026-12-18T16:44:01.824157+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -263,7 +308,7 @@
       "published_at": "2026-12-18T05:00:00+00:00",
       "publication_date": "2026-12-18",
       "publication_precision": "date",
-      "fetched_at": "2026-12-18T13:00:18.934076+00:00",
+      "fetched_at": "2026-12-18T16:44:01.824157+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -275,7 +320,7 @@
       "published_at": "2026-12-18T05:00:00+00:00",
       "publication_date": "2026-12-18",
       "publication_precision": "date",
-      "fetched_at": "2026-12-18T13:00:18.934076+00:00",
+      "fetched_at": "2026-12-18T16:44:01.824157+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -287,7 +332,7 @@
       "published_at": "2026-12-18T05:00:00+00:00",
       "publication_date": "2026-12-18",
       "publication_precision": "date",
-      "fetched_at": "2026-12-18T13:00:18.934076+00:00",
+      "fetched_at": "2026-12-18T16:44:01.824157+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -299,7 +344,7 @@
       "published_at": "2026-12-18T05:00:00+00:00",
       "publication_date": "2026-12-18",
       "publication_precision": "date",
-      "fetched_at": "2026-12-18T13:00:18.934076+00:00",
+      "fetched_at": "2026-12-18T16:44:01.824157+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -311,7 +356,7 @@
       "published_at": "2026-12-18T05:00:00+00:00",
       "publication_date": "2026-12-18",
       "publication_precision": "date",
-      "fetched_at": "2026-12-18T13:00:18.934076+00:00",
+      "fetched_at": "2026-12-18T16:44:01.824157+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -323,7 +368,7 @@
       "published_at": "2026-12-18T05:00:00+00:00",
       "publication_date": "2026-12-18",
       "publication_precision": "date",
-      "fetched_at": "2026-12-18T13:00:18.934076+00:00",
+      "fetched_at": "2026-12-18T16:44:01.824157+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -335,17 +380,27 @@
       "published_at": "2026-12-18T05:00:00+00:00",
       "publication_date": "2026-12-18",
       "publication_precision": "date",
-      "fetched_at": "2026-12-18T13:00:18.934076+00:00",
+      "fetched_at": "2026-12-18T16:44:01.824157+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.bea.gov/news/2026/us-international-transactions-and-investment-position-3rd-quarter-2026",
+      "source": "BEA official release index",
+      "title": "U.S. International Transactions and Investment Position, 3rd Quarter 2026",
+      "published_at": "2026-12-18T05:00:00+00:00",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-18T16:44:01.824157+00:00",
+      "category": "経済・金融・生活",
+      "status": "unverified"
     },
     {
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm",
       "source": "Federal Reserve",
       "title": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
       "published_at": "2026-12-17T16:00:00+00:00",
-      "fetched_at": "2026-12-18T13:00:18.934076+00:00",
+      "fetched_at": "2026-12-18T16:44:01.824157+00:00",
       "category": "経済・金融・生活",
       "status": "unverified"
     },
@@ -354,7 +409,7 @@
       "source": "Federal Reserve",
       "title": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
       "published_at": "2026-12-17T16:00:00+00:00",
-      "fetched_at": "2026-12-18T13:00:18.934076+00:00",
+      "fetched_at": "2026-12-18T16:44:01.824157+00:00",
       "category": "経済・金融・生活",
       "status": "unverified"
     },
@@ -363,7 +418,7 @@
       "source": "EIA Today in Energy",
       "title": "Global seaborne diesel exports recovered in October",
       "published_at": "2026-12-17T14:00:00+00:00",
-      "fetched_at": "2026-12-18T13:00:18.934076+00:00",
+      "fetched_at": "2026-12-18T16:44:01.824157+00:00",
       "category": "経済・金融・生活",
       "status": "unverified"
     },
@@ -372,7 +427,7 @@
       "source": "Census Economic Indicators",
       "title": "New Residential Construction",
       "published_at": "2026-12-17T13:30:00+00:00",
-      "fetched_at": "2026-12-18T13:00:18.934076+00:00",
+      "fetched_at": "2026-12-18T16:44:01.824157+00:00",
       "category": "経済・金融・生活",
       "status": "unverified"
     },
@@ -381,7 +436,7 @@
       "source": "NIST",
       "title": "NIST Initiates Effort to Help Distinguish Deepfakes From Real Evidence",
       "published_at": "2026-12-17T12:00:00+00:00",
-      "fetched_at": "2026-12-18T13:00:18.934076+00:00",
+      "fetched_at": "2026-12-18T16:44:01.824157+00:00",
       "category": "AI・技術",
       "status": "unverified"
     },
@@ -464,7 +519,7 @@
       "published_at": "2026-12-17T05:00:00+00:00",
       "publication_date": "2026-12-17",
       "publication_precision": "date",
-      "fetched_at": "2026-12-18T13:00:18.934076+00:00",
+      "fetched_at": "2026-12-18T16:44:01.824157+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -476,7 +531,7 @@
       "published_at": "2026-12-17T05:00:00+00:00",
       "publication_date": "2026-12-17",
       "publication_precision": "date",
-      "fetched_at": "2026-12-18T13:00:18.934076+00:00",
+      "fetched_at": "2026-12-18T16:44:01.824157+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -488,7 +543,7 @@
       "published_at": "2026-12-17T05:00:00+00:00",
       "publication_date": "2026-12-17",
       "publication_precision": "date",
-      "fetched_at": "2026-12-18T13:00:18.934076+00:00",
+      "fetched_at": "2026-12-18T16:44:01.824157+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -500,7 +555,7 @@
       "published_at": "2026-12-17T05:00:00+00:00",
       "publication_date": "2026-12-17",
       "publication_precision": "date",
-      "fetched_at": "2026-12-18T13:00:18.934076+00:00",
+      "fetched_at": "2026-12-18T16:44:01.824157+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -512,7 +567,7 @@
       "published_at": "2026-12-17T05:00:00+00:00",
       "publication_date": "2026-12-17",
       "publication_precision": "date",
-      "fetched_at": "2026-12-18T13:00:18.934076+00:00",
+      "fetched_at": "2026-12-18T16:44:01.824157+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -524,7 +579,7 @@
       "published_at": "2026-12-17T05:00:00+00:00",
       "publication_date": "2026-12-17",
       "publication_precision": "date",
-      "fetched_at": "2026-12-18T13:00:18.934076+00:00",
+      "fetched_at": "2026-12-18T16:44:01.824157+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -536,7 +591,7 @@
       "published_at": "2026-12-17T05:00:00+00:00",
       "publication_date": "2026-12-17",
       "publication_precision": "date",
-      "fetched_at": "2026-12-18T13:00:18.934076+00:00",
+      "fetched_at": "2026-12-18T16:44:01.824157+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -548,7 +603,7 @@
       "published_at": "2026-12-17T05:00:00+00:00",
       "publication_date": "2026-12-17",
       "publication_precision": "date",
-      "fetched_at": "2026-12-18T13:00:18.934076+00:00",
+      "fetched_at": "2026-12-18T16:44:01.824157+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -560,7 +615,7 @@
       "published_at": "2026-12-17T05:00:00+00:00",
       "publication_date": "2026-12-17",
       "publication_precision": "date",
-      "fetched_at": "2026-12-18T13:00:18.934076+00:00",
+      "fetched_at": "2026-12-18T16:44:01.824157+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -582,7 +637,7 @@
       "source": "Census Economic Indicators",
       "title": "Manufacturing and Trade Inventories and Sales",
       "published_at": "2026-12-16T15:00:00+00:00",
-      "fetched_at": "2026-12-18T13:00:18.934076+00:00",
+      "fetched_at": "2026-12-18T16:44:01.824157+00:00",
       "category": "経済・金融・生活",
       "status": "unverified"
     },
@@ -591,7 +646,7 @@
       "source": "Census Economic Indicators",
       "title": "Advance Monthly Sales for Retail and Food Services",
       "published_at": "2026-12-16T13:30:00+00:00",
-      "fetched_at": "2026-12-18T13:00:18.934076+00:00",
+      "fetched_at": "2026-12-18T16:44:01.824157+00:00",
       "category": "経済・金融・生活",
       "status": "unverified"
     },
