@@ -1,4 +1,6 @@
 {
   "collect_enabled": true,
-  "intake_enabled": true
+  "intake_enabled": true,
+  "editor_packet_enabled": true,
+  "packet_request_enabled": false
 }

@@ -22,6 +22,9 @@ EDITOR_REF = "refs/heads/awne/editorial-inbox"
 
 
 def enabled(mode, flags, branch):
+    if mode == "packet-request":
+        return (enabled("collect", flags, branch)
+                and flags.get("packet_request_enabled", True) is True)
     return branch == "refs/heads/main" and flags.get(PRODUCTION_FLAGS[mode]) is True
 
 
@@ -168,7 +171,7 @@ def main():
     mode, branch, *args = sys.argv[1:]
     root = Path.cwd()
     flags = json.loads((root / "awne/production.json").read_text(encoding="utf-8"))
-    if not enabled("collect" if mode == "packet-request" else mode, flags, branch):
+    if not enabled(mode, flags, branch):
         print(f"HOLD: AWNE {mode} is disabled")
         return
     git(root, "config", "user.name", "github-actions[bot]")
