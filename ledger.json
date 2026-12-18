@@ -468,9 +468,10 @@
       "story": "source-955634cd4a03d65f8594f026",
       "sha256": "1cd981dc1336382aaf0df25daf9a7f7dc8e3b8e4894daa339dbe53727dc30577",
       "text": "ハリケーンの住宅被害、浸水区域外でも雨水侵入が深刻に　米NISTが報告\n米国立標準技術研究所（NIST）は18日、2022年のハリケーン「イアン」による住宅被害の調査結果を公表した。屋根材の耐風性能や雨水侵入の評価方法の改善を提言した。\n\n詳細・出典はこちら👇\nhttps://america-watch.github.io/America-Watch/news/2026-12-19-source-955634cd4a03d65f8594f026.html",
-      "status": "staged",
-      "updated": 1797638035,
-      "next_check": 0
+      "status": "published",
+      "updated": 1797638038,
+      "next_check": 1797638038,
+      "reason": null
     }
   },
   "requests": [
