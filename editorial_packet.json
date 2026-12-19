@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-19T11:51:22.994894+00:00",
-  "date": "2026-12-19",
-  "candidate_store_updated_at": "2026-12-19T11:51:20.182350+00:00",
-  "expires_at": "2026-12-19T13:51:22.994894+00:00",
+  "generated_at": "2026-12-19T16:54:21.903907+00:00",
+  "date": "2026-12-20",
+  "candidate_store_updated_at": "2026-12-19T16:54:17.990400+00:00",
+  "expires_at": "2026-12-19T18:54:21.903907+00:00",
   "can_edit": true,
   "hold_reason": null,
   "candidates": [
@@ -120,15 +120,15 @@
     }
   ],
   "max_submissions": 1,
-  "published_today": 1,
-  "inbox_today": 1,
-  "queued_today": 1,
-  "unique_today": 1,
-  "remaining_today": 11,
+  "published_today": 0,
+  "inbox_today": 0,
+  "queued_today": 0,
+  "unique_today": 0,
+  "remaining_today": 12,
   "candidate_exclusions": {
     "source_not_ready": 2,
     "invalid_metadata": 26,
     "source_limit": 5
   },
-  "packet_id": "1ff828faada1385634f89575"
+  "packet_id": "4a62223b3d58c6e013110ffe"
 }
