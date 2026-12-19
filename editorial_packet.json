@@ -1,25 +1,11 @@
 {
-  "generated_at": "2026-12-18T21:02:24.288749+00:00",
+  "generated_at": "2026-12-19T00:16:09.427221+00:00",
   "date": "2026-12-19",
-  "candidate_store_updated_at": "2026-12-18T21:02:22.277714+00:00",
-  "expires_at": "2026-12-18T23:02:24.288749+00:00",
+  "candidate_store_updated_at": "2026-12-19T00:16:06.215549+00:00",
+  "expires_at": "2026-12-19T02:16:09.427221+00:00",
   "can_edit": true,
   "hold_reason": null,
   "candidates": [
-    {
-      "candidate_id": "955634cd4a03d65f8594f026",
-      "story_id": "source-955634cd4a03d65f8594f026",
-      "title": "NIST Report Assesses Wind Damage From Hurricane Ian’s Landfall in Florida",
-      "source": "NIST",
-      "published_at": "2026-12-18T12:00:00+00:00",
-      "url": "https://www.nist.gov/news-events/news/2026/12/nist-report-assesses-wind-damage-hurricane-ians-landfall-florida",
-      "category": "AI・技術",
-      "summary": "",
-      "source_status": "eligible",
-      "duplicate_check": "no_exact_match",
-      "priority_reason": "newest_first",
-      "priority": 1
-    },
     {
       "candidate_id": "1107859b9f5b36f43e33eb87",
       "story_id": "source-1107859b9f5b36f43e33eb87",
@@ -32,7 +18,7 @@
       "source_status": "eligible",
       "duplicate_check": "no_exact_match",
       "priority_reason": "newest_first",
-      "priority": 2
+      "priority": 1
     },
     {
       "candidate_id": "07432d30a324651117edcaa4",
@@ -46,7 +32,7 @@
       "source_status": "eligible",
       "duplicate_check": "no_exact_match",
       "priority_reason": "newest_first",
-      "priority": 3
+      "priority": 2
     },
     {
       "candidate_id": "b710db4378fd20a01c7ca8b7",
@@ -60,7 +46,7 @@
       "source_status": "eligible",
       "duplicate_check": "no_exact_match",
       "priority_reason": "newest_first",
-      "priority": 4
+      "priority": 3
     },
     {
       "candidate_id": "0041b60e8b8728bbf21b457e",
@@ -74,7 +60,7 @@
       "source_status": "eligible",
       "duplicate_check": "no_exact_match",
       "priority_reason": "newest_first",
-      "priority": 5
+      "priority": 4
     },
     {
       "candidate_id": "716d09a45ee613454462f4ec",
@@ -88,7 +74,7 @@
       "source_status": "eligible",
       "duplicate_check": "no_exact_match",
       "priority_reason": "newest_first",
-      "priority": 6
+      "priority": 5
     },
     {
       "candidate_id": "1908d4b44d849fd5465a8b5b",
@@ -102,7 +88,7 @@
       "source_status": "eligible",
       "duplicate_check": "no_exact_match",
       "priority_reason": "newest_first",
-      "priority": 7
+      "priority": 6
     },
     {
       "candidate_id": "5ed75e7def5971c0f047035b",
@@ -116,19 +102,33 @@
       "source_status": "eligible",
       "duplicate_check": "no_exact_match",
       "priority_reason": "newest_first",
+      "priority": 7
+    },
+    {
+      "candidate_id": "479f335b146c7a7fa49ed92f",
+      "story_id": "source-479f335b146c7a7fa49ed92f",
+      "title": "NIST Initiates Effort to Help Distinguish Deepfakes From Real Evidence",
+      "source": "NIST",
+      "published_at": "2026-12-17T12:00:00+00:00",
+      "url": "https://www.nist.gov/news-events/news/2026/12/nist-initiates-effort-help-distinguish-deepfakes-real-evidence",
+      "category": "AI・技術",
+      "summary": "",
+      "source_status": "eligible",
+      "duplicate_check": "no_exact_match",
+      "priority_reason": "newest_first",
       "priority": 8
     }
   ],
   "max_submissions": 1,
-  "published_today": 0,
-  "inbox_today": 0,
-  "queued_today": 0,
-  "unique_today": 0,
-  "remaining_today": 12,
+  "published_today": 1,
+  "inbox_today": 1,
+  "queued_today": 1,
+  "unique_today": 1,
+  "remaining_today": 11,
   "candidate_exclusions": {
     "source_not_ready": 2,
     "invalid_metadata": 30,
-    "source_limit": 4
+    "source_limit": 5
   },
-  "packet_id": "3896d736e37a8b74f47026a4"
+  "packet_id": "390c6e94bb1902dfc8e878b3"
 }
