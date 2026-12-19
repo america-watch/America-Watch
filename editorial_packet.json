@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-19T00:16:09.427221+00:00",
+  "generated_at": "2026-12-19T06:03:21.639306+00:00",
   "date": "2026-12-19",
-  "candidate_store_updated_at": "2026-12-19T00:16:06.215549+00:00",
-  "expires_at": "2026-12-19T02:16:09.427221+00:00",
+  "candidate_store_updated_at": "2026-12-19T06:03:19.585403+00:00",
+  "expires_at": "2026-12-19T08:03:21.639306+00:00",
   "can_edit": true,
   "hold_reason": null,
   "candidates": [
@@ -127,8 +127,8 @@
   "remaining_today": 11,
   "candidate_exclusions": {
     "source_not_ready": 2,
-    "invalid_metadata": 30,
+    "invalid_metadata": 26,
     "source_limit": 5
   },
-  "packet_id": "390c6e94bb1902dfc8e878b3"
+  "packet_id": "89b3697176739e4eac6365dc"
 }

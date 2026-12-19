@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-19T00:16:06.215549+00:00",
+  "checked_at": "2026-12-19T06:03:19.585403+00:00",
   "sources": [
     {
       "source": "Federal Reserve",
@@ -39,8 +39,8 @@
       "mode": "collect",
       "feed_url": "https://www.justice.gov/news/rss",
       "feed": "ok",
-      "entries": 4,
-      "dated_entries": 4,
+      "entries": 2,
+      "dated_entries": 2,
       "oldest": "2026-12-18T12:00:00+00:00",
       "newest": "2026-12-18T12:00:00+00:00"
     },
@@ -177,7 +177,7 @@
       "source": "Department of Justice",
       "title": "Two Charged in $21M Tax Refund Fraud Scheme",
       "published_at": "2026-12-18T12:00:00+00:00",
-      "fetched_at": "2026-12-19T00:16:06.215549+00:00",
+      "fetched_at": "2026-12-19T06:03:19.585403+00:00",
       "category": "政治・選挙・司法",
       "status": "unverified"
     },
@@ -204,7 +204,7 @@
       "source": "Department of Justice",
       "title": "Los Angeles Woman Pleads Guilty to $9M Laboratory Testing Fraud Targeting Medicare",
       "published_at": "2026-12-18T12:00:00+00:00",
-      "fetched_at": "2026-12-19T00:16:06.215549+00:00",
+      "fetched_at": "2026-12-19T06:03:19.585403+00:00",
       "category": "政治・選挙・司法",
       "status": "unverified"
     },
@@ -222,7 +222,7 @@
       "source": "CDC EID",
       "title": "Expansion of Panton-Valentine Leukocidin–Negative ST953-IV MRSA, Australia, 2022–2023",
       "published_at": "2026-12-18T05:00:00+00:00",
-      "fetched_at": "2026-12-19T00:16:06.215549+00:00",
+      "fetched_at": "2026-12-19T06:03:19.585403+00:00",
       "category": "健康・公衆衛生",
       "status": "unverified"
     },
@@ -233,7 +233,7 @@
       "published_at": "2026-12-18T05:00:00+00:00",
       "publication_date": "2026-12-18",
       "publication_precision": "date",
-      "fetched_at": "2026-12-19T00:16:06.215549+00:00",
+      "fetched_at": "2026-12-19T06:03:19.585403+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -245,7 +245,7 @@
       "published_at": "2026-12-18T05:00:00+00:00",
       "publication_date": "2026-12-18",
       "publication_precision": "date",
-      "fetched_at": "2026-12-19T00:16:06.215549+00:00",
+      "fetched_at": "2026-12-19T06:03:19.585403+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -257,7 +257,7 @@
       "published_at": "2026-12-18T05:00:00+00:00",
       "publication_date": "2026-12-18",
       "publication_precision": "date",
-      "fetched_at": "2026-12-19T00:16:06.215549+00:00",
+      "fetched_at": "2026-12-19T06:03:19.585403+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -269,7 +269,7 @@
       "published_at": "2026-12-18T05:00:00+00:00",
       "publication_date": "2026-12-18",
       "publication_precision": "date",
-      "fetched_at": "2026-12-19T00:16:06.215549+00:00",
+      "fetched_at": "2026-12-19T06:03:19.585403+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -281,7 +281,7 @@
       "published_at": "2026-12-18T05:00:00+00:00",
       "publication_date": "2026-12-18",
       "publication_precision": "date",
-      "fetched_at": "2026-12-19T00:16:06.215549+00:00",
+      "fetched_at": "2026-12-19T06:03:19.585403+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -293,7 +293,7 @@
       "published_at": "2026-12-18T05:00:00+00:00",
       "publication_date": "2026-12-18",
       "publication_precision": "date",
-      "fetched_at": "2026-12-19T00:16:06.215549+00:00",
+      "fetched_at": "2026-12-19T06:03:19.585403+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -305,7 +305,7 @@
       "published_at": "2026-12-18T05:00:00+00:00",
       "publication_date": "2026-12-18",
       "publication_precision": "date",
-      "fetched_at": "2026-12-19T00:16:06.215549+00:00",
+      "fetched_at": "2026-12-19T06:03:19.585403+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -317,7 +317,7 @@
       "published_at": "2026-12-18T05:00:00+00:00",
       "publication_date": "2026-12-18",
       "publication_precision": "date",
-      "fetched_at": "2026-12-19T00:16:06.215549+00:00",
+      "fetched_at": "2026-12-19T06:03:19.585403+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -329,7 +329,7 @@
       "published_at": "2026-12-18T05:00:00+00:00",
       "publication_date": "2026-12-18",
       "publication_precision": "date",
-      "fetched_at": "2026-12-19T00:16:06.215549+00:00",
+      "fetched_at": "2026-12-19T06:03:19.585403+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -341,7 +341,7 @@
       "published_at": "2026-12-18T05:00:00+00:00",
       "publication_date": "2026-12-18",
       "publication_precision": "date",
-      "fetched_at": "2026-12-19T00:16:06.215549+00:00",
+      "fetched_at": "2026-12-19T06:03:19.585403+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -353,7 +353,7 @@
       "published_at": "2026-12-18T05:00:00+00:00",
       "publication_date": "2026-12-18",
       "publication_precision": "date",
-      "fetched_at": "2026-12-19T00:16:06.215549+00:00",
+      "fetched_at": "2026-12-19T06:03:19.585403+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -365,7 +365,7 @@
       "published_at": "2026-12-18T05:00:00+00:00",
       "publication_date": "2026-12-18",
       "publication_precision": "date",
-      "fetched_at": "2026-12-19T00:16:06.215549+00:00",
+      "fetched_at": "2026-12-19T06:03:19.585403+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -377,7 +377,7 @@
       "published_at": "2026-12-18T05:00:00+00:00",
       "publication_date": "2026-12-18",
       "publication_precision": "date",
-      "fetched_at": "2026-12-19T00:16:06.215549+00:00",
+      "fetched_at": "2026-12-19T06:03:19.585403+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -389,7 +389,7 @@
       "published_at": "2026-12-18T05:00:00+00:00",
       "publication_date": "2026-12-18",
       "publication_precision": "date",
-      "fetched_at": "2026-12-19T00:16:06.215549+00:00",
+      "fetched_at": "2026-12-19T06:03:19.585403+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -401,7 +401,7 @@
       "published_at": "2026-12-18T05:00:00+00:00",
       "publication_date": "2026-12-18",
       "publication_precision": "date",
-      "fetched_at": "2026-12-19T00:16:06.215549+00:00",
+      "fetched_at": "2026-12-19T06:03:19.585403+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -413,7 +413,7 @@
       "published_at": "2026-12-18T05:00:00+00:00",
       "publication_date": "2026-12-18",
       "publication_precision": "date",
-      "fetched_at": "2026-12-19T00:16:06.215549+00:00",
+      "fetched_at": "2026-12-19T06:03:19.585403+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -424,7 +424,7 @@
       "title": "U.S. International Transactions and Investment Position, 3rd Quarter 2026",
       "published_at": "2026-12-18T05:00:00+00:00",
       "publication_precision": "date",
-      "fetched_at": "2026-12-19T00:16:06.215549+00:00",
+      "fetched_at": "2026-12-19T06:03:19.585403+00:00",
       "category": "経済・金融・生活",
       "status": "unverified"
     },
@@ -433,7 +433,7 @@
       "source": "Federal Reserve",
       "title": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
       "published_at": "2026-12-17T16:00:00+00:00",
-      "fetched_at": "2026-12-19T00:16:06.215549+00:00",
+      "fetched_at": "2026-12-19T06:03:19.585403+00:00",
       "category": "経済・金融・生活",
       "status": "unverified"
     },
@@ -442,7 +442,7 @@
       "source": "Federal Reserve",
       "title": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
       "published_at": "2026-12-17T16:00:00+00:00",
-      "fetched_at": "2026-12-19T00:16:06.215549+00:00",
+      "fetched_at": "2026-12-19T06:03:19.585403+00:00",
       "category": "経済・金融・生活",
       "status": "unverified"
     },
@@ -460,7 +460,7 @@
       "source": "Census Economic Indicators",
       "title": "New Residential Construction",
       "published_at": "2026-12-17T13:30:00+00:00",
-      "fetched_at": "2026-12-19T00:16:06.215549+00:00",
+      "fetched_at": "2026-12-19T06:03:19.585403+00:00",
       "category": "経済・金融・生活",
       "status": "unverified"
     },
@@ -469,7 +469,7 @@
       "source": "NIST",
       "title": "NIST Initiates Effort to Help Distinguish Deepfakes From Real Evidence",
       "published_at": "2026-12-17T12:00:00+00:00",
-      "fetched_at": "2026-12-19T00:16:06.215549+00:00",
+      "fetched_at": "2026-12-19T06:03:19.585403+00:00",
       "category": "AI・技術",
       "status": "unverified"
     },
@@ -552,7 +552,7 @@
       "published_at": "2026-12-17T05:00:00+00:00",
       "publication_date": "2026-12-17",
       "publication_precision": "date",
-      "fetched_at": "2026-12-19T00:16:06.215549+00:00",
+      "fetched_at": "2026-12-19T06:03:19.585403+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -564,7 +564,7 @@
       "published_at": "2026-12-17T05:00:00+00:00",
       "publication_date": "2026-12-17",
       "publication_precision": "date",
-      "fetched_at": "2026-12-19T00:16:06.215549+00:00",
+      "fetched_at": "2026-12-19T06:03:19.585403+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -576,7 +576,7 @@
       "published_at": "2026-12-17T05:00:00+00:00",
       "publication_date": "2026-12-17",
       "publication_precision": "date",
-      "fetched_at": "2026-12-19T00:16:06.215549+00:00",
+      "fetched_at": "2026-12-19T06:03:19.585403+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -588,7 +588,7 @@
       "published_at": "2026-12-17T05:00:00+00:00",
       "publication_date": "2026-12-17",
       "publication_precision": "date",
-      "fetched_at": "2026-12-19T00:16:06.215549+00:00",
+      "fetched_at": "2026-12-19T06:03:19.585403+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -600,7 +600,7 @@
       "published_at": "2026-12-17T05:00:00+00:00",
       "publication_date": "2026-12-17",
       "publication_precision": "date",
-      "fetched_at": "2026-12-19T00:16:06.215549+00:00",
+      "fetched_at": "2026-12-19T06:03:19.585403+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -612,7 +612,7 @@
       "published_at": "2026-12-17T05:00:00+00:00",
       "publication_date": "2026-12-17",
       "publication_precision": "date",
-      "fetched_at": "2026-12-19T00:16:06.215549+00:00",
+      "fetched_at": "2026-12-19T06:03:19.585403+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -624,7 +624,7 @@
       "published_at": "2026-12-17T05:00:00+00:00",
       "publication_date": "2026-12-17",
       "publication_precision": "date",
-      "fetched_at": "2026-12-19T00:16:06.215549+00:00",
+      "fetched_at": "2026-12-19T06:03:19.585403+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -636,7 +636,7 @@
       "published_at": "2026-12-17T05:00:00+00:00",
       "publication_date": "2026-12-17",
       "publication_precision": "date",
-      "fetched_at": "2026-12-19T00:16:06.215549+00:00",
+      "fetched_at": "2026-12-19T06:03:19.585403+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -648,7 +648,7 @@
       "published_at": "2026-12-17T05:00:00+00:00",
       "publication_date": "2026-12-17",
       "publication_precision": "date",
-      "fetched_at": "2026-12-19T00:16:06.215549+00:00",
+      "fetched_at": "2026-12-19T06:03:19.585403+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -670,7 +670,7 @@
       "source": "Census Economic Indicators",
       "title": "Manufacturing and Trade Inventories and Sales",
       "published_at": "2026-12-16T15:00:00+00:00",
-      "fetched_at": "2026-12-19T00:16:06.215549+00:00",
+      "fetched_at": "2026-12-19T06:03:19.585403+00:00",
       "category": "経済・金融・生活",
       "status": "unverified"
     },
@@ -679,7 +679,7 @@
       "source": "Census Economic Indicators",
       "title": "Advance Monthly Sales for Retail and Food Services",
       "published_at": "2026-12-16T13:30:00+00:00",
-      "fetched_at": "2026-12-19T00:16:06.215549+00:00",
+      "fetched_at": "2026-12-19T06:03:19.585403+00:00",
       "category": "経済・金融・生活",
       "status": "unverified"
     },
@@ -718,54 +718,6 @@
       "fetched_at": "2026-12-16T18:49:44.072965+00:00",
       "category": "政治・選挙・司法",
       "status": "unverified"
-    },
-    {
-      "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25631/lake-america-technical-amendment",
-      "source": "Federal Register",
-      "title": "Lake America Technical Amendment",
-      "published_at": "2026-12-16T05:00:00+00:00",
-      "publication_date": "2026-12-16",
-      "publication_precision": "date",
-      "fetched_at": "2026-12-18T08:00:37.159311+00:00",
-      "category": null,
-      "status": "unverified",
-      "requires_document_hunter_check": true
-    },
-    {
-      "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25587/safety-zone-southern-california-annual-firework-events-for-the-los-angeles-long-beach-captain-of-the",
-      "source": "Federal Register",
-      "title": "Safety Zone; Southern California Annual Firework Events for the Los Angeles-Long Beach Captain of the Port Zone",
-      "published_at": "2026-12-16T05:00:00+00:00",
-      "publication_date": "2026-12-16",
-      "publication_precision": "date",
-      "fetched_at": "2026-12-18T08:00:37.159311+00:00",
-      "category": null,
-      "status": "unverified",
-      "requires_document_hunter_check": true
-    },
-    {
-      "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25561/amendment-of-restricted-area-r-5801-and-revocation-of-r-5803-chambersburg-pa",
-      "source": "Federal Register",
-      "title": "Amendment of Restricted Area R-5801 and Revocation of R-5803; Chambersburg, PA",
-      "published_at": "2026-12-16T05:00:00+00:00",
-      "publication_date": "2026-12-16",
-      "publication_precision": "date",
-      "fetched_at": "2026-12-18T08:00:37.159311+00:00",
-      "category": null,
-      "status": "unverified",
-      "requires_document_hunter_check": true
-    },
-    {
-      "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25560/safety-zones-annual-events-in-the-captain-of-the-port-eastern-great-lakes-zone",
-      "source": "Federal Register",
-      "title": "Safety Zones; Annual Events in the Captain of the Port Eastern Great Lakes Zone",
-      "published_at": "2026-12-16T05:00:00+00:00",
-      "publication_date": "2026-12-16",
-      "publication_precision": "date",
-      "fetched_at": "2026-12-18T08:00:37.159311+00:00",
-      "category": null,
-      "status": "unverified",
-      "requires_document_hunter_check": true
     }
   ]
 }
