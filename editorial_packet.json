@@ -1,39 +1,11 @@
 {
-  "generated_at": "2026-12-20T16:02:46.280362+00:00",
+  "generated_at": "2026-12-20T19:55:49.191524+00:00",
   "date": "2026-12-21",
-  "candidate_store_updated_at": "2026-12-20T16:02:45.697542+00:00",
-  "expires_at": "2026-12-20T18:02:46.280362+00:00",
+  "candidate_store_updated_at": "2026-12-20T19:55:44.737313+00:00",
+  "expires_at": "2026-12-20T21:55:49.191524+00:00",
   "can_edit": true,
   "hold_reason": null,
   "candidates": [
-    {
-      "candidate_id": "923336a45910cb4e40039e82",
-      "story_id": "source-923336a45910cb4e40039e82",
-      "title": "Nigerian National Charged with Three Counts of Naturalization Fraud",
-      "source": "Department of Justice",
-      "published_at": "2026-12-19T12:00:00+00:00",
-      "url": "https://www.justice.gov/opa/pr/nigerian-national-charged-three-counts-naturalization-fraud",
-      "category": "政治・選挙・司法",
-      "summary": "",
-      "source_status": "eligible",
-      "duplicate_check": "no_exact_match",
-      "priority_reason": "newest_first",
-      "priority": 1
-    },
-    {
-      "candidate_id": "1107859b9f5b36f43e33eb87",
-      "story_id": "source-1107859b9f5b36f43e33eb87",
-      "title": "Washington State Man Sentenced for Receipt and Distribution of Child Sexual Abuse Material",
-      "source": "Department of Justice",
-      "published_at": "2026-12-18T12:00:00+00:00",
-      "url": "https://www.justice.gov/opa/pr/washington-state-man-sentenced-receipt-and-distribution-child-sexual-abuse-material",
-      "category": "政治・選挙・司法",
-      "summary": "",
-      "source_status": "eligible",
-      "duplicate_check": "no_exact_match",
-      "priority_reason": "newest_first",
-      "priority": 2
-    },
     {
       "candidate_id": "b710db4378fd20a01c7ca8b7",
       "story_id": "source-b710db4378fd20a01c7ca8b7",
@@ -46,7 +18,7 @@
       "source_status": "eligible",
       "duplicate_check": "no_exact_match",
       "priority_reason": "newest_first",
-      "priority": 3
+      "priority": 1
     },
     {
       "candidate_id": "0041b60e8b8728bbf21b457e",
@@ -60,7 +32,7 @@
       "source_status": "eligible",
       "duplicate_check": "no_exact_match",
       "priority_reason": "newest_first",
-      "priority": 4
+      "priority": 2
     }
   ],
   "max_submissions": 1,
@@ -70,9 +42,8 @@
   "unique_today": 0,
   "remaining_today": 12,
   "candidate_exclusions": {
-    "source_not_ready": 1,
-    "invalid_metadata": 16,
-    "source_limit": 6
+    "source_not_ready": 9,
+    "invalid_metadata": 16
   },
-  "packet_id": "6438d7d3c92f8cfc352a2995"
+  "packet_id": "26bd253927ce02399dd0ff4d"
 }

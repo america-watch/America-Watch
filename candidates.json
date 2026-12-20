@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-20T16:02:45.697542+00:00",
+  "checked_at": "2026-12-20T19:55:44.737313+00:00",
   "sources": [
     {
       "source": "Federal Reserve",
@@ -38,11 +38,8 @@
       "source": "Department of Justice",
       "mode": "collect",
       "feed_url": "https://www.justice.gov/news/rss",
-      "feed": "ok",
-      "entries": 1,
-      "dated_entries": 1,
-      "oldest": "2026-12-19T12:00:00+00:00",
-      "newest": "2026-12-19T12:00:00+00:00"
+      "feed": "robots_http_401",
+      "article": "not_requested"
     },
     {
       "source": "Department of State",
@@ -231,7 +228,7 @@
       "source": "CDC EID",
       "title": "Expansion of Panton-Valentine Leukocidin–Negative ST953-IV MRSA, Australia, 2022–2023",
       "published_at": "2026-12-18T05:00:00+00:00",
-      "fetched_at": "2026-12-20T16:02:45.697542+00:00",
+      "fetched_at": "2026-12-20T19:55:44.737313+00:00",
       "category": "健康・公衆衛生",
       "status": "unverified"
     },
@@ -242,7 +239,7 @@
       "published_at": "2026-12-18T05:00:00+00:00",
       "publication_date": "2026-12-18",
       "publication_precision": "date",
-      "fetched_at": "2026-12-20T16:02:45.697542+00:00",
+      "fetched_at": "2026-12-20T19:55:44.737313+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -254,7 +251,7 @@
       "published_at": "2026-12-18T05:00:00+00:00",
       "publication_date": "2026-12-18",
       "publication_precision": "date",
-      "fetched_at": "2026-12-20T16:02:45.697542+00:00",
+      "fetched_at": "2026-12-20T19:55:44.737313+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -266,7 +263,7 @@
       "published_at": "2026-12-18T05:00:00+00:00",
       "publication_date": "2026-12-18",
       "publication_precision": "date",
-      "fetched_at": "2026-12-20T16:02:45.697542+00:00",
+      "fetched_at": "2026-12-20T19:55:44.737313+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -278,7 +275,7 @@
       "published_at": "2026-12-18T05:00:00+00:00",
       "publication_date": "2026-12-18",
       "publication_precision": "date",
-      "fetched_at": "2026-12-20T16:02:45.697542+00:00",
+      "fetched_at": "2026-12-20T19:55:44.737313+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -290,7 +287,7 @@
       "published_at": "2026-12-18T05:00:00+00:00",
       "publication_date": "2026-12-18",
       "publication_precision": "date",
-      "fetched_at": "2026-12-20T16:02:45.697542+00:00",
+      "fetched_at": "2026-12-20T19:55:44.737313+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -302,7 +299,7 @@
       "published_at": "2026-12-18T05:00:00+00:00",
       "publication_date": "2026-12-18",
       "publication_precision": "date",
-      "fetched_at": "2026-12-20T16:02:45.697542+00:00",
+      "fetched_at": "2026-12-20T19:55:44.737313+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -314,7 +311,7 @@
       "published_at": "2026-12-18T05:00:00+00:00",
       "publication_date": "2026-12-18",
       "publication_precision": "date",
-      "fetched_at": "2026-12-20T16:02:45.697542+00:00",
+      "fetched_at": "2026-12-20T19:55:44.737313+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -326,7 +323,7 @@
       "published_at": "2026-12-18T05:00:00+00:00",
       "publication_date": "2026-12-18",
       "publication_precision": "date",
-      "fetched_at": "2026-12-20T16:02:45.697542+00:00",
+      "fetched_at": "2026-12-20T19:55:44.737313+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -338,7 +335,7 @@
       "published_at": "2026-12-18T05:00:00+00:00",
       "publication_date": "2026-12-18",
       "publication_precision": "date",
-      "fetched_at": "2026-12-20T16:02:45.697542+00:00",
+      "fetched_at": "2026-12-20T19:55:44.737313+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -350,7 +347,7 @@
       "published_at": "2026-12-18T05:00:00+00:00",
       "publication_date": "2026-12-18",
       "publication_precision": "date",
-      "fetched_at": "2026-12-20T16:02:45.697542+00:00",
+      "fetched_at": "2026-12-20T19:55:44.737313+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -362,7 +359,7 @@
       "published_at": "2026-12-18T05:00:00+00:00",
       "publication_date": "2026-12-18",
       "publication_precision": "date",
-      "fetched_at": "2026-12-20T16:02:45.697542+00:00",
+      "fetched_at": "2026-12-20T19:55:44.737313+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -433,7 +430,7 @@
       "title": "U.S. International Transactions and Investment Position, 3rd Quarter 2026",
       "published_at": "2026-12-18T05:00:00+00:00",
       "publication_precision": "date",
-      "fetched_at": "2026-12-20T16:02:45.697542+00:00",
+      "fetched_at": "2026-12-20T19:55:44.737313+00:00",
       "category": "経済・金融・生活",
       "status": "unverified"
     }
