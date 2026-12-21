@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-21T14:53:55.885066+00:00",
+  "checked_at": "2026-12-21T22:29:21.475728+00:00",
   "sources": [
     {
       "source": "Federal Reserve",
@@ -8,8 +8,8 @@
       "feed": "ok",
       "entries": 20,
       "dated_entries": 20,
-      "oldest": "2026-11-12T16:00:00+00:00",
-      "newest": "2026-12-17T20:30:00+00:00"
+      "oldest": "2026-11-12T17:45:00+00:00",
+      "newest": "2026-12-21T21:00:00+00:00"
     },
     {
       "source": "Bureau of Labor Statistics",
@@ -38,11 +38,8 @@
       "source": "Department of Justice",
       "mode": "collect",
       "feed_url": "https://www.justice.gov/news/rss",
-      "feed": "ok",
-      "entries": 2,
-      "dated_entries": 2,
-      "oldest": "2026-12-18T12:00:00+00:00",
-      "newest": "2026-12-19T12:00:00+00:00"
+      "feed": "robots_http_401",
+      "article": "not_requested"
     },
     {
       "source": "Department of State",
@@ -98,9 +95,9 @@
       "mode": "collect",
       "feed_url": "https://wwwnc.cdc.gov/eid/rss/upcoming.xml",
       "feed": "ok",
-      "entries": 41,
-      "dated_entries": 41,
-      "oldest": "2026-10-31T23:54:43+00:00",
+      "entries": 1,
+      "dated_entries": 1,
+      "oldest": "2026-12-18T05:00:00+00:00",
       "newest": "2026-12-18T05:00:00+00:00"
     },
     {
@@ -146,13 +143,22 @@
   "excluded_published_source": 0,
   "candidates": [
     {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
+      "source": "Federal Reserve",
+      "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
+      "published_at": "2026-12-21T21:00:00+00:00",
+      "fetched_at": "2026-12-21T22:29:21.475728+00:00",
+      "category": "経済・金融・生活",
+      "status": "unverified"
+    },
+    {
       "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25971/federal-management-regulation-disposition-of-federal-firearms",
       "source": "Federal Register",
       "title": "Federal Management Regulation; Disposition of Federal Firearms",
       "published_at": "2026-12-21T05:00:00+00:00",
       "publication_date": "2026-12-21",
       "publication_precision": "date",
-      "fetched_at": "2026-12-21T14:53:55.885066+00:00",
+      "fetched_at": "2026-12-21T22:29:21.475728+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -164,7 +170,7 @@
       "published_at": "2026-12-21T05:00:00+00:00",
       "publication_date": "2026-12-21",
       "publication_precision": "date",
-      "fetched_at": "2026-12-21T14:53:55.885066+00:00",
+      "fetched_at": "2026-12-21T22:29:21.475728+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -176,7 +182,7 @@
       "published_at": "2026-12-21T05:00:00+00:00",
       "publication_date": "2026-12-21",
       "publication_precision": "date",
-      "fetched_at": "2026-12-21T14:53:55.885066+00:00",
+      "fetched_at": "2026-12-21T22:29:21.475728+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -188,7 +194,7 @@
       "published_at": "2026-12-21T05:00:00+00:00",
       "publication_date": "2026-12-21",
       "publication_precision": "date",
-      "fetched_at": "2026-12-21T14:53:55.885066+00:00",
+      "fetched_at": "2026-12-21T22:29:21.475728+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -200,7 +206,7 @@
       "published_at": "2026-12-21T05:00:00+00:00",
       "publication_date": "2026-12-21",
       "publication_precision": "date",
-      "fetched_at": "2026-12-21T14:53:55.885066+00:00",
+      "fetched_at": "2026-12-21T22:29:21.475728+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -212,7 +218,7 @@
       "published_at": "2026-12-21T05:00:00+00:00",
       "publication_date": "2026-12-21",
       "publication_precision": "date",
-      "fetched_at": "2026-12-21T14:53:55.885066+00:00",
+      "fetched_at": "2026-12-21T22:29:21.475728+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -224,7 +230,7 @@
       "published_at": "2026-12-21T05:00:00+00:00",
       "publication_date": "2026-12-21",
       "publication_precision": "date",
-      "fetched_at": "2026-12-21T14:53:55.885066+00:00",
+      "fetched_at": "2026-12-21T22:29:21.475728+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -236,7 +242,7 @@
       "published_at": "2026-12-21T05:00:00+00:00",
       "publication_date": "2026-12-21",
       "publication_precision": "date",
-      "fetched_at": "2026-12-21T14:53:55.885066+00:00",
+      "fetched_at": "2026-12-21T22:29:21.475728+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -248,7 +254,7 @@
       "published_at": "2026-12-21T05:00:00+00:00",
       "publication_date": "2026-12-21",
       "publication_precision": "date",
-      "fetched_at": "2026-12-21T14:53:55.885066+00:00",
+      "fetched_at": "2026-12-21T22:29:21.475728+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -260,7 +266,7 @@
       "published_at": "2026-12-21T05:00:00+00:00",
       "publication_date": "2026-12-21",
       "publication_precision": "date",
-      "fetched_at": "2026-12-21T14:53:55.885066+00:00",
+      "fetched_at": "2026-12-21T22:29:21.475728+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -272,7 +278,7 @@
       "published_at": "2026-12-21T05:00:00+00:00",
       "publication_date": "2026-12-21",
       "publication_precision": "date",
-      "fetched_at": "2026-12-21T14:53:55.885066+00:00",
+      "fetched_at": "2026-12-21T22:29:21.475728+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -284,7 +290,7 @@
       "published_at": "2026-12-21T05:00:00+00:00",
       "publication_date": "2026-12-21",
       "publication_precision": "date",
-      "fetched_at": "2026-12-21T14:53:55.885066+00:00",
+      "fetched_at": "2026-12-21T22:29:21.475728+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -296,7 +302,7 @@
       "published_at": "2026-12-21T05:00:00+00:00",
       "publication_date": "2026-12-21",
       "publication_precision": "date",
-      "fetched_at": "2026-12-21T14:53:55.885066+00:00",
+      "fetched_at": "2026-12-21T22:29:21.475728+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -308,7 +314,7 @@
       "published_at": "2026-12-21T05:00:00+00:00",
       "publication_date": "2026-12-21",
       "publication_precision": "date",
-      "fetched_at": "2026-12-21T14:53:55.885066+00:00",
+      "fetched_at": "2026-12-21T22:29:21.475728+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
