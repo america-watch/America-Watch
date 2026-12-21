@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-20T23:20:07.548430+00:00",
+  "generated_at": "2026-12-21T05:14:04.655431+00:00",
   "date": "2026-12-21",
-  "candidate_store_updated_at": "2026-12-20T23:20:05.297545+00:00",
-  "expires_at": "2026-12-21T01:20:07.548430+00:00",
+  "candidate_store_updated_at": "2026-12-21T05:14:02.469380+00:00",
+  "expires_at": "2026-12-21T07:14:04.655431+00:00",
   "can_edit": true,
   "hold_reason": null,
   "candidates": [
@@ -33,34 +33,6 @@
       "duplicate_check": "no_exact_match",
       "priority_reason": "newest_first",
       "priority": 2
-    },
-    {
-      "candidate_id": "b710db4378fd20a01c7ca8b7",
-      "story_id": "source-b710db4378fd20a01c7ca8b7",
-      "title": "Expansion of Panton-Valentine Leukocidin–Negative ST953-IV MRSA, Australia, 2022–2023",
-      "source": "CDC EID",
-      "published_at": "2026-12-18T05:00:00+00:00",
-      "url": "https://wwwnc.cdc.gov/eid/article/33/2/26-1497_article",
-      "category": "健康・公衆衛生",
-      "summary": "",
-      "source_status": "eligible",
-      "duplicate_check": "no_exact_match",
-      "priority_reason": "newest_first",
-      "priority": 3
-    },
-    {
-      "candidate_id": "0041b60e8b8728bbf21b457e",
-      "story_id": "source-0041b60e8b8728bbf21b457e",
-      "title": "U.S. International Transactions and Investment Position, 3rd Quarter 2026",
-      "source": "BEA official release index",
-      "published_at": "2026-12-18T05:00:00+00:00",
-      "url": "https://www.bea.gov/news/2026/us-international-transactions-and-investment-position-3rd-quarter-2026",
-      "category": "経済・金融・生活",
-      "summary": "",
-      "source_status": "eligible",
-      "duplicate_check": "no_exact_match",
-      "priority_reason": "newest_first",
-      "priority": 4
     }
   ],
   "max_submissions": 1,
@@ -70,9 +42,9 @@
   "unique_today": 0,
   "remaining_today": 12,
   "candidate_exclusions": {
+    "invalid_metadata": 14,
     "source_not_ready": 1,
-    "invalid_metadata": 16,
     "source_limit": 6
   },
-  "packet_id": "546b9091de63bd35fa2a258c"
+  "packet_id": "65dae5352083c80ee128f929"
 }
