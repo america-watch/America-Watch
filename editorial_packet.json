@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-21T05:14:04.655431+00:00",
+  "generated_at": "2026-12-21T14:54:00.866265+00:00",
   "date": "2026-12-21",
-  "candidate_store_updated_at": "2026-12-21T05:14:02.469380+00:00",
-  "expires_at": "2026-12-21T07:14:04.655431+00:00",
+  "candidate_store_updated_at": "2026-12-21T14:53:55.885066+00:00",
+  "expires_at": "2026-12-22T00:00:00+09:00",
   "can_edit": true,
   "hold_reason": null,
   "candidates": [
@@ -19,20 +19,6 @@
       "duplicate_check": "no_exact_match",
       "priority_reason": "newest_first",
       "priority": 1
-    },
-    {
-      "candidate_id": "1107859b9f5b36f43e33eb87",
-      "story_id": "source-1107859b9f5b36f43e33eb87",
-      "title": "Washington State Man Sentenced for Receipt and Distribution of Child Sexual Abuse Material",
-      "source": "Department of Justice",
-      "published_at": "2026-12-18T12:00:00+00:00",
-      "url": "https://www.justice.gov/opa/pr/washington-state-man-sentenced-receipt-and-distribution-child-sexual-abuse-material",
-      "category": "政治・選挙・司法",
-      "summary": "",
-      "source_status": "eligible",
-      "duplicate_check": "no_exact_match",
-      "priority_reason": "newest_first",
-      "priority": 2
     }
   ],
   "max_submissions": 1,
@@ -42,9 +28,7 @@
   "unique_today": 0,
   "remaining_today": 12,
   "candidate_exclusions": {
-    "invalid_metadata": 14,
-    "source_not_ready": 1,
-    "source_limit": 6
+    "invalid_metadata": 14
   },
-  "packet_id": "65dae5352083c80ee128f929"
+  "packet_id": "c8140ff88b1610235aaec652"
 }

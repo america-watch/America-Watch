@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-21T05:14:02.469380+00:00",
+  "checked_at": "2026-12-21T14:53:55.885066+00:00",
   "sources": [
     {
       "source": "Federal Reserve",
@@ -39,9 +39,9 @@
       "mode": "collect",
       "feed_url": "https://www.justice.gov/news/rss",
       "feed": "ok",
-      "entries": 1,
-      "dated_entries": 1,
-      "oldest": "2026-12-19T12:00:00+00:00",
+      "entries": 2,
+      "dated_entries": 2,
+      "oldest": "2026-12-18T12:00:00+00:00",
       "newest": "2026-12-19T12:00:00+00:00"
     },
     {
@@ -98,8 +98,8 @@
       "mode": "collect",
       "feed_url": "https://wwwnc.cdc.gov/eid/rss/upcoming.xml",
       "feed": "ok",
-      "entries": 40,
-      "dated_entries": 40,
+      "entries": 41,
+      "dated_entries": 41,
       "oldest": "2026-10-31T23:54:43+00:00",
       "newest": "2026-12-18T05:00:00+00:00"
     },
@@ -143,7 +143,7 @@
       "newest": "2026-12-18T05:00:00+00:00"
     }
   ],
-  "excluded_published_source": 1,
+  "excluded_published_source": 0,
   "candidates": [
     {
       "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25971/federal-management-regulation-disposition-of-federal-firearms",
@@ -152,7 +152,7 @@
       "published_at": "2026-12-21T05:00:00+00:00",
       "publication_date": "2026-12-21",
       "publication_precision": "date",
-      "fetched_at": "2026-12-21T05:14:02.469380+00:00",
+      "fetched_at": "2026-12-21T14:53:55.885066+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -164,7 +164,7 @@
       "published_at": "2026-12-21T05:00:00+00:00",
       "publication_date": "2026-12-21",
       "publication_precision": "date",
-      "fetched_at": "2026-12-21T05:14:02.469380+00:00",
+      "fetched_at": "2026-12-21T14:53:55.885066+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -176,7 +176,7 @@
       "published_at": "2026-12-21T05:00:00+00:00",
       "publication_date": "2026-12-21",
       "publication_precision": "date",
-      "fetched_at": "2026-12-21T05:14:02.469380+00:00",
+      "fetched_at": "2026-12-21T14:53:55.885066+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -188,7 +188,7 @@
       "published_at": "2026-12-21T05:00:00+00:00",
       "publication_date": "2026-12-21",
       "publication_precision": "date",
-      "fetched_at": "2026-12-21T05:14:02.469380+00:00",
+      "fetched_at": "2026-12-21T14:53:55.885066+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -200,7 +200,7 @@
       "published_at": "2026-12-21T05:00:00+00:00",
       "publication_date": "2026-12-21",
       "publication_precision": "date",
-      "fetched_at": "2026-12-21T05:14:02.469380+00:00",
+      "fetched_at": "2026-12-21T14:53:55.885066+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -212,7 +212,7 @@
       "published_at": "2026-12-21T05:00:00+00:00",
       "publication_date": "2026-12-21",
       "publication_precision": "date",
-      "fetched_at": "2026-12-21T05:14:02.469380+00:00",
+      "fetched_at": "2026-12-21T14:53:55.885066+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -224,7 +224,7 @@
       "published_at": "2026-12-21T05:00:00+00:00",
       "publication_date": "2026-12-21",
       "publication_precision": "date",
-      "fetched_at": "2026-12-21T05:14:02.469380+00:00",
+      "fetched_at": "2026-12-21T14:53:55.885066+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -236,7 +236,7 @@
       "published_at": "2026-12-21T05:00:00+00:00",
       "publication_date": "2026-12-21",
       "publication_precision": "date",
-      "fetched_at": "2026-12-21T05:14:02.469380+00:00",
+      "fetched_at": "2026-12-21T14:53:55.885066+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -248,7 +248,7 @@
       "published_at": "2026-12-21T05:00:00+00:00",
       "publication_date": "2026-12-21",
       "publication_precision": "date",
-      "fetched_at": "2026-12-21T05:14:02.469380+00:00",
+      "fetched_at": "2026-12-21T14:53:55.885066+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -260,7 +260,7 @@
       "published_at": "2026-12-21T05:00:00+00:00",
       "publication_date": "2026-12-21",
       "publication_precision": "date",
-      "fetched_at": "2026-12-21T05:14:02.469380+00:00",
+      "fetched_at": "2026-12-21T14:53:55.885066+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -272,7 +272,7 @@
       "published_at": "2026-12-21T05:00:00+00:00",
       "publication_date": "2026-12-21",
       "publication_precision": "date",
-      "fetched_at": "2026-12-21T05:14:02.469380+00:00",
+      "fetched_at": "2026-12-21T14:53:55.885066+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -284,7 +284,7 @@
       "published_at": "2026-12-21T05:00:00+00:00",
       "publication_date": "2026-12-21",
       "publication_precision": "date",
-      "fetched_at": "2026-12-21T05:14:02.469380+00:00",
+      "fetched_at": "2026-12-21T14:53:55.885066+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -296,7 +296,7 @@
       "published_at": "2026-12-21T05:00:00+00:00",
       "publication_date": "2026-12-21",
       "publication_precision": "date",
-      "fetched_at": "2026-12-21T05:14:02.469380+00:00",
+      "fetched_at": "2026-12-21T14:53:55.885066+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -308,7 +308,7 @@
       "published_at": "2026-12-21T05:00:00+00:00",
       "publication_date": "2026-12-21",
       "publication_precision": "date",
-      "fetched_at": "2026-12-21T05:14:02.469380+00:00",
+      "fetched_at": "2026-12-21T14:53:55.885066+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -318,79 +318,7 @@
       "source": "Department of Justice",
       "title": "Nigerian National Charged with Three Counts of Naturalization Fraud",
       "published_at": "2026-12-19T12:00:00+00:00",
-      "fetched_at": "2026-12-21T05:14:02.469380+00:00",
-      "category": "政治・選挙・司法",
-      "status": "unverified"
-    },
-    {
-      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68644",
-      "source": "EIA Today in Energy",
-      "title": "Operators plan to increase nuclear capacity by 1 gigawatt by 2034 from planned uprates",
-      "published_at": "2026-12-18T14:00:00+00:00",
-      "fetched_at": "2026-12-18T16:44:01.824157+00:00",
-      "category": "経済・金融・生活",
-      "status": "unverified"
-    },
-    {
-      "url": "https://www.justice.gov/opa/pr/washington-state-man-sentenced-receipt-and-distribution-child-sexual-abuse-material",
-      "source": "Department of Justice",
-      "title": "Washington State Man Sentenced for Receipt and Distribution of Child Sexual Abuse Material",
-      "published_at": "2026-12-18T12:00:00+00:00",
-      "fetched_at": "2026-12-18T16:44:01.824157+00:00",
-      "category": "政治・選挙・司法",
-      "status": "unverified"
-    },
-    {
-      "url": "https://www.justice.gov/opa/pr/virginia-man-pleads-guilty-helping-steal-kuwaiti-government-health-care-funds",
-      "source": "Department of Justice",
-      "title": "Virginia Man Pleads Guilty to Helping Steal Kuwaiti Government Health Care Funds",
-      "published_at": "2026-12-18T12:00:00+00:00",
-      "fetched_at": "2026-12-18T21:02:22.277714+00:00",
-      "category": "政治・選挙・司法",
-      "status": "unverified"
-    },
-    {
-      "url": "https://www.justice.gov/opa/pr/two-charged-21m-tax-refund-fraud-scheme",
-      "source": "Department of Justice",
-      "title": "Two Charged in $21M Tax Refund Fraud Scheme",
-      "published_at": "2026-12-18T12:00:00+00:00",
-      "fetched_at": "2026-12-19T20:10:55.363245+00:00",
-      "category": "政治・選挙・司法",
-      "status": "unverified"
-    },
-    {
-      "url": "https://www.justice.gov/opa/pr/senegalese-businessman-pleads-guilty-bribing-foreign-government-official-lucrative-land",
-      "source": "Department of Justice",
-      "title": "Senegalese Businessman Pleads Guilty to Bribing Foreign Government Official for Lucrative Land Grant",
-      "published_at": "2026-12-18T12:00:00+00:00",
-      "fetched_at": "2026-12-19T11:51:20.182350+00:00",
-      "category": "政治・選挙・司法",
-      "status": "unverified"
-    },
-    {
-      "url": "https://www.justice.gov/opa/pr/minnesota-man-pleads-guilty-receipt-and-possession-child-sexual-abuse-material",
-      "source": "Department of Justice",
-      "title": "Minnesota Man Pleads Guilty to Receipt and Possession of Child Sexual Abuse Material",
-      "published_at": "2026-12-18T12:00:00+00:00",
-      "fetched_at": "2026-12-18T16:44:01.824157+00:00",
-      "category": "政治・選挙・司法",
-      "status": "unverified"
-    },
-    {
-      "url": "https://www.justice.gov/opa/pr/los-angeles-woman-pleads-guilty-9m-laboratory-testing-fraud-targeting-medicare",
-      "source": "Department of Justice",
-      "title": "Los Angeles Woman Pleads Guilty to $9M Laboratory Testing Fraud Targeting Medicare",
-      "published_at": "2026-12-18T12:00:00+00:00",
-      "fetched_at": "2026-12-19T20:10:55.363245+00:00",
-      "category": "政治・選挙・司法",
-      "status": "unverified"
-    },
-    {
-      "url": "https://www.justice.gov/opa/pr/justice-department-and-education-department-secure-agreement-reforming-special-school",
-      "source": "Department of Justice",
-      "title": "Justice Department and Education Department Secure Agreement Reforming Special School District of St. Louis’s Seclusion and Restraint Practices",
-      "published_at": "2026-12-18T12:00:00+00:00",
-      "fetched_at": "2026-12-19T11:51:20.182350+00:00",
+      "fetched_at": "2026-12-21T14:53:55.885066+00:00",
       "category": "政治・選挙・司法",
       "status": "unverified"
     }
