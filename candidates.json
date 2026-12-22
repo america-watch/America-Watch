@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-21T22:29:21.475728+00:00",
+  "checked_at": "2026-12-22T03:47:01.749954+00:00",
   "sources": [
     {
       "source": "Federal Reserve",
@@ -38,8 +38,11 @@
       "source": "Department of Justice",
       "mode": "collect",
       "feed_url": "https://www.justice.gov/news/rss",
-      "feed": "robots_http_401",
-      "article": "not_requested"
+      "feed": "ok",
+      "entries": 0,
+      "dated_entries": 0,
+      "oldest": null,
+      "newest": null
     },
     {
       "source": "Department of State",
@@ -147,7 +150,7 @@
       "source": "Federal Reserve",
       "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
       "published_at": "2026-12-21T21:00:00+00:00",
-      "fetched_at": "2026-12-21T22:29:21.475728+00:00",
+      "fetched_at": "2026-12-22T03:47:01.749954+00:00",
       "category": "経済・金融・生活",
       "status": "unverified"
     },
@@ -158,7 +161,7 @@
       "published_at": "2026-12-21T05:00:00+00:00",
       "publication_date": "2026-12-21",
       "publication_precision": "date",
-      "fetched_at": "2026-12-21T22:29:21.475728+00:00",
+      "fetched_at": "2026-12-22T03:47:01.749954+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -170,7 +173,7 @@
       "published_at": "2026-12-21T05:00:00+00:00",
       "publication_date": "2026-12-21",
       "publication_precision": "date",
-      "fetched_at": "2026-12-21T22:29:21.475728+00:00",
+      "fetched_at": "2026-12-22T03:47:01.749954+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -182,7 +185,7 @@
       "published_at": "2026-12-21T05:00:00+00:00",
       "publication_date": "2026-12-21",
       "publication_precision": "date",
-      "fetched_at": "2026-12-21T22:29:21.475728+00:00",
+      "fetched_at": "2026-12-22T03:47:01.749954+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -194,7 +197,7 @@
       "published_at": "2026-12-21T05:00:00+00:00",
       "publication_date": "2026-12-21",
       "publication_precision": "date",
-      "fetched_at": "2026-12-21T22:29:21.475728+00:00",
+      "fetched_at": "2026-12-22T03:47:01.749954+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -206,7 +209,7 @@
       "published_at": "2026-12-21T05:00:00+00:00",
       "publication_date": "2026-12-21",
       "publication_precision": "date",
-      "fetched_at": "2026-12-21T22:29:21.475728+00:00",
+      "fetched_at": "2026-12-22T03:47:01.749954+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -218,7 +221,7 @@
       "published_at": "2026-12-21T05:00:00+00:00",
       "publication_date": "2026-12-21",
       "publication_precision": "date",
-      "fetched_at": "2026-12-21T22:29:21.475728+00:00",
+      "fetched_at": "2026-12-22T03:47:01.749954+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -230,7 +233,7 @@
       "published_at": "2026-12-21T05:00:00+00:00",
       "publication_date": "2026-12-21",
       "publication_precision": "date",
-      "fetched_at": "2026-12-21T22:29:21.475728+00:00",
+      "fetched_at": "2026-12-22T03:47:01.749954+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -242,7 +245,7 @@
       "published_at": "2026-12-21T05:00:00+00:00",
       "publication_date": "2026-12-21",
       "publication_precision": "date",
-      "fetched_at": "2026-12-21T22:29:21.475728+00:00",
+      "fetched_at": "2026-12-22T03:47:01.749954+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -254,7 +257,7 @@
       "published_at": "2026-12-21T05:00:00+00:00",
       "publication_date": "2026-12-21",
       "publication_precision": "date",
-      "fetched_at": "2026-12-21T22:29:21.475728+00:00",
+      "fetched_at": "2026-12-22T03:47:01.749954+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -266,7 +269,7 @@
       "published_at": "2026-12-21T05:00:00+00:00",
       "publication_date": "2026-12-21",
       "publication_precision": "date",
-      "fetched_at": "2026-12-21T22:29:21.475728+00:00",
+      "fetched_at": "2026-12-22T03:47:01.749954+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -278,7 +281,7 @@
       "published_at": "2026-12-21T05:00:00+00:00",
       "publication_date": "2026-12-21",
       "publication_precision": "date",
-      "fetched_at": "2026-12-21T22:29:21.475728+00:00",
+      "fetched_at": "2026-12-22T03:47:01.749954+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -290,7 +293,7 @@
       "published_at": "2026-12-21T05:00:00+00:00",
       "publication_date": "2026-12-21",
       "publication_precision": "date",
-      "fetched_at": "2026-12-21T22:29:21.475728+00:00",
+      "fetched_at": "2026-12-22T03:47:01.749954+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -302,7 +305,7 @@
       "published_at": "2026-12-21T05:00:00+00:00",
       "publication_date": "2026-12-21",
       "publication_precision": "date",
-      "fetched_at": "2026-12-21T22:29:21.475728+00:00",
+      "fetched_at": "2026-12-22T03:47:01.749954+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -314,7 +317,7 @@
       "published_at": "2026-12-21T05:00:00+00:00",
       "publication_date": "2026-12-21",
       "publication_precision": "date",
-      "fetched_at": "2026-12-21T22:29:21.475728+00:00",
+      "fetched_at": "2026-12-22T03:47:01.749954+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true

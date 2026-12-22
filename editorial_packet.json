@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-21T22:29:26.382244+00:00",
+  "generated_at": "2026-12-22T03:47:06.376183+00:00",
   "date": "2026-12-22",
-  "candidate_store_updated_at": "2026-12-21T22:29:21.475728+00:00",
-  "expires_at": "2026-12-22T00:29:26.382244+00:00",
+  "candidate_store_updated_at": "2026-12-22T03:47:01.749954+00:00",
+  "expires_at": "2026-12-22T05:47:06.376183+00:00",
   "can_edit": true,
   "hold_reason": null,
   "candidates": [
@@ -19,6 +19,20 @@
       "duplicate_check": "no_exact_match",
       "priority_reason": "newest_first",
       "priority": 1
+    },
+    {
+      "candidate_id": "923336a45910cb4e40039e82",
+      "story_id": "source-923336a45910cb4e40039e82",
+      "title": "Nigerian National Charged with Three Counts of Naturalization Fraud",
+      "source": "Department of Justice",
+      "published_at": "2026-12-19T12:00:00+00:00",
+      "url": "https://www.justice.gov/opa/pr/nigerian-national-charged-three-counts-naturalization-fraud",
+      "category": "政治・選挙・司法",
+      "summary": "",
+      "source_status": "eligible",
+      "duplicate_check": "no_exact_match",
+      "priority_reason": "newest_first",
+      "priority": 2
     }
   ],
   "max_submissions": 1,
@@ -28,8 +42,7 @@
   "unique_today": 0,
   "remaining_today": 12,
   "candidate_exclusions": {
-    "invalid_metadata": 14,
-    "source_not_ready": 1
+    "invalid_metadata": 14
   },
-  "packet_id": "218fa9dcb21607dec959824f"
+  "packet_id": "ccbd036a0c84ea920c51a6d9"
 }
