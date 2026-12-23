@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-22T19:07:25.966579+00:00",
+  "checked_at": "2026-12-23T00:20:04.699068+00:00",
   "sources": [
     {
       "source": "Federal Reserve",
@@ -38,8 +38,11 @@
       "source": "Department of Justice",
       "mode": "collect",
       "feed_url": "https://www.justice.gov/news/rss",
-      "feed": "http_403",
-      "article": "not_requested"
+      "feed": "ok",
+      "entries": 1,
+      "dated_entries": 1,
+      "oldest": "2026-12-22T12:00:00+00:00",
+      "newest": "2026-12-22T12:00:00+00:00"
     },
     {
       "source": "Department of State",
@@ -143,13 +146,22 @@
   "excluded_published_source": 0,
   "candidates": [
     {
+      "url": "https://www.justice.gov/opa/pr/minnesota-man-pleads-guilty-34m-conspiracy-defraud-medicaid-housing-services-program",
+      "source": "Department of Justice",
+      "title": "Minnesota Man Pleads Guilty to $3.4M Conspiracy to Defraud Medicaid Housing Services Program",
+      "published_at": "2026-12-22T12:00:00+00:00",
+      "fetched_at": "2026-12-23T00:20:04.699068+00:00",
+      "category": "政治・選挙・司法",
+      "status": "unverified"
+    },
+    {
       "url": "https://www.federalregister.gov/documents/2026/12/22/2026-26100/removal-of-regulations-relating-to-the-irish-peace-process-cultural-exchange-and-training-program",
       "source": "Federal Register",
       "title": "Removal of Regulations Relating to the Irish Peace Process Cultural Exchange and Training Program",
       "published_at": "2026-12-22T05:00:00+00:00",
       "publication_date": "2026-12-22",
       "publication_precision": "date",
-      "fetched_at": "2026-12-22T19:07:25.966579+00:00",
+      "fetched_at": "2026-12-23T00:20:04.699068+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -161,7 +173,7 @@
       "published_at": "2026-12-22T05:00:00+00:00",
       "publication_date": "2026-12-22",
       "publication_precision": "date",
-      "fetched_at": "2026-12-22T19:07:25.966579+00:00",
+      "fetched_at": "2026-12-23T00:20:04.699068+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -173,7 +185,7 @@
       "published_at": "2026-12-22T05:00:00+00:00",
       "publication_date": "2026-12-22",
       "publication_precision": "date",
-      "fetched_at": "2026-12-22T19:07:25.966579+00:00",
+      "fetched_at": "2026-12-23T00:20:04.699068+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -185,7 +197,7 @@
       "published_at": "2026-12-22T05:00:00+00:00",
       "publication_date": "2026-12-22",
       "publication_precision": "date",
-      "fetched_at": "2026-12-22T19:07:25.966579+00:00",
+      "fetched_at": "2026-12-23T00:20:04.699068+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -197,7 +209,7 @@
       "published_at": "2026-12-22T05:00:00+00:00",
       "publication_date": "2026-12-22",
       "publication_precision": "date",
-      "fetched_at": "2026-12-22T19:07:25.966579+00:00",
+      "fetched_at": "2026-12-23T00:20:04.699068+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -209,7 +221,7 @@
       "published_at": "2026-12-22T05:00:00+00:00",
       "publication_date": "2026-12-22",
       "publication_precision": "date",
-      "fetched_at": "2026-12-22T19:07:25.966579+00:00",
+      "fetched_at": "2026-12-23T00:20:04.699068+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -221,7 +233,7 @@
       "published_at": "2026-12-22T05:00:00+00:00",
       "publication_date": "2026-12-22",
       "publication_precision": "date",
-      "fetched_at": "2026-12-22T19:07:25.966579+00:00",
+      "fetched_at": "2026-12-23T00:20:04.699068+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -233,7 +245,7 @@
       "published_at": "2026-12-22T05:00:00+00:00",
       "publication_date": "2026-12-22",
       "publication_precision": "date",
-      "fetched_at": "2026-12-22T19:07:25.966579+00:00",
+      "fetched_at": "2026-12-23T00:20:04.699068+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -245,7 +257,7 @@
       "published_at": "2026-12-22T05:00:00+00:00",
       "publication_date": "2026-12-22",
       "publication_precision": "date",
-      "fetched_at": "2026-12-22T19:07:25.966579+00:00",
+      "fetched_at": "2026-12-23T00:20:04.699068+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -257,7 +269,7 @@
       "published_at": "2026-12-22T05:00:00+00:00",
       "publication_date": "2026-12-22",
       "publication_precision": "date",
-      "fetched_at": "2026-12-22T19:07:25.966579+00:00",
+      "fetched_at": "2026-12-23T00:20:04.699068+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -269,7 +281,7 @@
       "published_at": "2026-12-22T05:00:00+00:00",
       "publication_date": "2026-12-22",
       "publication_precision": "date",
-      "fetched_at": "2026-12-22T19:07:25.966579+00:00",
+      "fetched_at": "2026-12-23T00:20:04.699068+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -281,7 +293,7 @@
       "published_at": "2026-12-22T05:00:00+00:00",
       "publication_date": "2026-12-22",
       "publication_precision": "date",
-      "fetched_at": "2026-12-22T19:07:25.966579+00:00",
+      "fetched_at": "2026-12-23T00:20:04.699068+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -293,7 +305,7 @@
       "published_at": "2026-12-22T05:00:00+00:00",
       "publication_date": "2026-12-22",
       "publication_precision": "date",
-      "fetched_at": "2026-12-22T19:07:25.966579+00:00",
+      "fetched_at": "2026-12-23T00:20:04.699068+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -305,7 +317,7 @@
       "published_at": "2026-12-22T05:00:00+00:00",
       "publication_date": "2026-12-22",
       "publication_precision": "date",
-      "fetched_at": "2026-12-22T19:07:25.966579+00:00",
+      "fetched_at": "2026-12-23T00:20:04.699068+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -317,7 +329,7 @@
       "published_at": "2026-12-22T05:00:00+00:00",
       "publication_date": "2026-12-22",
       "publication_precision": "date",
-      "fetched_at": "2026-12-22T19:07:25.966579+00:00",
+      "fetched_at": "2026-12-23T00:20:04.699068+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -329,7 +341,7 @@
       "published_at": "2026-12-22T05:00:00+00:00",
       "publication_date": "2026-12-22",
       "publication_precision": "date",
-      "fetched_at": "2026-12-22T19:07:25.966579+00:00",
+      "fetched_at": "2026-12-23T00:20:04.699068+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -341,7 +353,7 @@
       "published_at": "2026-12-22T05:00:00+00:00",
       "publication_date": "2026-12-22",
       "publication_precision": "date",
-      "fetched_at": "2026-12-22T19:07:25.966579+00:00",
+      "fetched_at": "2026-12-23T00:20:04.699068+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -353,7 +365,7 @@
       "published_at": "2026-12-22T05:00:00+00:00",
       "publication_date": "2026-12-22",
       "publication_precision": "date",
-      "fetched_at": "2026-12-22T19:07:25.966579+00:00",
+      "fetched_at": "2026-12-23T00:20:04.699068+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -363,7 +375,7 @@
       "source": "Federal Reserve",
       "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
       "published_at": "2026-12-21T21:00:00+00:00",
-      "fetched_at": "2026-12-22T19:07:25.966579+00:00",
+      "fetched_at": "2026-12-23T00:20:04.699068+00:00",
       "category": "経済・金融・生活",
       "status": "unverified"
     },
@@ -374,7 +386,7 @@
       "published_at": "2026-12-21T05:00:00+00:00",
       "publication_date": "2026-12-21",
       "publication_precision": "date",
-      "fetched_at": "2026-12-22T19:07:25.966579+00:00",
+      "fetched_at": "2026-12-23T00:20:04.699068+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -386,7 +398,7 @@
       "published_at": "2026-12-21T05:00:00+00:00",
       "publication_date": "2026-12-21",
       "publication_precision": "date",
-      "fetched_at": "2026-12-22T19:07:25.966579+00:00",
+      "fetched_at": "2026-12-23T00:20:04.699068+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -398,7 +410,7 @@
       "published_at": "2026-12-21T05:00:00+00:00",
       "publication_date": "2026-12-21",
       "publication_precision": "date",
-      "fetched_at": "2026-12-22T19:07:25.966579+00:00",
+      "fetched_at": "2026-12-23T00:20:04.699068+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -410,7 +422,7 @@
       "published_at": "2026-12-21T05:00:00+00:00",
       "publication_date": "2026-12-21",
       "publication_precision": "date",
-      "fetched_at": "2026-12-22T19:07:25.966579+00:00",
+      "fetched_at": "2026-12-23T00:20:04.699068+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -422,7 +434,7 @@
       "published_at": "2026-12-21T05:00:00+00:00",
       "publication_date": "2026-12-21",
       "publication_precision": "date",
-      "fetched_at": "2026-12-22T19:07:25.966579+00:00",
+      "fetched_at": "2026-12-23T00:20:04.699068+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -434,7 +446,7 @@
       "published_at": "2026-12-21T05:00:00+00:00",
       "publication_date": "2026-12-21",
       "publication_precision": "date",
-      "fetched_at": "2026-12-22T19:07:25.966579+00:00",
+      "fetched_at": "2026-12-23T00:20:04.699068+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -446,7 +458,7 @@
       "published_at": "2026-12-21T05:00:00+00:00",
       "publication_date": "2026-12-21",
       "publication_precision": "date",
-      "fetched_at": "2026-12-22T19:07:25.966579+00:00",
+      "fetched_at": "2026-12-23T00:20:04.699068+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
