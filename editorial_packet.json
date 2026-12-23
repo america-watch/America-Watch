@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-23T00:20:05.322433+00:00",
+  "generated_at": "2026-12-23T07:02:14.685440+00:00",
   "date": "2026-12-23",
-  "candidate_store_updated_at": "2026-12-23T00:20:04.699068+00:00",
-  "expires_at": "2026-12-23T02:20:05.322433+00:00",
+  "candidate_store_updated_at": "2026-12-23T07:02:13.277764+00:00",
+  "expires_at": "2026-12-23T09:02:14.685440+00:00",
   "can_edit": true,
   "hold_reason": null,
   "candidates": [
@@ -21,6 +21,20 @@
       "priority": 1
     },
     {
+      "candidate_id": "c2e17138a9c29b7f2035a18c",
+      "story_id": "source-c2e17138a9c29b7f2035a18c",
+      "title": "Justice Department Secures $1.2M Settlement in Sexual Harassment Lawsuit Against Illinois Landlord",
+      "source": "Department of Justice",
+      "published_at": "2026-12-22T12:00:00+00:00",
+      "url": "https://www.justice.gov/opa/pr/justice-department-secures-12m-settlement-sexual-harassment-lawsuit-against-illinois",
+      "category": "政治・選挙・司法",
+      "summary": "",
+      "source_status": "eligible",
+      "duplicate_check": "no_exact_match",
+      "priority_reason": "newest_first",
+      "priority": 2
+    },
+    {
       "candidate_id": "74775371bbd92ef72bcddeb6",
       "story_id": "source-74775371bbd92ef72bcddeb6",
       "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
@@ -32,7 +46,7 @@
       "source_status": "eligible",
       "duplicate_check": "no_exact_match",
       "priority_reason": "newest_first",
-      "priority": 2
+      "priority": 3
     }
   ],
   "max_submissions": 1,
@@ -44,5 +58,5 @@
   "candidate_exclusions": {
     "invalid_metadata": 32
   },
-  "packet_id": "4e8a1f53234adfde60d49627"
+  "packet_id": "f66be75c762c3b447b75c300"
 }
