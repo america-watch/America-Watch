@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-23T14:45:21.132960+00:00",
+  "checked_at": "2026-12-23T20:33:18.143275+00:00",
   "sources": [
     {
       "source": "Federal Reserve",
@@ -39,10 +39,10 @@
       "mode": "collect",
       "feed_url": "https://www.justice.gov/news/rss",
       "feed": "ok",
-      "entries": 2,
-      "dated_entries": 2,
-      "oldest": "2026-12-22T12:00:00+00:00",
-      "newest": "2026-12-22T12:00:00+00:00"
+      "entries": 1,
+      "dated_entries": 1,
+      "oldest": "2026-12-23T12:00:00+00:00",
+      "newest": "2026-12-23T12:00:00+00:00"
     },
     {
       "source": "Department of State",
@@ -90,8 +90,8 @@
       "feed": "ok",
       "entries": 25,
       "dated_entries": 25,
-      "oldest": "2026-12-21T05:00:00+00:00",
-      "newest": "2026-12-22T05:00:00+00:00"
+      "oldest": "2026-12-22T05:00:00+00:00",
+      "newest": "2026-12-23T05:00:00+00:00"
     },
     {
       "source": "CDC EID",
@@ -111,7 +111,7 @@
       "entries": 18,
       "dated_entries": 18,
       "oldest": "2026-10-28T14:00:00+00:00",
-      "newest": "2026-12-23T13:30:00+00:00"
+      "newest": "2026-12-23T15:00:00+00:00"
     },
     {
       "source": "EIA Today in Energy",
@@ -146,13 +146,271 @@
   "excluded_published_source": 0,
   "candidates": [
     {
+      "url": "https://www.census.gov/construction/nrs/",
+      "source": "Census Economic Indicators",
+      "title": "New Home Sales",
+      "published_at": "2026-12-23T15:00:00+00:00",
+      "fetched_at": "2026-12-23T20:33:18.143275+00:00",
+      "category": "経済・金融・生活",
+      "status": "unverified"
+    },
+    {
       "url": "https://www.census.gov/manufacturing/m3/",
       "source": "Census Economic Indicators",
       "title": "Advance Monthly Manufacturers' Shipments, Inventories, and Orders",
       "published_at": "2026-12-23T13:30:00+00:00",
-      "fetched_at": "2026-12-23T14:45:21.132960+00:00",
+      "fetched_at": "2026-12-23T20:33:18.143275+00:00",
       "category": "経済・金融・生活",
       "status": "unverified"
+    },
+    {
+      "url": "https://www.justice.gov/opa/pr/appeals-court-affirms-compensation-owed-arlington-national-cemetery-expansion",
+      "source": "Department of Justice",
+      "title": "Appeals Court Affirms Compensation Owed for Arlington National Cemetery Expansion",
+      "published_at": "2026-12-23T12:00:00+00:00",
+      "fetched_at": "2026-12-23T20:33:18.143275+00:00",
+      "category": "政治・選挙・司法",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26231/airworthiness-directives-atr-gie-avions-de-transport-rgional-airplanes",
+      "source": "Federal Register",
+      "title": "Airworthiness Directives; ATR-GIE Avions de Transport Régional Airplanes",
+      "published_at": "2026-12-23T05:00:00+00:00",
+      "publication_date": "2026-12-23",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-23T20:33:18.143275+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26230/airworthiness-directives-bombardier-inc-airplanes",
+      "source": "Federal Register",
+      "title": "Airworthiness Directives; Bombardier, Inc. Airplanes",
+      "published_at": "2026-12-23T05:00:00+00:00",
+      "publication_date": "2026-12-23",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-23T20:33:18.143275+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26226/medical-devices-general-and-plastic-surgery-devices-classification-of-the-anal-fistula-closure",
+      "source": "Federal Register",
+      "title": "Medical Devices; General and Plastic Surgery Devices; Classification of the Anal Fistula Closure Device",
+      "published_at": "2026-12-23T05:00:00+00:00",
+      "publication_date": "2026-12-23",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-23T20:33:18.143275+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26220/reef-fish-fishery-of-the-gulf-of-america-amendment-58b",
+      "source": "Federal Register",
+      "title": "Reef Fish Fishery of the Gulf of America; Amendment 58B",
+      "published_at": "2026-12-23T05:00:00+00:00",
+      "publication_date": "2026-12-23",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-23T20:33:18.143275+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26217/fisheries-of-the-exclusive-economic-zone-off-alaska-pacific-ocean-perch-in-the-bering-sea-subarea-of",
+      "source": "Federal Register",
+      "title": "Fisheries of the Exclusive Economic Zone Off Alaska; Pacific Ocean Perch in the Bering Sea Subarea of the Bering Sea and Aleutian Islands Management Area",
+      "published_at": "2026-12-23T05:00:00+00:00",
+      "publication_date": "2026-12-23",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-23T20:33:18.143275+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26208/application-of-the-personal-responsibility-and-work-opportunity-reconciliation-act-of-1996-to-the",
+      "source": "Federal Register",
+      "title": "Application of the Personal Responsibility and Work Opportunity Reconciliation Act of 1996 to the Refunded Portion of Certain Federal Refundable Tax Credits",
+      "published_at": "2026-12-23T05:00:00+00:00",
+      "publication_date": "2026-12-23",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-23T20:33:18.143275+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26206/the-trade-through-rule-and-locked-and-crossed-markets-provisions-of-regulation-nms",
+      "source": "Federal Register",
+      "title": "The Trade-Through Rule and Locked and Crossed Markets Provisions of Regulation NMS",
+      "published_at": "2026-12-23T05:00:00+00:00",
+      "publication_date": "2026-12-23",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-23T20:33:18.143275+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26205/whistleblower-incentives-and-protections",
+      "source": "Federal Register",
+      "title": "Whistleblower Incentives and Protections",
+      "published_at": "2026-12-23T05:00:00+00:00",
+      "publication_date": "2026-12-23",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-23T20:33:18.143275+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26199/further-reducing-bureaucracy-and-burden-from-the-administration-for-native-americans",
+      "source": "Federal Register",
+      "title": "Further Reducing Bureaucracy and Burden From the Administration for Native Americans",
+      "published_at": "2026-12-23T05:00:00+00:00",
+      "publication_date": "2026-12-23",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-23T20:33:18.143275+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26197/procedures-for-chemical-risk-evaluation-under-the-toxic-substances-control-act-tsca",
+      "source": "Federal Register",
+      "title": "Procedures for Chemical Risk Evaluation Under the Toxic Substances Control Act (TSCA)",
+      "published_at": "2026-12-23T05:00:00+00:00",
+      "publication_date": "2026-12-23",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-23T20:33:18.143275+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26196/reducing-bureaucracy-and-burden-for-the-repatriation-of-mentally-ill-nationals",
+      "source": "Federal Register",
+      "title": "Reducing Bureaucracy and Burden for the Repatriation of Mentally Ill Nationals",
+      "published_at": "2026-12-23T05:00:00+00:00",
+      "publication_date": "2026-12-23",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-23T20:33:18.143275+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26193/safety-zone-brandon-road-lock-and-dam-to-lake-michigan-including-des-plaines-river-chicago-sanitary",
+      "source": "Federal Register",
+      "title": "Safety Zone, Brandon Road Lock and Dam to Lake Michigan Including Des Plaines River, Chicago Sanitary and Ship Canal, Chicago River, and Calumet-Saganashkee Channel, Chicago, IL",
+      "published_at": "2026-12-23T05:00:00+00:00",
+      "publication_date": "2026-12-23",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-23T20:33:18.143275+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26191/safety-zone-gulf-of-america-and-south-bay-starbase-tx",
+      "source": "Federal Register",
+      "title": "Safety Zone; Gulf of America and South Bay, Starbase, TX",
+      "published_at": "2026-12-23T05:00:00+00:00",
+      "publication_date": "2026-12-23",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-23T20:33:18.143275+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26190/southern-california-annual-firework-events-for-the-los-angeles-long-beach-captain-of-the-port-zone",
+      "source": "Federal Register",
+      "title": "Southern California Annual Firework Events for the Los Angeles Long Beach Captain of the Port Zone",
+      "published_at": "2026-12-23T05:00:00+00:00",
+      "publication_date": "2026-12-23",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-23T20:33:18.143275+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26168/calendar-year-2027-home-health-prospective-payment-system-hh-pps-rate-update-requirements-for-the-hh",
+      "source": "Federal Register",
+      "title": "Calendar Year 2027 Home Health Prospective Payment System (HH PPS) Rate Update; Requirements for the HH Quality Reporting Program and the Expanded HH Value-Based Purchasing Model; Medicare Provider Enrollment, Durable Medical Equipment (DME), and DME, Prosthetics, Orthotics, and Supplies (DMEPOS) Policies; Correction",
+      "published_at": "2026-12-23T05:00:00+00:00",
+      "publication_date": "2026-12-23",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-23T20:33:18.143275+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26136/risk-management-and-financial-assurance-for-ocs-lease-and-grant-obligations",
+      "source": "Federal Register",
+      "title": "Risk Management and Financial Assurance for OCS Lease and Grant Obligations",
+      "published_at": "2026-12-23T05:00:00+00:00",
+      "publication_date": "2026-12-23",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-23T20:33:18.143275+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26135/passenger-equipment-safety-standards-standards-for-high-speed-trainsets",
+      "source": "Federal Register",
+      "title": "Passenger Equipment Safety Standards; Standards for High-Speed Trainsets",
+      "published_at": "2026-12-23T05:00:00+00:00",
+      "publication_date": "2026-12-23",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-23T20:33:18.143275+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26134/officials-purchasing-of-property-and-services",
+      "source": "Federal Register",
+      "title": "Officials; Purchasing of Property and Services",
+      "published_at": "2026-12-23T05:00:00+00:00",
+      "publication_date": "2026-12-23",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-23T20:33:18.143275+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26133/extension-of-tolerances-for-emergency-exemptions-multiple-chemicals",
+      "source": "Federal Register",
+      "title": "Extension of Tolerances for Emergency Exemptions; Multiple Chemicals",
+      "published_at": "2026-12-23T05:00:00+00:00",
+      "publication_date": "2026-12-23",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-23T20:33:18.143275+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26112/trichloroethylene-tce-regulation-under-the-toxic-substances-control-act-tsca-compliance-date",
+      "source": "Federal Register",
+      "title": "Trichloroethylene (TCE); Regulation Under the Toxic Substances Control Act (TSCA); Compliance Date Extensions",
+      "published_at": "2026-12-23T05:00:00+00:00",
+      "publication_date": "2026-12-23",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-23T20:33:18.143275+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
     },
     {
       "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026",
@@ -160,7 +418,7 @@
       "title": "Personal Income and Outlays, November 2026",
       "published_at": "2026-12-23T05:00:00+00:00",
       "publication_precision": "date",
-      "fetched_at": "2026-12-23T14:45:21.132960+00:00",
+      "fetched_at": "2026-12-23T20:33:18.143275+00:00",
       "category": "経済・金融・生活",
       "status": "unverified"
     },
@@ -170,7 +428,7 @@
       "title": "GDP (Third Estimate), Industries, Corporate Profits, State GDP, and State Personal Income, 3rd Quarter 2026",
       "published_at": "2026-12-23T05:00:00+00:00",
       "publication_precision": "date",
-      "fetched_at": "2026-12-23T14:45:21.132960+00:00",
+      "fetched_at": "2026-12-23T20:33:18.143275+00:00",
       "category": "経済・金融・生活",
       "status": "unverified"
     },
@@ -199,7 +457,7 @@
       "published_at": "2026-12-22T05:00:00+00:00",
       "publication_date": "2026-12-22",
       "publication_precision": "date",
-      "fetched_at": "2026-12-23T14:45:21.132960+00:00",
+      "fetched_at": "2026-12-23T20:33:18.143275+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -211,7 +469,7 @@
       "published_at": "2026-12-22T05:00:00+00:00",
       "publication_date": "2026-12-22",
       "publication_precision": "date",
-      "fetched_at": "2026-12-23T14:45:21.132960+00:00",
+      "fetched_at": "2026-12-23T20:33:18.143275+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -223,7 +481,7 @@
       "published_at": "2026-12-22T05:00:00+00:00",
       "publication_date": "2026-12-22",
       "publication_precision": "date",
-      "fetched_at": "2026-12-23T14:45:21.132960+00:00",
+      "fetched_at": "2026-12-23T20:33:18.143275+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -235,7 +493,7 @@
       "published_at": "2026-12-22T05:00:00+00:00",
       "publication_date": "2026-12-22",
       "publication_precision": "date",
-      "fetched_at": "2026-12-23T14:45:21.132960+00:00",
+      "fetched_at": "2026-12-23T20:33:18.143275+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -247,7 +505,7 @@
       "published_at": "2026-12-22T05:00:00+00:00",
       "publication_date": "2026-12-22",
       "publication_precision": "date",
-      "fetched_at": "2026-12-23T14:45:21.132960+00:00",
+      "fetched_at": "2026-12-23T20:33:18.143275+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -413,7 +671,7 @@
       "source": "Federal Reserve",
       "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
       "published_at": "2026-12-21T21:00:00+00:00",
-      "fetched_at": "2026-12-23T14:45:21.132960+00:00",
+      "fetched_at": "2026-12-23T20:33:18.143275+00:00",
       "category": "経済・金融・生活",
       "status": "unverified"
     },

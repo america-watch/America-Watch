@@ -1,11 +1,25 @@
 {
-  "generated_at": "2026-12-23T14:45:23.682627+00:00",
-  "date": "2026-12-23",
-  "candidate_store_updated_at": "2026-12-23T14:45:21.132960+00:00",
-  "expires_at": "2026-12-24T00:00:00+09:00",
+  "generated_at": "2026-12-23T20:33:20.957285+00:00",
+  "date": "2026-12-24",
+  "candidate_store_updated_at": "2026-12-23T20:33:18.143275+00:00",
+  "expires_at": "2026-12-23T22:33:20.957285+00:00",
   "can_edit": true,
   "hold_reason": null,
   "candidates": [
+    {
+      "candidate_id": "0ca3e30f3697297160ed858b",
+      "story_id": "source-0ca3e30f3697297160ed858b",
+      "title": "New Home Sales",
+      "source": "Census Economic Indicators",
+      "published_at": "2026-12-23T15:00:00+00:00",
+      "url": "https://www.census.gov/construction/nrs/",
+      "category": "経済・金融・生活",
+      "summary": "",
+      "source_status": "eligible",
+      "duplicate_check": "no_exact_match",
+      "priority_reason": "newest_first",
+      "priority": 1
+    },
     {
       "candidate_id": "11bb37a44e0a2037d047be38",
       "story_id": "source-11bb37a44e0a2037d047be38",
@@ -18,7 +32,21 @@
       "source_status": "eligible",
       "duplicate_check": "no_exact_match",
       "priority_reason": "newest_first",
-      "priority": 1
+      "priority": 2
+    },
+    {
+      "candidate_id": "4ccbbb5b2ccdaee609bba2a8",
+      "story_id": "source-4ccbbb5b2ccdaee609bba2a8",
+      "title": "Appeals Court Affirms Compensation Owed for Arlington National Cemetery Expansion",
+      "source": "Department of Justice",
+      "published_at": "2026-12-23T12:00:00+00:00",
+      "url": "https://www.justice.gov/opa/pr/appeals-court-affirms-compensation-owed-arlington-national-cemetery-expansion",
+      "category": "政治・選挙・司法",
+      "summary": "",
+      "source_status": "eligible",
+      "duplicate_check": "no_exact_match",
+      "priority_reason": "newest_first",
+      "priority": 3
     },
     {
       "candidate_id": "0a11a822f06787a606c0997a",
@@ -32,7 +60,7 @@
       "source_status": "eligible",
       "duplicate_check": "no_exact_match",
       "priority_reason": "newest_first",
-      "priority": 2
+      "priority": 4
     },
     {
       "candidate_id": "642deecb2050f049a71708f5",
@@ -46,7 +74,7 @@
       "source_status": "eligible",
       "duplicate_check": "no_exact_match",
       "priority_reason": "newest_first",
-      "priority": 3
+      "priority": 5
     },
     {
       "candidate_id": "c37732c328c885d75ef2c1b6",
@@ -60,21 +88,7 @@
       "source_status": "eligible",
       "duplicate_check": "no_exact_match",
       "priority_reason": "newest_first",
-      "priority": 4
-    },
-    {
-      "candidate_id": "c2e17138a9c29b7f2035a18c",
-      "story_id": "source-c2e17138a9c29b7f2035a18c",
-      "title": "Justice Department Secures $1.2M Settlement in Sexual Harassment Lawsuit Against Illinois Landlord",
-      "source": "Department of Justice",
-      "published_at": "2026-12-22T12:00:00+00:00",
-      "url": "https://www.justice.gov/opa/pr/justice-department-secures-12m-settlement-sexual-harassment-lawsuit-against-illinois",
-      "category": "政治・選挙・司法",
-      "summary": "",
-      "source_status": "eligible",
-      "duplicate_check": "no_exact_match",
-      "priority_reason": "newest_first",
-      "priority": 5
+      "priority": 6
     },
     {
       "candidate_id": "74775371bbd92ef72bcddeb6",
@@ -88,7 +102,7 @@
       "source_status": "eligible",
       "duplicate_check": "no_exact_match",
       "priority_reason": "newest_first",
-      "priority": 6
+      "priority": 7
     }
   ],
   "max_submissions": 1,
@@ -98,7 +112,8 @@
   "unique_today": 0,
   "remaining_today": 12,
   "candidate_exclusions": {
-    "invalid_metadata": 32
+    "invalid_metadata": 52,
+    "source_limit": 1
   },
-  "packet_id": "0a40f3d6d6b0b0be7ab2cd31"
+  "packet_id": "067997d0ddd230733c6fbdda"
 }
