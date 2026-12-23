@@ -1,11 +1,53 @@
 {
-  "generated_at": "2026-12-23T07:02:14.685440+00:00",
+  "generated_at": "2026-12-23T14:45:23.682627+00:00",
   "date": "2026-12-23",
-  "candidate_store_updated_at": "2026-12-23T07:02:13.277764+00:00",
-  "expires_at": "2026-12-23T09:02:14.685440+00:00",
+  "candidate_store_updated_at": "2026-12-23T14:45:21.132960+00:00",
+  "expires_at": "2026-12-24T00:00:00+09:00",
   "can_edit": true,
   "hold_reason": null,
   "candidates": [
+    {
+      "candidate_id": "11bb37a44e0a2037d047be38",
+      "story_id": "source-11bb37a44e0a2037d047be38",
+      "title": "Advance Monthly Manufacturers' Shipments, Inventories, and Orders",
+      "source": "Census Economic Indicators",
+      "published_at": "2026-12-23T13:30:00+00:00",
+      "url": "https://www.census.gov/manufacturing/m3/",
+      "category": "経済・金融・生活",
+      "summary": "",
+      "source_status": "eligible",
+      "duplicate_check": "no_exact_match",
+      "priority_reason": "newest_first",
+      "priority": 1
+    },
+    {
+      "candidate_id": "0a11a822f06787a606c0997a",
+      "story_id": "source-0a11a822f06787a606c0997a",
+      "title": "Personal Income and Outlays, November 2026",
+      "source": "BEA official release index",
+      "published_at": "2026-12-23T05:00:00+00:00",
+      "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026",
+      "category": "経済・金融・生活",
+      "summary": "",
+      "source_status": "eligible",
+      "duplicate_check": "no_exact_match",
+      "priority_reason": "newest_first",
+      "priority": 2
+    },
+    {
+      "candidate_id": "642deecb2050f049a71708f5",
+      "story_id": "source-642deecb2050f049a71708f5",
+      "title": "GDP (Third Estimate), Industries, Corporate Profits, State GDP, and State Personal Income, 3rd Quarter 2026",
+      "source": "BEA official release index",
+      "published_at": "2026-12-23T05:00:00+00:00",
+      "url": "https://www.bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd",
+      "category": "経済・金融・生活",
+      "summary": "",
+      "source_status": "eligible",
+      "duplicate_check": "no_exact_match",
+      "priority_reason": "newest_first",
+      "priority": 3
+    },
     {
       "candidate_id": "c37732c328c885d75ef2c1b6",
       "story_id": "source-c37732c328c885d75ef2c1b6",
@@ -18,7 +60,7 @@
       "source_status": "eligible",
       "duplicate_check": "no_exact_match",
       "priority_reason": "newest_first",
-      "priority": 1
+      "priority": 4
     },
     {
       "candidate_id": "c2e17138a9c29b7f2035a18c",
@@ -32,7 +74,7 @@
       "source_status": "eligible",
       "duplicate_check": "no_exact_match",
       "priority_reason": "newest_first",
-      "priority": 2
+      "priority": 5
     },
     {
       "candidate_id": "74775371bbd92ef72bcddeb6",
@@ -46,7 +88,7 @@
       "source_status": "eligible",
       "duplicate_check": "no_exact_match",
       "priority_reason": "newest_first",
-      "priority": 3
+      "priority": 6
     }
   ],
   "max_submissions": 1,
@@ -58,5 +100,5 @@
   "candidate_exclusions": {
     "invalid_metadata": 32
   },
-  "packet_id": "f66be75c762c3b447b75c300"
+  "packet_id": "0a40f3d6d6b0b0be7ab2cd31"
 }
