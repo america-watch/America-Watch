@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-24T01:19:23.704598+00:00",
+  "generated_at": "2026-12-24T08:40:08.827729+00:00",
   "date": "2026-12-24",
-  "candidate_store_updated_at": "2026-12-24T01:19:18.855203+00:00",
-  "expires_at": "2026-12-24T03:19:23.704598+00:00",
+  "candidate_store_updated_at": "2026-12-24T08:40:08.183869+00:00",
+  "expires_at": "2026-12-24T10:40:08.827729+00:00",
   "can_edit": true,
   "hold_reason": null,
   "candidates": [
@@ -35,6 +35,20 @@
       "priority": 2
     },
     {
+      "candidate_id": "f14d93f4746b36b15d48a5ae",
+      "story_id": "source-f14d93f4746b36b15d48a5ae",
+      "title": "Justice Department Secures Relief from Colorado’s “Algorithmic Discrimination” Law",
+      "source": "Department of Justice",
+      "published_at": "2026-12-23T12:00:00+00:00",
+      "url": "https://www.justice.gov/opa/pr/justice-department-secures-relief-colorados-algorithmic-discrimination-law",
+      "category": "政治・選挙・司法",
+      "summary": "",
+      "source_status": "eligible",
+      "duplicate_check": "no_exact_match",
+      "priority_reason": "newest_first",
+      "priority": 3
+    },
+    {
       "candidate_id": "4ccbbb5b2ccdaee609bba2a8",
       "story_id": "source-4ccbbb5b2ccdaee609bba2a8",
       "title": "Appeals Court Affirms Compensation Owed for Arlington National Cemetery Expansion",
@@ -46,7 +60,7 @@
       "source_status": "eligible",
       "duplicate_check": "no_exact_match",
       "priority_reason": "newest_first",
-      "priority": 3
+      "priority": 4
     },
     {
       "candidate_id": "0a11a822f06787a606c0997a",
@@ -60,7 +74,7 @@
       "source_status": "eligible",
       "duplicate_check": "no_exact_match",
       "priority_reason": "newest_first",
-      "priority": 4
+      "priority": 5
     },
     {
       "candidate_id": "642deecb2050f049a71708f5",
@@ -70,20 +84,6 @@
       "published_at": "2026-12-23T05:00:00+00:00",
       "url": "https://www.bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd",
       "category": "経済・金融・生活",
-      "summary": "",
-      "source_status": "eligible",
-      "duplicate_check": "no_exact_match",
-      "priority_reason": "newest_first",
-      "priority": 5
-    },
-    {
-      "candidate_id": "c37732c328c885d75ef2c1b6",
-      "story_id": "source-c37732c328c885d75ef2c1b6",
-      "title": "Minnesota Man Pleads Guilty to $3.4M Conspiracy to Defraud Medicaid Housing Services Program",
-      "source": "Department of Justice",
-      "published_at": "2026-12-22T12:00:00+00:00",
-      "url": "https://www.justice.gov/opa/pr/minnesota-man-pleads-guilty-34m-conspiracy-defraud-medicaid-housing-services-program",
-      "category": "政治・選挙・司法",
       "summary": "",
       "source_status": "eligible",
       "duplicate_check": "no_exact_match",
@@ -112,8 +112,8 @@
   "unique_today": 0,
   "remaining_today": 12,
   "candidate_exclusions": {
-    "invalid_metadata": 52,
-    "source_limit": 1
+    "invalid_metadata": 38,
+    "source_limit": 2
   },
-  "packet_id": "88d1106311deb945b4a1eacd"
+  "packet_id": "fe6ae16abbf017d5d79adfd7"
 }

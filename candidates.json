@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-24T01:19:18.855203+00:00",
+  "checked_at": "2026-12-24T08:40:08.183869+00:00",
   "sources": [
     {
       "source": "Federal Reserve",
@@ -39,10 +39,10 @@
       "mode": "collect",
       "feed_url": "https://www.justice.gov/news/rss",
       "feed": "ok",
-      "entries": 0,
-      "dated_entries": 0,
-      "oldest": null,
-      "newest": null
+      "entries": 1,
+      "dated_entries": 1,
+      "oldest": "2026-12-23T12:00:00+00:00",
+      "newest": "2026-12-23T12:00:00+00:00"
     },
     {
       "source": "Department of State",
@@ -150,7 +150,7 @@
       "source": "Census Economic Indicators",
       "title": "New Home Sales",
       "published_at": "2026-12-23T15:00:00+00:00",
-      "fetched_at": "2026-12-24T01:19:18.855203+00:00",
+      "fetched_at": "2026-12-24T08:40:08.183869+00:00",
       "category": "経済・金融・生活",
       "status": "unverified"
     },
@@ -159,8 +159,17 @@
       "source": "Census Economic Indicators",
       "title": "Advance Monthly Manufacturers' Shipments, Inventories, and Orders",
       "published_at": "2026-12-23T13:30:00+00:00",
-      "fetched_at": "2026-12-24T01:19:18.855203+00:00",
+      "fetched_at": "2026-12-24T08:40:08.183869+00:00",
       "category": "経済・金融・生活",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.justice.gov/opa/pr/justice-department-secures-relief-colorados-algorithmic-discrimination-law",
+      "source": "Department of Justice",
+      "title": "Justice Department Secures Relief from Colorado’s “Algorithmic Discrimination” Law",
+      "published_at": "2026-12-23T12:00:00+00:00",
+      "fetched_at": "2026-12-24T08:40:08.183869+00:00",
+      "category": "政治・選挙・司法",
       "status": "unverified"
     },
     {
@@ -179,7 +188,7 @@
       "published_at": "2026-12-23T05:00:00+00:00",
       "publication_date": "2026-12-23",
       "publication_precision": "date",
-      "fetched_at": "2026-12-24T01:19:18.855203+00:00",
+      "fetched_at": "2026-12-24T08:40:08.183869+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -191,7 +200,7 @@
       "published_at": "2026-12-23T05:00:00+00:00",
       "publication_date": "2026-12-23",
       "publication_precision": "date",
-      "fetched_at": "2026-12-24T01:19:18.855203+00:00",
+      "fetched_at": "2026-12-24T08:40:08.183869+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -203,7 +212,7 @@
       "published_at": "2026-12-23T05:00:00+00:00",
       "publication_date": "2026-12-23",
       "publication_precision": "date",
-      "fetched_at": "2026-12-24T01:19:18.855203+00:00",
+      "fetched_at": "2026-12-24T08:40:08.183869+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -215,7 +224,7 @@
       "published_at": "2026-12-23T05:00:00+00:00",
       "publication_date": "2026-12-23",
       "publication_precision": "date",
-      "fetched_at": "2026-12-24T01:19:18.855203+00:00",
+      "fetched_at": "2026-12-24T08:40:08.183869+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -227,7 +236,7 @@
       "published_at": "2026-12-23T05:00:00+00:00",
       "publication_date": "2026-12-23",
       "publication_precision": "date",
-      "fetched_at": "2026-12-24T01:19:18.855203+00:00",
+      "fetched_at": "2026-12-24T08:40:08.183869+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -239,7 +248,7 @@
       "published_at": "2026-12-23T05:00:00+00:00",
       "publication_date": "2026-12-23",
       "publication_precision": "date",
-      "fetched_at": "2026-12-24T01:19:18.855203+00:00",
+      "fetched_at": "2026-12-24T08:40:08.183869+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -251,7 +260,7 @@
       "published_at": "2026-12-23T05:00:00+00:00",
       "publication_date": "2026-12-23",
       "publication_precision": "date",
-      "fetched_at": "2026-12-24T01:19:18.855203+00:00",
+      "fetched_at": "2026-12-24T08:40:08.183869+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -263,7 +272,7 @@
       "published_at": "2026-12-23T05:00:00+00:00",
       "publication_date": "2026-12-23",
       "publication_precision": "date",
-      "fetched_at": "2026-12-24T01:19:18.855203+00:00",
+      "fetched_at": "2026-12-24T08:40:08.183869+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -275,7 +284,7 @@
       "published_at": "2026-12-23T05:00:00+00:00",
       "publication_date": "2026-12-23",
       "publication_precision": "date",
-      "fetched_at": "2026-12-24T01:19:18.855203+00:00",
+      "fetched_at": "2026-12-24T08:40:08.183869+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -287,7 +296,7 @@
       "published_at": "2026-12-23T05:00:00+00:00",
       "publication_date": "2026-12-23",
       "publication_precision": "date",
-      "fetched_at": "2026-12-24T01:19:18.855203+00:00",
+      "fetched_at": "2026-12-24T08:40:08.183869+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -299,7 +308,7 @@
       "published_at": "2026-12-23T05:00:00+00:00",
       "publication_date": "2026-12-23",
       "publication_precision": "date",
-      "fetched_at": "2026-12-24T01:19:18.855203+00:00",
+      "fetched_at": "2026-12-24T08:40:08.183869+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -311,7 +320,7 @@
       "published_at": "2026-12-23T05:00:00+00:00",
       "publication_date": "2026-12-23",
       "publication_precision": "date",
-      "fetched_at": "2026-12-24T01:19:18.855203+00:00",
+      "fetched_at": "2026-12-24T08:40:08.183869+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -323,7 +332,7 @@
       "published_at": "2026-12-23T05:00:00+00:00",
       "publication_date": "2026-12-23",
       "publication_precision": "date",
-      "fetched_at": "2026-12-24T01:19:18.855203+00:00",
+      "fetched_at": "2026-12-24T08:40:08.183869+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -335,7 +344,7 @@
       "published_at": "2026-12-23T05:00:00+00:00",
       "publication_date": "2026-12-23",
       "publication_precision": "date",
-      "fetched_at": "2026-12-24T01:19:18.855203+00:00",
+      "fetched_at": "2026-12-24T08:40:08.183869+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -347,7 +356,7 @@
       "published_at": "2026-12-23T05:00:00+00:00",
       "publication_date": "2026-12-23",
       "publication_precision": "date",
-      "fetched_at": "2026-12-24T01:19:18.855203+00:00",
+      "fetched_at": "2026-12-24T08:40:08.183869+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -359,7 +368,7 @@
       "published_at": "2026-12-23T05:00:00+00:00",
       "publication_date": "2026-12-23",
       "publication_precision": "date",
-      "fetched_at": "2026-12-24T01:19:18.855203+00:00",
+      "fetched_at": "2026-12-24T08:40:08.183869+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -371,7 +380,7 @@
       "published_at": "2026-12-23T05:00:00+00:00",
       "publication_date": "2026-12-23",
       "publication_precision": "date",
-      "fetched_at": "2026-12-24T01:19:18.855203+00:00",
+      "fetched_at": "2026-12-24T08:40:08.183869+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -383,7 +392,7 @@
       "published_at": "2026-12-23T05:00:00+00:00",
       "publication_date": "2026-12-23",
       "publication_precision": "date",
-      "fetched_at": "2026-12-24T01:19:18.855203+00:00",
+      "fetched_at": "2026-12-24T08:40:08.183869+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -395,7 +404,7 @@
       "published_at": "2026-12-23T05:00:00+00:00",
       "publication_date": "2026-12-23",
       "publication_precision": "date",
-      "fetched_at": "2026-12-24T01:19:18.855203+00:00",
+      "fetched_at": "2026-12-24T08:40:08.183869+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -407,7 +416,7 @@
       "published_at": "2026-12-23T05:00:00+00:00",
       "publication_date": "2026-12-23",
       "publication_precision": "date",
-      "fetched_at": "2026-12-24T01:19:18.855203+00:00",
+      "fetched_at": "2026-12-24T08:40:08.183869+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -418,7 +427,7 @@
       "title": "Personal Income and Outlays, November 2026",
       "published_at": "2026-12-23T05:00:00+00:00",
       "publication_precision": "date",
-      "fetched_at": "2026-12-24T01:19:18.855203+00:00",
+      "fetched_at": "2026-12-24T08:40:08.183869+00:00",
       "category": "経済・金融・生活",
       "status": "unverified"
     },
@@ -428,7 +437,7 @@
       "title": "GDP (Third Estimate), Industries, Corporate Profits, State GDP, and State Personal Income, 3rd Quarter 2026",
       "published_at": "2026-12-23T05:00:00+00:00",
       "publication_precision": "date",
-      "fetched_at": "2026-12-24T01:19:18.855203+00:00",
+      "fetched_at": "2026-12-24T08:40:08.183869+00:00",
       "category": "経済・金融・生活",
       "status": "unverified"
     },
@@ -457,7 +466,7 @@
       "published_at": "2026-12-22T05:00:00+00:00",
       "publication_date": "2026-12-22",
       "publication_precision": "date",
-      "fetched_at": "2026-12-24T01:19:18.855203+00:00",
+      "fetched_at": "2026-12-24T08:40:08.183869+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -469,7 +478,7 @@
       "published_at": "2026-12-22T05:00:00+00:00",
       "publication_date": "2026-12-22",
       "publication_precision": "date",
-      "fetched_at": "2026-12-24T01:19:18.855203+00:00",
+      "fetched_at": "2026-12-24T08:40:08.183869+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -481,7 +490,7 @@
       "published_at": "2026-12-22T05:00:00+00:00",
       "publication_date": "2026-12-22",
       "publication_precision": "date",
-      "fetched_at": "2026-12-24T01:19:18.855203+00:00",
+      "fetched_at": "2026-12-24T08:40:08.183869+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -493,7 +502,7 @@
       "published_at": "2026-12-22T05:00:00+00:00",
       "publication_date": "2026-12-22",
       "publication_precision": "date",
-      "fetched_at": "2026-12-24T01:19:18.855203+00:00",
+      "fetched_at": "2026-12-24T08:40:08.183869+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -505,7 +514,7 @@
       "published_at": "2026-12-22T05:00:00+00:00",
       "publication_date": "2026-12-22",
       "publication_precision": "date",
-      "fetched_at": "2026-12-24T01:19:18.855203+00:00",
+      "fetched_at": "2026-12-24T08:40:08.183869+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -671,177 +680,9 @@
       "source": "Federal Reserve",
       "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
       "published_at": "2026-12-21T21:00:00+00:00",
-      "fetched_at": "2026-12-24T01:19:18.855203+00:00",
+      "fetched_at": "2026-12-24T08:40:08.183869+00:00",
       "category": "経済・金融・生活",
       "status": "unverified"
-    },
-    {
-      "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25971/federal-management-regulation-disposition-of-federal-firearms",
-      "source": "Federal Register",
-      "title": "Federal Management Regulation; Disposition of Federal Firearms",
-      "published_at": "2026-12-21T05:00:00+00:00",
-      "publication_date": "2026-12-21",
-      "publication_precision": "date",
-      "fetched_at": "2026-12-23T14:45:21.132960+00:00",
-      "category": null,
-      "status": "unverified",
-      "requires_document_hunter_check": true
-    },
-    {
-      "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25963/atlantic-highly-migratory-species-pelagic-and-demersal-indicator-species-regulations",
-      "source": "Federal Register",
-      "title": "Atlantic Highly Migratory Species; Pelagic and Demersal Indicator Species Regulations",
-      "published_at": "2026-12-21T05:00:00+00:00",
-      "publication_date": "2026-12-21",
-      "publication_precision": "date",
-      "fetched_at": "2026-12-23T14:45:21.132960+00:00",
-      "category": null,
-      "status": "unverified",
-      "requires_document_hunter_check": true
-    },
-    {
-      "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25959/reef-fish-fishery-of-the-gulf-of-america-partial-holdback-of-commercial-quota-for-the-deep-water",
-      "source": "Federal Register",
-      "title": "Reef Fish Fishery of the Gulf of America; Partial Holdback of Commercial Quota for the Deep-Water Grouper Complex",
-      "published_at": "2026-12-21T05:00:00+00:00",
-      "publication_date": "2026-12-21",
-      "publication_precision": "date",
-      "fetched_at": "2026-12-23T14:45:21.132960+00:00",
-      "category": null,
-      "status": "unverified",
-      "requires_document_hunter_check": true
-    },
-    {
-      "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25944/fisheries-of-the-exclusive-economic-zone-off-alaska-pacific-cod-by-catcher-vessels-greater-than-or",
-      "source": "Federal Register",
-      "title": "Fisheries of the Exclusive Economic Zone Off Alaska; Pacific Cod by Catcher Vessels Greater Than or Equal to 50 Feet Length Overall Using Hook-and-Line Gear in the Central Regulatory Area of the Gulf of Alaska",
-      "published_at": "2026-12-21T05:00:00+00:00",
-      "publication_date": "2026-12-21",
-      "publication_precision": "date",
-      "fetched_at": "2026-12-23T14:45:21.132960+00:00",
-      "category": null,
-      "status": "unverified",
-      "requires_document_hunter_check": true
-    },
-    {
-      "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25943/medical-devices-hematology-and-pathology-devices-classification-of-the-adamts13-a-disintegrin-and",
-      "source": "Federal Register",
-      "title": "Medical Devices; Hematology and Pathology Devices; Classification of the ADAMTS13 (A Disintegrin and Metalloprotease With Thrombospondin Type 1 Motif, Member 13) Activity Test System",
-      "published_at": "2026-12-21T05:00:00+00:00",
-      "publication_date": "2026-12-21",
-      "publication_precision": "date",
-      "fetched_at": "2026-12-23T14:45:21.132960+00:00",
-      "category": null,
-      "status": "unverified",
-      "requires_document_hunter_check": true
-    },
-    {
-      "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25937/national-organic-program-2027-sunset-review-and-substance-renewals-national-list-of-allowed-and",
-      "source": "Federal Register",
-      "title": "National Organic Program: 2027 Sunset Review and Substance Renewals-National List of Allowed and Prohibited Substances",
-      "published_at": "2026-12-21T05:00:00+00:00",
-      "publication_date": "2026-12-21",
-      "publication_precision": "date",
-      "fetched_at": "2026-12-23T14:45:21.132960+00:00",
-      "category": null,
-      "status": "unverified",
-      "requires_document_hunter_check": true
-    },
-    {
-      "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25931/international-competitive-services-discontinuation-of-airmail-m-bags-and-changes-to-international",
-      "source": "Federal Register",
-      "title": "International Competitive Services: Discontinuation of Airmail M-bags and Changes to International Priority Airmail Service",
-      "published_at": "2026-12-21T05:00:00+00:00",
-      "publication_date": "2026-12-21",
-      "publication_precision": "date",
-      "fetched_at": "2026-12-23T14:45:21.132960+00:00",
-      "category": null,
-      "status": "unverified",
-      "requires_document_hunter_check": true
-    },
-    {
-      "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25913/organic-certification-cost-share-program-occsp-extension-of-application-deadline",
-      "source": "Federal Register",
-      "title": "Organic Certification Cost Share Program (OCCSP); Extension of Application Deadline",
-      "published_at": "2026-12-21T05:00:00+00:00",
-      "publication_date": "2026-12-21",
-      "publication_precision": "date",
-      "fetched_at": "2026-12-22T03:47:01.749954+00:00",
-      "category": null,
-      "status": "unverified",
-      "requires_document_hunter_check": true
-    },
-    {
-      "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25911/safety-zones-fireworks-displays-in-the-uscg-east-district-philadelphia-pa",
-      "source": "Federal Register",
-      "title": "Safety Zones; Fireworks Displays in the USCG East District-Philadelphia, PA",
-      "published_at": "2026-12-21T05:00:00+00:00",
-      "publication_date": "2026-12-21",
-      "publication_precision": "date",
-      "fetched_at": "2026-12-22T03:47:01.749954+00:00",
-      "category": null,
-      "status": "unverified",
-      "requires_document_hunter_check": true
-    },
-    {
-      "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25910/safety-zone-lower-mississippi-river-natchez-ms",
-      "source": "Federal Register",
-      "title": "Safety Zone; Lower Mississippi River, Natchez, MS",
-      "published_at": "2026-12-21T05:00:00+00:00",
-      "publication_date": "2026-12-21",
-      "publication_precision": "date",
-      "fetched_at": "2026-12-22T03:47:01.749954+00:00",
-      "category": null,
-      "status": "unverified",
-      "requires_document_hunter_check": true
-    },
-    {
-      "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25904/regulations-for-grazing-administration-exclusive-of-alaska",
-      "source": "Federal Register",
-      "title": "Regulations for Grazing Administration, Exclusive of Alaska",
-      "published_at": "2026-12-21T05:00:00+00:00",
-      "publication_date": "2026-12-21",
-      "publication_precision": "date",
-      "fetched_at": "2026-12-22T03:47:01.749954+00:00",
-      "category": null,
-      "status": "unverified",
-      "requires_document_hunter_check": true
-    },
-    {
-      "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25903/export-administration-regulations-combined-space-reform-csr",
-      "source": "Federal Register",
-      "title": "Export Administration Regulations: Combined Space Reform (CSR)",
-      "published_at": "2026-12-21T05:00:00+00:00",
-      "publication_date": "2026-12-21",
-      "publication_precision": "date",
-      "fetched_at": "2026-12-22T03:47:01.749954+00:00",
-      "category": null,
-      "status": "unverified",
-      "requires_document_hunter_check": true
-    },
-    {
-      "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25902/international-traffic-in-arms-regulations-us-munitions-list-categories-iv-and-xv",
-      "source": "Federal Register",
-      "title": "International Traffic in Arms Regulations: U.S. Munitions List Categories IV and XV",
-      "published_at": "2026-12-21T05:00:00+00:00",
-      "publication_date": "2026-12-21",
-      "publication_precision": "date",
-      "fetched_at": "2026-12-22T03:47:01.749954+00:00",
-      "category": null,
-      "status": "unverified",
-      "requires_document_hunter_check": true
-    },
-    {
-      "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25895/pacific-island-fisheries-2026-2028-annual-catch-limits-and-accountability-measures-for-deepwater",
-      "source": "Federal Register",
-      "title": "Pacific Island Fisheries; 2026-2028 Annual Catch Limits and Accountability Measures for Deepwater Shrimp and Precious Coral Fisheries in Hawaii",
-      "published_at": "2026-12-21T05:00:00+00:00",
-      "publication_date": "2026-12-21",
-      "publication_precision": "date",
-      "fetched_at": "2026-12-22T03:47:01.749954+00:00",
-      "category": null,
-      "status": "unverified",
-      "requires_document_hunter_check": true
     }
   ]
 }
