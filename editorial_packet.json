@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-24T16:19:46.602664+00:00",
+  "generated_at": "2026-12-24T21:55:09.977218+00:00",
   "date": "2026-12-25",
-  "candidate_store_updated_at": "2026-12-24T16:19:44.561224+00:00",
-  "expires_at": "2026-12-24T18:19:46.602664+00:00",
+  "candidate_store_updated_at": "2026-12-24T21:55:09.391557+00:00",
+  "expires_at": "2026-12-24T23:55:09.977218+00:00",
   "can_edit": true,
   "hold_reason": null,
   "candidates": [
@@ -89,20 +89,6 @@
       "duplicate_check": "no_exact_match",
       "priority_reason": "newest_first",
       "priority": 6
-    },
-    {
-      "candidate_id": "74775371bbd92ef72bcddeb6",
-      "story_id": "source-74775371bbd92ef72bcddeb6",
-      "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
-      "source": "Federal Reserve",
-      "published_at": "2026-12-21T21:00:00+00:00",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
-      "category": "経済・金融・生活",
-      "summary": "",
-      "source_status": "eligible",
-      "duplicate_check": "no_exact_match",
-      "priority_reason": "newest_first",
-      "priority": 7
     }
   ],
   "max_submissions": 1,
@@ -115,5 +101,5 @@
     "invalid_metadata": 38,
     "source_limit": 2
   },
-  "packet_id": "fe449da6cbcb95d098d49d73"
+  "packet_id": "0c286843afe4e269c23c476a"
 }

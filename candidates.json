@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-24T16:19:44.561224+00:00",
+  "checked_at": "2026-12-24T21:55:09.391557+00:00",
   "sources": [
     {
       "source": "Federal Reserve",
@@ -90,8 +90,8 @@
       "feed": "ok",
       "entries": 25,
       "dated_entries": 25,
-      "oldest": "2026-12-22T05:00:00+00:00",
-      "newest": "2026-12-23T05:00:00+00:00"
+      "oldest": "2026-12-23T05:00:00+00:00",
+      "newest": "2026-12-28T05:00:00+00:00"
     },
     {
       "source": "CDC EID",
@@ -150,7 +150,7 @@
       "source": "Census Economic Indicators",
       "title": "New Home Sales",
       "published_at": "2026-12-23T15:00:00+00:00",
-      "fetched_at": "2026-12-24T16:19:44.561224+00:00",
+      "fetched_at": "2026-12-24T21:55:09.391557+00:00",
       "category": "経済・金融・生活",
       "status": "unverified"
     },
@@ -159,7 +159,7 @@
       "source": "Census Economic Indicators",
       "title": "Advance Monthly Manufacturers' Shipments, Inventories, and Orders",
       "published_at": "2026-12-23T13:30:00+00:00",
-      "fetched_at": "2026-12-24T16:19:44.561224+00:00",
+      "fetched_at": "2026-12-24T21:55:09.391557+00:00",
       "category": "経済・金融・生活",
       "status": "unverified"
     },
@@ -168,7 +168,7 @@
       "source": "Department of Justice",
       "title": "Justice Department Secures Relief from Colorado’s “Algorithmic Discrimination” Law",
       "published_at": "2026-12-23T12:00:00+00:00",
-      "fetched_at": "2026-12-24T16:19:44.561224+00:00",
+      "fetched_at": "2026-12-24T21:55:09.391557+00:00",
       "category": "政治・選挙・司法",
       "status": "unverified"
     },
@@ -188,7 +188,7 @@
       "published_at": "2026-12-23T05:00:00+00:00",
       "publication_date": "2026-12-23",
       "publication_precision": "date",
-      "fetched_at": "2026-12-24T16:19:44.561224+00:00",
+      "fetched_at": "2026-12-24T21:55:09.391557+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -200,7 +200,7 @@
       "published_at": "2026-12-23T05:00:00+00:00",
       "publication_date": "2026-12-23",
       "publication_precision": "date",
-      "fetched_at": "2026-12-24T16:19:44.561224+00:00",
+      "fetched_at": "2026-12-24T21:55:09.391557+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -212,7 +212,7 @@
       "published_at": "2026-12-23T05:00:00+00:00",
       "publication_date": "2026-12-23",
       "publication_precision": "date",
-      "fetched_at": "2026-12-24T16:19:44.561224+00:00",
+      "fetched_at": "2026-12-24T21:55:09.391557+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -224,7 +224,7 @@
       "published_at": "2026-12-23T05:00:00+00:00",
       "publication_date": "2026-12-23",
       "publication_precision": "date",
-      "fetched_at": "2026-12-24T16:19:44.561224+00:00",
+      "fetched_at": "2026-12-24T21:55:09.391557+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -236,7 +236,7 @@
       "published_at": "2026-12-23T05:00:00+00:00",
       "publication_date": "2026-12-23",
       "publication_precision": "date",
-      "fetched_at": "2026-12-24T16:19:44.561224+00:00",
+      "fetched_at": "2026-12-24T21:55:09.391557+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -248,7 +248,7 @@
       "published_at": "2026-12-23T05:00:00+00:00",
       "publication_date": "2026-12-23",
       "publication_precision": "date",
-      "fetched_at": "2026-12-24T16:19:44.561224+00:00",
+      "fetched_at": "2026-12-24T21:55:09.391557+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -260,7 +260,7 @@
       "published_at": "2026-12-23T05:00:00+00:00",
       "publication_date": "2026-12-23",
       "publication_precision": "date",
-      "fetched_at": "2026-12-24T16:19:44.561224+00:00",
+      "fetched_at": "2026-12-24T21:55:09.391557+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -272,7 +272,7 @@
       "published_at": "2026-12-23T05:00:00+00:00",
       "publication_date": "2026-12-23",
       "publication_precision": "date",
-      "fetched_at": "2026-12-24T16:19:44.561224+00:00",
+      "fetched_at": "2026-12-24T21:55:09.391557+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -427,7 +427,7 @@
       "title": "Personal Income and Outlays, November 2026",
       "published_at": "2026-12-23T05:00:00+00:00",
       "publication_precision": "date",
-      "fetched_at": "2026-12-24T16:19:44.561224+00:00",
+      "fetched_at": "2026-12-24T21:55:09.391557+00:00",
       "category": "経済・金融・生活",
       "status": "unverified"
     },
@@ -437,7 +437,7 @@
       "title": "GDP (Third Estimate), Industries, Corporate Profits, State GDP, and State Personal Income, 3rd Quarter 2026",
       "published_at": "2026-12-23T05:00:00+00:00",
       "publication_precision": "date",
-      "fetched_at": "2026-12-24T16:19:44.561224+00:00",
+      "fetched_at": "2026-12-24T21:55:09.391557+00:00",
       "category": "経済・金融・生活",
       "status": "unverified"
     },
@@ -674,15 +674,6 @@
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
-    },
-    {
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
-      "source": "Federal Reserve",
-      "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
-      "published_at": "2026-12-21T21:00:00+00:00",
-      "fetched_at": "2026-12-24T16:19:44.561224+00:00",
-      "category": "経済・金融・生活",
-      "status": "unverified"
     }
   ]
 }
