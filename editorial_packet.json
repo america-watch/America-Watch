@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-26T02:52:44.884140+00:00",
+  "generated_at": "2026-12-26T09:41:20.855760+00:00",
   "date": "2026-12-26",
-  "candidate_store_updated_at": "2026-12-26T02:52:42.792598+00:00",
-  "expires_at": "2026-12-26T04:52:44.884140+00:00",
+  "candidate_store_updated_at": "2026-12-26T09:41:18.759696+00:00",
+  "expires_at": "2026-12-26T11:41:20.855760+00:00",
   "can_edit": true,
   "hold_reason": null,
   "candidates": [
@@ -61,34 +61,6 @@
       "duplicate_check": "no_exact_match",
       "priority_reason": "newest_first",
       "priority": 4
-    },
-    {
-      "candidate_id": "0a11a822f06787a606c0997a",
-      "story_id": "source-0a11a822f06787a606c0997a",
-      "title": "Personal Income and Outlays, November 2026",
-      "source": "BEA official release index",
-      "published_at": "2026-12-23T05:00:00+00:00",
-      "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026",
-      "category": "経済・金融・生活",
-      "summary": "",
-      "source_status": "eligible",
-      "duplicate_check": "no_exact_match",
-      "priority_reason": "newest_first",
-      "priority": 5
-    },
-    {
-      "candidate_id": "642deecb2050f049a71708f5",
-      "story_id": "source-642deecb2050f049a71708f5",
-      "title": "GDP (Third Estimate), Industries, Corporate Profits, State GDP, and State Personal Income, 3rd Quarter 2026",
-      "source": "BEA official release index",
-      "published_at": "2026-12-23T05:00:00+00:00",
-      "url": "https://www.bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd",
-      "category": "経済・金融・生活",
-      "summary": "",
-      "source_status": "eligible",
-      "duplicate_check": "no_exact_match",
-      "priority_reason": "newest_first",
-      "priority": 6
     }
   ],
   "max_submissions": 1,
@@ -97,8 +69,6 @@
   "queued_today": 0,
   "unique_today": 0,
   "remaining_today": 12,
-  "candidate_exclusions": {
-    "invalid_metadata": 20
-  },
-  "packet_id": "aa64a192f43226ce5f5ebd91"
+  "candidate_exclusions": {},
+  "packet_id": "ac99007bbf8dc5468c971d6e"
 }
