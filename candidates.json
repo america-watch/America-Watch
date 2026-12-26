@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-26T09:41:18.759696+00:00",
+  "checked_at": "2026-12-26T16:13:08.488019+00:00",
   "sources": [
     {
       "source": "Federal Reserve",
@@ -144,42 +144,5 @@
     }
   ],
   "excluded_published_source": 0,
-  "candidates": [
-    {
-      "url": "https://www.census.gov/construction/nrs/",
-      "source": "Census Economic Indicators",
-      "title": "New Home Sales",
-      "published_at": "2026-12-23T15:00:00+00:00",
-      "fetched_at": "2026-12-26T09:41:18.759696+00:00",
-      "category": "経済・金融・生活",
-      "status": "unverified"
-    },
-    {
-      "url": "https://www.census.gov/manufacturing/m3/",
-      "source": "Census Economic Indicators",
-      "title": "Advance Monthly Manufacturers' Shipments, Inventories, and Orders",
-      "published_at": "2026-12-23T13:30:00+00:00",
-      "fetched_at": "2026-12-26T09:41:18.759696+00:00",
-      "category": "経済・金融・生活",
-      "status": "unverified"
-    },
-    {
-      "url": "https://www.justice.gov/opa/pr/justice-department-secures-relief-colorados-algorithmic-discrimination-law",
-      "source": "Department of Justice",
-      "title": "Justice Department Secures Relief from Colorado’s “Algorithmic Discrimination” Law",
-      "published_at": "2026-12-23T12:00:00+00:00",
-      "fetched_at": "2026-12-26T09:41:18.759696+00:00",
-      "category": "政治・選挙・司法",
-      "status": "unverified"
-    },
-    {
-      "url": "https://www.justice.gov/opa/pr/appeals-court-affirms-compensation-owed-arlington-national-cemetery-expansion",
-      "source": "Department of Justice",
-      "title": "Appeals Court Affirms Compensation Owed for Arlington National Cemetery Expansion",
-      "published_at": "2026-12-23T12:00:00+00:00",
-      "fetched_at": "2026-12-23T20:33:18.143275+00:00",
-      "category": "政治・選挙・司法",
-      "status": "unverified"
-    }
-  ]
+  "candidates": []
 }
