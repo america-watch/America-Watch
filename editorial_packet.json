@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-27T00:32:37.786658+00:00",
+  "generated_at": "2026-12-27T06:59:43.972449+00:00",
   "date": "2026-12-27",
-  "candidate_store_updated_at": "2026-12-27T00:32:37.290801+00:00",
-  "expires_at": "2026-12-27T02:32:37.786658+00:00",
+  "candidate_store_updated_at": "2026-12-27T06:59:42.068714+00:00",
+  "expires_at": "2026-12-27T08:59:43.972449+00:00",
   "can_edit": false,
   "hold_reason": "NO_ELIGIBLE_CANDIDATE",
   "candidates": [],
@@ -13,5 +13,5 @@
   "unique_today": 0,
   "remaining_today": 12,
   "candidate_exclusions": {},
-  "packet_id": "2120eef3778305c65acd5368"
+  "packet_id": "9a36e8e9d0cc7b6918e2adf0"
 }
