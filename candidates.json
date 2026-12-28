@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-27T23:40:19.791246+00:00",
+  "checked_at": "2026-12-28T05:56:26.830483+00:00",
   "sources": [
     {
       "source": "Federal Reserve",
@@ -144,5 +144,210 @@
     }
   ],
   "excluded_published_source": 0,
-  "candidates": []
+  "candidates": [
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26347/establishment-of-class-e-airspace-peoria-il",
+      "source": "Federal Register",
+      "title": "Establishment of Class E Airspace; Peoria, IL",
+      "published_at": "2026-12-28T05:00:00+00:00",
+      "publication_date": "2026-12-28",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-28T05:56:26.830483+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26346/fisheries-of-the-northeastern-united-states-2027-mid-atlantic-joint-specifications-confirmation",
+      "source": "Federal Register",
+      "title": "Fisheries of the Northeastern United States; 2027 Mid-Atlantic Joint Specifications Confirmation",
+      "published_at": "2026-12-28T05:00:00+00:00",
+      "publication_date": "2026-12-28",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-28T05:56:26.830483+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26344/improvements-to-rules-on-recoupment-of-benefit-overpayments",
+      "source": "Federal Register",
+      "title": "Improvements to Rules on Recoupment of Benefit Overpayments",
+      "published_at": "2026-12-28T05:00:00+00:00",
+      "publication_date": "2026-12-28",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-28T05:56:26.830483+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26340/hazardous-materials-harmonization-with-international-standards",
+      "source": "Federal Register",
+      "title": "Hazardous Materials: Harmonization With International Standards",
+      "published_at": "2026-12-28T05:00:00+00:00",
+      "publication_date": "2026-12-28",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-28T05:56:26.830483+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26338/reef-fish-fishery-of-the-gulf-of-america-removing-outdated-regulatory-requirements-regarding",
+      "source": "Federal Register",
+      "title": "Reef Fish Fishery of the Gulf of America; Removing Outdated Regulatory Requirements Regarding Descending Devices and Venting Tools",
+      "published_at": "2026-12-28T05:00:00+00:00",
+      "publication_date": "2026-12-28",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-28T05:56:26.830483+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26334/allocation-of-assets-in-single-employer-plans-valuation-of-benefits-and-assets-expected-retirement",
+      "source": "Federal Register",
+      "title": "Allocation of Assets in Single-Employer Plans; Valuation of Benefits and Assets; Expected Retirement Age; Missing Participants Mortality Assumption",
+      "published_at": "2026-12-28T05:00:00+00:00",
+      "publication_date": "2026-12-28",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-28T05:56:26.830483+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26331/promoting-the-integrity-and-security-of-telecommunications-certification-bodies-measurement",
+      "source": "Federal Register",
+      "title": "Promoting the Integrity and Security of Telecommunications Certification Bodies, Measurement Facilities, and the Equipment Authorization Program",
+      "published_at": "2026-12-28T05:00:00+00:00",
+      "publication_date": "2026-12-28",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-28T05:56:26.830483+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26323/alabama-approval-of-state-coal-combustion-residuals-permit-program",
+      "source": "Federal Register",
+      "title": "Alabama: Approval of State Coal Combustion Residuals Permit Program",
+      "published_at": "2026-12-28T05:00:00+00:00",
+      "publication_date": "2026-12-28",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-28T05:56:26.830483+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26317/schedule-of-application-fees",
+      "source": "Federal Register",
+      "title": "Schedule of Application Fees",
+      "published_at": "2026-12-28T05:00:00+00:00",
+      "publication_date": "2026-12-28",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-28T05:56:26.830483+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26298/special-registrations-for-telemedicine-and-limited-state-telemedicine-registrations-correction",
+      "source": "Federal Register",
+      "title": "Special Registrations for Telemedicine and Limited State Telemedicine Registrations; Correction",
+      "published_at": "2026-12-28T05:00:00+00:00",
+      "publication_date": "2026-12-28",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-28T05:56:26.830483+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26297/magnuson-stevens-act-provisions-fisheries-of-the-northeastern-united-states-2027-2031-atlantic",
+      "source": "Federal Register",
+      "title": "Magnuson-Stevens Act Provisions; Fisheries of the Northeastern United States; 2027-2031 Atlantic Herring Fishery Specifications",
+      "published_at": "2026-12-28T05:00:00+00:00",
+      "publication_date": "2026-12-28",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-28T05:56:26.830483+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26293/approval-and-promulgation-of-state-air-quality-plans-for-designated-facilities-and-pollutants",
+      "source": "Federal Register",
+      "title": "Approval and Promulgation of State Air Quality Plans for Designated Facilities and Pollutants; District of Columbia; Negative Declaration for Existing Other Solid Waste Incinerators",
+      "published_at": "2026-12-28T05:00:00+00:00",
+      "publication_date": "2026-12-28",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-28T05:56:26.830483+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26292/approval-and-promulgation-of-state-air-quality-plans-for-designated-facilities-and-pollutants",
+      "source": "Federal Register",
+      "title": "Approval and Promulgation of State Air Quality Plans for Designated Facilities and Pollutants; Maryland; Negative Declaration for Existing Other Solid Waste Incinerators",
+      "published_at": "2026-12-28T05:00:00+00:00",
+      "publication_date": "2026-12-28",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-28T05:56:26.830483+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26289/air-plan-approval-pennsylvania-redesignation-of-the-warren-county-nonattainment-area-to-attainment",
+      "source": "Federal Register",
+      "title": "Air Plan Approval; Pennsylvania; Redesignation of the Warren County Nonattainment Area to Attainment and Approval of the Area's Maintenance Plan for the 2010 1-Hour Primary Sulfur Dioxide National Ambient Air Quality Standard",
+      "published_at": "2026-12-28T05:00:00+00:00",
+      "publication_date": "2026-12-28",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-28T05:56:26.830483+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26288/approval-and-promulgation-of-air-quality-implementation-plans-oklahoma-regional-haze-state",
+      "source": "Federal Register",
+      "title": "Approval and Promulgation of Air Quality Implementation Plans; Oklahoma; Regional Haze State Implementation Plan for the Second Implementation Period",
+      "published_at": "2026-12-28T05:00:00+00:00",
+      "publication_date": "2026-12-28",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-28T05:56:26.830483+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26287/airworthiness-directives-the-boeing-company-airplanes",
+      "source": "Federal Register",
+      "title": "Airworthiness Directives; The Boeing Company Airplanes",
+      "published_at": "2026-12-28T05:00:00+00:00",
+      "publication_date": "2026-12-28",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-28T05:56:26.830483+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26198/airworthiness-directives-airbus-helicopters",
+      "source": "Federal Register",
+      "title": "Airworthiness Directives; Airbus Helicopters",
+      "published_at": "2026-12-28T05:00:00+00:00",
+      "publication_date": "2026-12-28",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-28T05:56:26.830483+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    }
+  ]
 }
