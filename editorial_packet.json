@@ -1,12 +1,27 @@
 {
-  "generated_at": "2026-12-28T05:56:29.556603+00:00",
-  "date": "2026-12-28",
-  "candidate_store_updated_at": "2026-12-28T05:56:26.830483+00:00",
-  "expires_at": "2026-12-28T07:56:29.556603+00:00",
-  "can_edit": false,
-  "hold_reason": "NO_ELIGIBLE_CANDIDATE",
-  "candidates": [],
-  "max_submissions": 0,
+  "generated_at": "2026-12-28T16:14:54.501958+00:00",
+  "date": "2026-12-29",
+  "candidate_store_updated_at": "2026-12-28T16:14:52.496023+00:00",
+  "expires_at": "2026-12-28T18:14:54.501958+00:00",
+  "can_edit": true,
+  "hold_reason": null,
+  "candidates": [
+    {
+      "candidate_id": "2256129e3656cc0f79be5836",
+      "story_id": "source-2256129e3656cc0f79be5836",
+      "title": "Advance Retail Inventories",
+      "source": "Census Economic Indicators",
+      "published_at": "2026-12-28T13:30:00+00:00",
+      "url": "https://www.census.gov/econ/indicators/index.html",
+      "category": "経済・金融・生活",
+      "summary": "",
+      "source_status": "eligible",
+      "duplicate_check": "no_exact_match",
+      "priority_reason": "newest_first",
+      "priority": 1
+    }
+  ],
+  "max_submissions": 1,
   "published_today": 0,
   "inbox_today": 0,
   "queued_today": 0,
@@ -15,5 +30,5 @@
   "candidate_exclusions": {
     "invalid_metadata": 17
   },
-  "packet_id": "b8cd7f297df2632bc90d1836"
+  "packet_id": "528527f741b54c4fd8652f71"
 }
