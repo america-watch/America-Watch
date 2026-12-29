@@ -1,11 +1,39 @@
 {
-  "generated_at": "2026-12-29T16:25:42.710416+00:00",
+  "generated_at": "2026-12-29T22:39:49.147554+00:00",
   "date": "2026-12-30",
-  "candidate_store_updated_at": "2026-12-29T16:25:38.924627+00:00",
-  "expires_at": "2026-12-29T18:25:42.710416+00:00",
+  "candidate_store_updated_at": "2026-12-29T22:39:45.497301+00:00",
+  "expires_at": "2026-12-30T00:39:49.147554+00:00",
   "can_edit": true,
   "hold_reason": null,
   "candidates": [
+    {
+      "candidate_id": "3bbc8e24ac684060857abf15",
+      "story_id": "source-3bbc8e24ac684060857abf15",
+      "title": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
+      "source": "Federal Reserve",
+      "published_at": "2026-12-29T19:00:00+00:00",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm",
+      "category": "経済・金融・生活",
+      "summary": "",
+      "source_status": "eligible",
+      "duplicate_check": "no_exact_match",
+      "priority_reason": "newest_first",
+      "priority": 1
+    },
+    {
+      "candidate_id": "d7927617be55f16253341715",
+      "story_id": "source-d7927617be55f16253341715",
+      "title": "Venezuelan Businessman with Ties to Maduro Regime Arrested by Homeland Security Task Force on Money Laundering Charges Involving Venezuelan Food Contracts and Oil",
+      "source": "Department of Justice",
+      "published_at": "2026-12-29T12:00:00+00:00",
+      "url": "https://www.justice.gov/opa/pr/venezuelan-businessman-ties-maduro-regime-arrested-homeland-security-task-force-money",
+      "category": "政治・選挙・司法",
+      "summary": "",
+      "source_status": "eligible",
+      "duplicate_check": "no_exact_match",
+      "priority_reason": "newest_first",
+      "priority": 2
+    },
     {
       "candidate_id": "0f46357561f57195c74129c1",
       "story_id": "source-0f46357561f57195c74129c1",
@@ -18,7 +46,7 @@
       "source_status": "eligible",
       "duplicate_check": "no_exact_match",
       "priority_reason": "newest_first",
-      "priority": 1
+      "priority": 3
     },
     {
       "candidate_id": "2256129e3656cc0f79be5836",
@@ -32,21 +60,7 @@
       "source_status": "eligible",
       "duplicate_check": "no_exact_match",
       "priority_reason": "newest_first",
-      "priority": 2
-    },
-    {
-      "candidate_id": "e34a242fff1d6be2354cd5e2",
-      "story_id": "source-e34a242fff1d6be2354cd5e2",
-      "title": "Georgian National Pleads Guilty to Money Laundering in Connection with Operation Gold Rush",
-      "source": "Department of Justice",
-      "published_at": "2026-12-28T12:00:00+00:00",
-      "url": "https://www.justice.gov/opa/pr/georgian-national-pleads-guilty-money-laundering-connection-operation-gold-rush",
-      "category": "政治・選挙・司法",
-      "summary": "",
-      "source_status": "eligible",
-      "duplicate_check": "no_exact_match",
-      "priority_reason": "newest_first",
-      "priority": 3
+      "priority": 4
     }
   ],
   "max_submissions": 1,
@@ -56,7 +70,8 @@
   "unique_today": 0,
   "remaining_today": 12,
   "candidate_exclusions": {
-    "invalid_metadata": 17
+    "invalid_metadata": 17,
+    "source_limit": 1
   },
-  "packet_id": "216d3cfe54f1249c5217a095"
+  "packet_id": "f89e20b31d7135c6151042f7"
 }
