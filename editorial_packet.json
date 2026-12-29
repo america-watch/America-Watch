@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-28T16:14:54.501958+00:00",
+  "generated_at": "2026-12-29T00:55:54.817226+00:00",
   "date": "2026-12-29",
-  "candidate_store_updated_at": "2026-12-28T16:14:52.496023+00:00",
-  "expires_at": "2026-12-28T18:14:54.501958+00:00",
+  "candidate_store_updated_at": "2026-12-29T00:55:53.328223+00:00",
+  "expires_at": "2026-12-29T02:55:54.817226+00:00",
   "can_edit": true,
   "hold_reason": null,
   "candidates": [
@@ -19,6 +19,20 @@
       "duplicate_check": "no_exact_match",
       "priority_reason": "newest_first",
       "priority": 1
+    },
+    {
+      "candidate_id": "e34a242fff1d6be2354cd5e2",
+      "story_id": "source-e34a242fff1d6be2354cd5e2",
+      "title": "Georgian National Pleads Guilty to Money Laundering in Connection with Operation Gold Rush",
+      "source": "Department of Justice",
+      "published_at": "2026-12-28T12:00:00+00:00",
+      "url": "https://www.justice.gov/opa/pr/georgian-national-pleads-guilty-money-laundering-connection-operation-gold-rush",
+      "category": "政治・選挙・司法",
+      "summary": "",
+      "source_status": "eligible",
+      "duplicate_check": "no_exact_match",
+      "priority_reason": "newest_first",
+      "priority": 2
     }
   ],
   "max_submissions": 1,
@@ -30,5 +44,5 @@
   "candidate_exclusions": {
     "invalid_metadata": 17
   },
-  "packet_id": "528527f741b54c4fd8652f71"
+  "packet_id": "6a925b23ec15be33b645536c"
 }

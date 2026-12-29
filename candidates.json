@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-28T16:14:52.496023+00:00",
+  "checked_at": "2026-12-29T00:55:53.328223+00:00",
   "sources": [
     {
       "source": "Federal Reserve",
@@ -39,10 +39,10 @@
       "mode": "collect",
       "feed_url": "https://www.justice.gov/news/rss",
       "feed": "ok",
-      "entries": 0,
-      "dated_entries": 0,
-      "oldest": null,
-      "newest": null
+      "entries": 1,
+      "dated_entries": 1,
+      "oldest": "2026-12-28T12:00:00+00:00",
+      "newest": "2026-12-28T12:00:00+00:00"
     },
     {
       "source": "Department of State",
@@ -150,8 +150,17 @@
       "source": "Census Economic Indicators",
       "title": "Advance Retail Inventories",
       "published_at": "2026-12-28T13:30:00+00:00",
-      "fetched_at": "2026-12-28T16:14:52.496023+00:00",
+      "fetched_at": "2026-12-29T00:55:53.328223+00:00",
       "category": "経済・金融・生活",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.justice.gov/opa/pr/georgian-national-pleads-guilty-money-laundering-connection-operation-gold-rush",
+      "source": "Department of Justice",
+      "title": "Georgian National Pleads Guilty to Money Laundering in Connection with Operation Gold Rush",
+      "published_at": "2026-12-28T12:00:00+00:00",
+      "fetched_at": "2026-12-29T00:55:53.328223+00:00",
+      "category": "政治・選挙・司法",
       "status": "unverified"
     },
     {
@@ -161,7 +170,7 @@
       "published_at": "2026-12-28T05:00:00+00:00",
       "publication_date": "2026-12-28",
       "publication_precision": "date",
-      "fetched_at": "2026-12-28T16:14:52.496023+00:00",
+      "fetched_at": "2026-12-29T00:55:53.328223+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -173,7 +182,7 @@
       "published_at": "2026-12-28T05:00:00+00:00",
       "publication_date": "2026-12-28",
       "publication_precision": "date",
-      "fetched_at": "2026-12-28T16:14:52.496023+00:00",
+      "fetched_at": "2026-12-29T00:55:53.328223+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -185,7 +194,7 @@
       "published_at": "2026-12-28T05:00:00+00:00",
       "publication_date": "2026-12-28",
       "publication_precision": "date",
-      "fetched_at": "2026-12-28T16:14:52.496023+00:00",
+      "fetched_at": "2026-12-29T00:55:53.328223+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -197,7 +206,7 @@
       "published_at": "2026-12-28T05:00:00+00:00",
       "publication_date": "2026-12-28",
       "publication_precision": "date",
-      "fetched_at": "2026-12-28T16:14:52.496023+00:00",
+      "fetched_at": "2026-12-29T00:55:53.328223+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -209,7 +218,7 @@
       "published_at": "2026-12-28T05:00:00+00:00",
       "publication_date": "2026-12-28",
       "publication_precision": "date",
-      "fetched_at": "2026-12-28T16:14:52.496023+00:00",
+      "fetched_at": "2026-12-29T00:55:53.328223+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -221,7 +230,7 @@
       "published_at": "2026-12-28T05:00:00+00:00",
       "publication_date": "2026-12-28",
       "publication_precision": "date",
-      "fetched_at": "2026-12-28T16:14:52.496023+00:00",
+      "fetched_at": "2026-12-29T00:55:53.328223+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -233,7 +242,7 @@
       "published_at": "2026-12-28T05:00:00+00:00",
       "publication_date": "2026-12-28",
       "publication_precision": "date",
-      "fetched_at": "2026-12-28T16:14:52.496023+00:00",
+      "fetched_at": "2026-12-29T00:55:53.328223+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -245,7 +254,7 @@
       "published_at": "2026-12-28T05:00:00+00:00",
       "publication_date": "2026-12-28",
       "publication_precision": "date",
-      "fetched_at": "2026-12-28T16:14:52.496023+00:00",
+      "fetched_at": "2026-12-29T00:55:53.328223+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -257,7 +266,7 @@
       "published_at": "2026-12-28T05:00:00+00:00",
       "publication_date": "2026-12-28",
       "publication_precision": "date",
-      "fetched_at": "2026-12-28T16:14:52.496023+00:00",
+      "fetched_at": "2026-12-29T00:55:53.328223+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -269,7 +278,7 @@
       "published_at": "2026-12-28T05:00:00+00:00",
       "publication_date": "2026-12-28",
       "publication_precision": "date",
-      "fetched_at": "2026-12-28T16:14:52.496023+00:00",
+      "fetched_at": "2026-12-29T00:55:53.328223+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -281,7 +290,7 @@
       "published_at": "2026-12-28T05:00:00+00:00",
       "publication_date": "2026-12-28",
       "publication_precision": "date",
-      "fetched_at": "2026-12-28T16:14:52.496023+00:00",
+      "fetched_at": "2026-12-29T00:55:53.328223+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -293,7 +302,7 @@
       "published_at": "2026-12-28T05:00:00+00:00",
       "publication_date": "2026-12-28",
       "publication_precision": "date",
-      "fetched_at": "2026-12-28T16:14:52.496023+00:00",
+      "fetched_at": "2026-12-29T00:55:53.328223+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -305,7 +314,7 @@
       "published_at": "2026-12-28T05:00:00+00:00",
       "publication_date": "2026-12-28",
       "publication_precision": "date",
-      "fetched_at": "2026-12-28T16:14:52.496023+00:00",
+      "fetched_at": "2026-12-29T00:55:53.328223+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -317,7 +326,7 @@
       "published_at": "2026-12-28T05:00:00+00:00",
       "publication_date": "2026-12-28",
       "publication_precision": "date",
-      "fetched_at": "2026-12-28T16:14:52.496023+00:00",
+      "fetched_at": "2026-12-29T00:55:53.328223+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -329,7 +338,7 @@
       "published_at": "2026-12-28T05:00:00+00:00",
       "publication_date": "2026-12-28",
       "publication_precision": "date",
-      "fetched_at": "2026-12-28T16:14:52.496023+00:00",
+      "fetched_at": "2026-12-29T00:55:53.328223+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -341,7 +350,7 @@
       "published_at": "2026-12-28T05:00:00+00:00",
       "publication_date": "2026-12-28",
       "publication_precision": "date",
-      "fetched_at": "2026-12-28T16:14:52.496023+00:00",
+      "fetched_at": "2026-12-29T00:55:53.328223+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -353,7 +362,7 @@
       "published_at": "2026-12-28T05:00:00+00:00",
       "publication_date": "2026-12-28",
       "publication_precision": "date",
-      "fetched_at": "2026-12-28T16:14:52.496023+00:00",
+      "fetched_at": "2026-12-29T00:55:53.328223+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
