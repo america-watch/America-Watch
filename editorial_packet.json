@@ -1,11 +1,25 @@
 {
-  "generated_at": "2026-12-29T08:04:05.190403+00:00",
-  "date": "2026-12-29",
-  "candidate_store_updated_at": "2026-12-29T08:04:04.622990+00:00",
-  "expires_at": "2026-12-29T10:04:05.190403+00:00",
+  "generated_at": "2026-12-29T16:25:42.710416+00:00",
+  "date": "2026-12-30",
+  "candidate_store_updated_at": "2026-12-29T16:25:38.924627+00:00",
+  "expires_at": "2026-12-29T18:25:42.710416+00:00",
   "can_edit": true,
   "hold_reason": null,
   "candidates": [
+    {
+      "candidate_id": "0f46357561f57195c74129c1",
+      "story_id": "source-0f46357561f57195c74129c1",
+      "title": "Justice Department Secures Revocation of U.S. Citizenship of Convicted Cuban Spy",
+      "source": "Department of Justice",
+      "published_at": "2026-12-29T12:00:00+00:00",
+      "url": "https://www.justice.gov/opa/pr/justice-department-secures-revocation-us-citizenship-convicted-cuban-spy",
+      "category": "政治・選挙・司法",
+      "summary": "",
+      "source_status": "eligible",
+      "duplicate_check": "no_exact_match",
+      "priority_reason": "newest_first",
+      "priority": 1
+    },
     {
       "candidate_id": "2256129e3656cc0f79be5836",
       "story_id": "source-2256129e3656cc0f79be5836",
@@ -18,7 +32,7 @@
       "source_status": "eligible",
       "duplicate_check": "no_exact_match",
       "priority_reason": "newest_first",
-      "priority": 1
+      "priority": 2
     },
     {
       "candidate_id": "e34a242fff1d6be2354cd5e2",
@@ -32,7 +46,7 @@
       "source_status": "eligible",
       "duplicate_check": "no_exact_match",
       "priority_reason": "newest_first",
-      "priority": 2
+      "priority": 3
     }
   ],
   "max_submissions": 1,
@@ -44,5 +58,5 @@
   "candidate_exclusions": {
     "invalid_metadata": 17
   },
-  "packet_id": "5b20375b7929d113b03050e7"
+  "packet_id": "216d3cfe54f1249c5217a095"
 }
