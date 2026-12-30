@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-29T22:39:45.497301+00:00",
+  "checked_at": "2026-12-30T03:25:14.517674+00:00",
   "sources": [
     {
       "source": "Federal Reserve",
@@ -39,9 +39,9 @@
       "mode": "collect",
       "feed_url": "https://www.justice.gov/news/rss",
       "feed": "ok",
-      "entries": 2,
-      "dated_entries": 2,
-      "oldest": "2026-12-29T12:00:00+00:00",
+      "entries": 3,
+      "dated_entries": 3,
+      "oldest": "2026-12-28T12:00:00+00:00",
       "newest": "2026-12-29T12:00:00+00:00"
     },
     {
@@ -90,8 +90,8 @@
       "feed": "ok",
       "entries": 25,
       "dated_entries": 25,
-      "oldest": "2026-12-23T05:00:00+00:00",
-      "newest": "2026-12-28T05:00:00+00:00"
+      "oldest": "2026-12-28T05:00:00+00:00",
+      "newest": "2026-12-29T05:00:00+00:00"
     },
     {
       "source": "CDC EID",
@@ -150,7 +150,7 @@
       "source": "Federal Reserve",
       "title": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
       "published_at": "2026-12-29T19:00:00+00:00",
-      "fetched_at": "2026-12-29T22:39:45.497301+00:00",
+      "fetched_at": "2026-12-30T03:25:14.517674+00:00",
       "category": "経済・金融・生活",
       "status": "unverified"
     },
@@ -159,7 +159,7 @@
       "source": "Department of Justice",
       "title": "Venezuelan Businessman with Ties to Maduro Regime Arrested by Homeland Security Task Force on Money Laundering Charges Involving Venezuelan Food Contracts and Oil",
       "published_at": "2026-12-29T12:00:00+00:00",
-      "fetched_at": "2026-12-29T22:39:45.497301+00:00",
+      "fetched_at": "2026-12-30T03:25:14.517674+00:00",
       "category": "政治・選挙・司法",
       "status": "unverified"
     },
@@ -168,16 +168,196 @@
       "source": "Department of Justice",
       "title": "Justice Department Secures Revocation of U.S. Citizenship of Convicted Cuban Spy",
       "published_at": "2026-12-29T12:00:00+00:00",
-      "fetched_at": "2026-12-29T22:39:45.497301+00:00",
+      "fetched_at": "2026-12-30T03:25:14.517674+00:00",
       "category": "政治・選挙・司法",
       "status": "unverified"
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/29/2026-26495/section-898c-transition-rule-for-allocating-foreign-taxes-and-section-960d4-foreign-tax-credit",
+      "source": "Federal Register",
+      "title": "Section 898(c) Transition Rule for Allocating Foreign Taxes and Section 960(d)(4) Foreign Tax Credit Disallowance",
+      "published_at": "2026-12-29T05:00:00+00:00",
+      "publication_date": "2026-12-29",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-30T03:25:14.517674+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/29/2026-26494/transition-rule-for-applying-section-951a2b",
+      "source": "Federal Register",
+      "title": "Transition Rule for Applying Section 951(a)(2)(B)",
+      "published_at": "2026-12-29T05:00:00+00:00",
+      "publication_date": "2026-12-29",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-30T03:25:14.517674+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/29/2026-26473/numbering-policies-for-modern-communications",
+      "source": "Federal Register",
+      "title": "Numbering Policies for Modern Communications",
+      "published_at": "2026-12-29T05:00:00+00:00",
+      "publication_date": "2026-12-29",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-30T03:25:14.517674+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/29/2026-26472/revising-central-nonprofit-agencies-requirements-to-charge-fees-and-clarifying-the-permissibility-of",
+      "source": "Federal Register",
+      "title": "Revising Central Nonprofit Agencies' Requirements To Charge Fees and Clarifying the Permissibility of Subcontracting Within the AbilityOne Program",
+      "published_at": "2026-12-29T05:00:00+00:00",
+      "publication_date": "2026-12-29",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-30T03:25:14.517674+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/29/2026-26468/joint-employer-status-under-the-fair-labor-standards-act-family-and-medical-leave-act-and-migrant",
+      "source": "Federal Register",
+      "title": "Joint Employer Status Under the Fair Labor Standards Act, Family and Medical Leave Act, and Migrant and Seasonal Agricultural Worker Protection Act",
+      "published_at": "2026-12-29T05:00:00+00:00",
+      "publication_date": "2026-12-29",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-30T03:25:14.517674+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/29/2026-26458/amendments-and-nonconformance-penalties-for-model-year-2027-and-later-heavy-duty-highway-engines-and",
+      "source": "Federal Register",
+      "title": "Amendments and Nonconformance Penalties for Model Year 2027 and Later Heavy-Duty Highway Engines and Amendments to Inducement Provisions for SCR-Equipped Diesel Engines",
+      "published_at": "2026-12-29T05:00:00+00:00",
+      "publication_date": "2026-12-29",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-30T03:25:14.517674+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/29/2026-26455/standard-instrument-approach-procedures-and-takeoff-minimums-and-obstacle-departure-procedures",
+      "source": "Federal Register",
+      "title": "Standard Instrument Approach Procedures, and Takeoff Minimums and Obstacle Departure Procedures; Miscellaneous Amendments",
+      "published_at": "2026-12-29T05:00:00+00:00",
+      "publication_date": "2026-12-29",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-30T03:25:14.517674+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/29/2026-26449/airworthiness-directives-bell-textron-canada-limited-helicopters",
+      "source": "Federal Register",
+      "title": "Airworthiness Directives; Bell Textron Canada Limited Helicopters",
+      "published_at": "2026-12-29T05:00:00+00:00",
+      "publication_date": "2026-12-29",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-30T03:25:14.517674+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/29/2026-26393/airworthiness-directives-the-boeing-company-airplanes",
+      "source": "Federal Register",
+      "title": "Airworthiness Directives; The Boeing Company Airplanes",
+      "published_at": "2026-12-29T05:00:00+00:00",
+      "publication_date": "2026-12-29",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-30T03:25:14.517674+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/29/2026-26392/airworthiness-directives-the-boeing-company-airplanes",
+      "source": "Federal Register",
+      "title": "Airworthiness Directives; The Boeing Company Airplanes",
+      "published_at": "2026-12-29T05:00:00+00:00",
+      "publication_date": "2026-12-29",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-30T03:25:14.517674+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/29/2026-26391/airworthiness-directives-acro-aircraft-seating-limited-seats",
+      "source": "Federal Register",
+      "title": "Airworthiness Directives; Acro Aircraft Seating Limited Seats",
+      "published_at": "2026-12-29T05:00:00+00:00",
+      "publication_date": "2026-12-29",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-30T03:25:14.517674+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/29/2026-26389/application-of-section-250b3aivii-to-sales-or-other-dispositions-of-property",
+      "source": "Federal Register",
+      "title": "Application of Section 250(b)(3)(A)(i)(VII) to Sales or Other Dispositions of Property",
+      "published_at": "2026-12-29T05:00:00+00:00",
+      "publication_date": "2026-12-29",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-30T03:25:14.517674+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/29/2026-26384/pipeline-safety-adjust-annual-report-deadlines",
+      "source": "Federal Register",
+      "title": "Pipeline Safety: Adjust Annual Report Deadlines",
+      "published_at": "2026-12-29T05:00:00+00:00",
+      "publication_date": "2026-12-29",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-30T03:25:14.517674+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/29/2026-26381/promoting-technological-solutions-to-combat-contraband-wireless-device-use-in-correctional",
+      "source": "Federal Register",
+      "title": "Promoting Technological Solutions To Combat Contraband Wireless Device Use in Correctional Facilities",
+      "published_at": "2026-12-29T05:00:00+00:00",
+      "publication_date": "2026-12-29",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-30T03:25:14.517674+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/29/2026-26378/accessible-emergency-information-and-apparatus-requirements-for-emergency-information-and-video",
+      "source": "Federal Register",
+      "title": "Accessible Emergency Information, and Apparatus Requirements for Emergency Information and Video Description: Implementation of the Twenty-First Century Communications and Video Accessibility Act of 2010",
+      "published_at": "2026-12-29T05:00:00+00:00",
+      "publication_date": "2026-12-29",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-30T03:25:14.517674+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
     },
     {
       "url": "https://www.census.gov/econ/indicators/index.html",
       "source": "Census Economic Indicators",
       "title": "Advance Retail Inventories",
       "published_at": "2026-12-28T13:30:00+00:00",
-      "fetched_at": "2026-12-29T22:39:45.497301+00:00",
+      "fetched_at": "2026-12-30T03:25:14.517674+00:00",
       "category": "経済・金融・生活",
       "status": "unverified"
     },
@@ -186,7 +366,7 @@
       "source": "Department of Justice",
       "title": "Georgian National Pleads Guilty to Money Laundering in Connection with Operation Gold Rush",
       "published_at": "2026-12-28T12:00:00+00:00",
-      "fetched_at": "2026-12-29T16:25:38.924627+00:00",
+      "fetched_at": "2026-12-30T03:25:14.517674+00:00",
       "category": "政治・選挙・司法",
       "status": "unverified"
     },
@@ -197,7 +377,7 @@
       "published_at": "2026-12-28T05:00:00+00:00",
       "publication_date": "2026-12-28",
       "publication_precision": "date",
-      "fetched_at": "2026-12-29T22:39:45.497301+00:00",
+      "fetched_at": "2026-12-30T03:25:14.517674+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -209,7 +389,7 @@
       "published_at": "2026-12-28T05:00:00+00:00",
       "publication_date": "2026-12-28",
       "publication_precision": "date",
-      "fetched_at": "2026-12-29T22:39:45.497301+00:00",
+      "fetched_at": "2026-12-30T03:25:14.517674+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -221,7 +401,7 @@
       "published_at": "2026-12-28T05:00:00+00:00",
       "publication_date": "2026-12-28",
       "publication_precision": "date",
-      "fetched_at": "2026-12-29T22:39:45.497301+00:00",
+      "fetched_at": "2026-12-30T03:25:14.517674+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -233,7 +413,7 @@
       "published_at": "2026-12-28T05:00:00+00:00",
       "publication_date": "2026-12-28",
       "publication_precision": "date",
-      "fetched_at": "2026-12-29T22:39:45.497301+00:00",
+      "fetched_at": "2026-12-30T03:25:14.517674+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -245,7 +425,7 @@
       "published_at": "2026-12-28T05:00:00+00:00",
       "publication_date": "2026-12-28",
       "publication_precision": "date",
-      "fetched_at": "2026-12-29T22:39:45.497301+00:00",
+      "fetched_at": "2026-12-30T03:25:14.517674+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -257,7 +437,7 @@
       "published_at": "2026-12-28T05:00:00+00:00",
       "publication_date": "2026-12-28",
       "publication_precision": "date",
-      "fetched_at": "2026-12-29T22:39:45.497301+00:00",
+      "fetched_at": "2026-12-30T03:25:14.517674+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -269,7 +449,7 @@
       "published_at": "2026-12-28T05:00:00+00:00",
       "publication_date": "2026-12-28",
       "publication_precision": "date",
-      "fetched_at": "2026-12-29T22:39:45.497301+00:00",
+      "fetched_at": "2026-12-30T03:25:14.517674+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -281,7 +461,7 @@
       "published_at": "2026-12-28T05:00:00+00:00",
       "publication_date": "2026-12-28",
       "publication_precision": "date",
-      "fetched_at": "2026-12-29T22:39:45.497301+00:00",
+      "fetched_at": "2026-12-30T03:25:14.517674+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -293,7 +473,7 @@
       "published_at": "2026-12-28T05:00:00+00:00",
       "publication_date": "2026-12-28",
       "publication_precision": "date",
-      "fetched_at": "2026-12-29T22:39:45.497301+00:00",
+      "fetched_at": "2026-12-30T03:25:14.517674+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -305,7 +485,7 @@
       "published_at": "2026-12-28T05:00:00+00:00",
       "publication_date": "2026-12-28",
       "publication_precision": "date",
-      "fetched_at": "2026-12-29T22:39:45.497301+00:00",
+      "fetched_at": "2026-12-30T03:25:14.517674+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
