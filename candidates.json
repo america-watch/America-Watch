@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-30T19:22:32.786416+00:00",
+  "checked_at": "2026-12-31T00:58:13.933726+00:00",
   "sources": [
     {
       "source": "Federal Reserve",
@@ -39,8 +39,8 @@
       "mode": "collect",
       "feed_url": "https://www.justice.gov/news/rss",
       "feed": "ok",
-      "entries": 2,
-      "dated_entries": 2,
+      "entries": 5,
+      "dated_entries": 5,
       "oldest": "2026-12-30T12:00:00+00:00",
       "newest": "2026-12-30T12:00:00+00:00"
     },
@@ -127,8 +127,8 @@
       "feed": "ok",
       "entries": 40,
       "dated_entries": 40,
-      "oldest": "2026-03-23T12:00:00+00:00",
-      "newest": "2026-12-18T12:00:00+00:00"
+      "oldest": "2026-03-30T12:00:00+00:00",
+      "newest": "2026-12-30T12:00:00+00:00"
     },
     {
       "source": "BEA official release index",
@@ -150,8 +150,44 @@
       "source": "Federal Reserve",
       "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
       "published_at": "2026-12-30T19:00:00+00:00",
-      "fetched_at": "2026-12-30T19:22:32.786416+00:00",
+      "fetched_at": "2026-12-31T00:58:13.933726+00:00",
       "category": "経済・金融・生活",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.nist.gov/news-events/news/2026/12/usg-follow-joint-statement-post-quantum-cryptography",
+      "source": "NIST",
+      "title": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
+      "published_at": "2026-12-30T12:00:00+00:00",
+      "fetched_at": "2026-12-31T00:58:13.933726+00:00",
+      "category": "AI・技術",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.justice.gov/opa/pr/national-fraud-enforcement-division-delivers-landmark-first-year-results",
+      "source": "Department of Justice",
+      "title": "National Fraud Enforcement Division Delivers Landmark First-Year Results",
+      "published_at": "2026-12-30T12:00:00+00:00",
+      "fetched_at": "2026-12-31T00:58:13.933726+00:00",
+      "category": "政治・選挙・司法",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.justice.gov/opa/pr/justice-department-challenges-california-laws-restricting-federal-law-enforcement-operations",
+      "source": "Department of Justice",
+      "title": "Justice Department Challenges California Laws Restricting Federal Law Enforcement Operations",
+      "published_at": "2026-12-30T12:00:00+00:00",
+      "fetched_at": "2026-12-31T00:58:13.933726+00:00",
+      "category": "政治・選挙・司法",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.justice.gov/opa/pr/illegal-alien-belize-charged-illegally-possessing-firearm-after-shooting-woman-multiple",
+      "source": "Department of Justice",
+      "title": "Illegal Alien from Belize Charged With Illegally Possessing Firearm After Shooting a Woman Multiple Times in Southern Nevada",
+      "published_at": "2026-12-30T12:00:00+00:00",
+      "fetched_at": "2026-12-31T00:58:13.933726+00:00",
+      "category": "政治・選挙・司法",
       "status": "unverified"
     },
     {
@@ -168,7 +204,16 @@
       "source": "Department of Justice",
       "title": "Florida Man Pleads Guilty to Sexually Exploiting a Child Online While Working in Antarctica",
       "published_at": "2026-12-30T12:00:00+00:00",
-      "fetched_at": "2026-12-30T19:22:32.786416+00:00",
+      "fetched_at": "2026-12-31T00:58:13.933726+00:00",
+      "category": "政治・選挙・司法",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.justice.gov/opa/pr/department-justice-secures-denaturalization-kenya-born-former-marine-discharged-possessing",
+      "source": "Department of Justice",
+      "title": "Department of Justice Secures Denaturalization of Kenya-Born Former Marine Discharged for Possessing Indecent Images of Minors",
+      "published_at": "2026-12-30T12:00:00+00:00",
+      "fetched_at": "2026-12-31T00:58:13.933726+00:00",
       "category": "政治・選挙・司法",
       "status": "unverified"
     },
@@ -179,7 +224,7 @@
       "published_at": "2026-12-30T05:00:00+00:00",
       "publication_date": "2026-12-30",
       "publication_precision": "date",
-      "fetched_at": "2026-12-30T19:22:32.786416+00:00",
+      "fetched_at": "2026-12-31T00:58:13.933726+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -191,7 +236,7 @@
       "published_at": "2026-12-30T05:00:00+00:00",
       "publication_date": "2026-12-30",
       "publication_precision": "date",
-      "fetched_at": "2026-12-30T19:22:32.786416+00:00",
+      "fetched_at": "2026-12-31T00:58:13.933726+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -203,7 +248,7 @@
       "published_at": "2026-12-30T05:00:00+00:00",
       "publication_date": "2026-12-30",
       "publication_precision": "date",
-      "fetched_at": "2026-12-30T19:22:32.786416+00:00",
+      "fetched_at": "2026-12-31T00:58:13.933726+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -215,7 +260,7 @@
       "published_at": "2026-12-30T05:00:00+00:00",
       "publication_date": "2026-12-30",
       "publication_precision": "date",
-      "fetched_at": "2026-12-30T19:22:32.786416+00:00",
+      "fetched_at": "2026-12-31T00:58:13.933726+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -227,7 +272,7 @@
       "published_at": "2026-12-30T05:00:00+00:00",
       "publication_date": "2026-12-30",
       "publication_precision": "date",
-      "fetched_at": "2026-12-30T19:22:32.786416+00:00",
+      "fetched_at": "2026-12-31T00:58:13.933726+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -239,7 +284,7 @@
       "published_at": "2026-12-30T05:00:00+00:00",
       "publication_date": "2026-12-30",
       "publication_precision": "date",
-      "fetched_at": "2026-12-30T19:22:32.786416+00:00",
+      "fetched_at": "2026-12-31T00:58:13.933726+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -249,7 +294,7 @@
       "source": "Federal Reserve",
       "title": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
       "published_at": "2026-12-29T19:00:00+00:00",
-      "fetched_at": "2026-12-30T19:22:32.786416+00:00",
+      "fetched_at": "2026-12-31T00:58:13.933726+00:00",
       "category": "経済・金融・生活",
       "status": "unverified"
     },
@@ -278,7 +323,7 @@
       "published_at": "2026-12-29T05:00:00+00:00",
       "publication_date": "2026-12-29",
       "publication_precision": "date",
-      "fetched_at": "2026-12-30T19:22:32.786416+00:00",
+      "fetched_at": "2026-12-31T00:58:13.933726+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -290,7 +335,7 @@
       "published_at": "2026-12-29T05:00:00+00:00",
       "publication_date": "2026-12-29",
       "publication_precision": "date",
-      "fetched_at": "2026-12-30T19:22:32.786416+00:00",
+      "fetched_at": "2026-12-31T00:58:13.933726+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -302,7 +347,7 @@
       "published_at": "2026-12-29T05:00:00+00:00",
       "publication_date": "2026-12-29",
       "publication_precision": "date",
-      "fetched_at": "2026-12-30T19:22:32.786416+00:00",
+      "fetched_at": "2026-12-31T00:58:13.933726+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -314,7 +359,7 @@
       "published_at": "2026-12-29T05:00:00+00:00",
       "publication_date": "2026-12-29",
       "publication_precision": "date",
-      "fetched_at": "2026-12-30T19:22:32.786416+00:00",
+      "fetched_at": "2026-12-31T00:58:13.933726+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -326,7 +371,7 @@
       "published_at": "2026-12-29T05:00:00+00:00",
       "publication_date": "2026-12-29",
       "publication_precision": "date",
-      "fetched_at": "2026-12-30T19:22:32.786416+00:00",
+      "fetched_at": "2026-12-31T00:58:13.933726+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -338,7 +383,7 @@
       "published_at": "2026-12-29T05:00:00+00:00",
       "publication_date": "2026-12-29",
       "publication_precision": "date",
-      "fetched_at": "2026-12-30T19:22:32.786416+00:00",
+      "fetched_at": "2026-12-31T00:58:13.933726+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -350,7 +395,7 @@
       "published_at": "2026-12-29T05:00:00+00:00",
       "publication_date": "2026-12-29",
       "publication_precision": "date",
-      "fetched_at": "2026-12-30T19:22:32.786416+00:00",
+      "fetched_at": "2026-12-31T00:58:13.933726+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -362,7 +407,7 @@
       "published_at": "2026-12-29T05:00:00+00:00",
       "publication_date": "2026-12-29",
       "publication_precision": "date",
-      "fetched_at": "2026-12-30T19:22:32.786416+00:00",
+      "fetched_at": "2026-12-31T00:58:13.933726+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -374,7 +419,7 @@
       "published_at": "2026-12-29T05:00:00+00:00",
       "publication_date": "2026-12-29",
       "publication_precision": "date",
-      "fetched_at": "2026-12-30T19:22:32.786416+00:00",
+      "fetched_at": "2026-12-31T00:58:13.933726+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -386,7 +431,7 @@
       "published_at": "2026-12-29T05:00:00+00:00",
       "publication_date": "2026-12-29",
       "publication_precision": "date",
-      "fetched_at": "2026-12-30T19:22:32.786416+00:00",
+      "fetched_at": "2026-12-31T00:58:13.933726+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -398,7 +443,7 @@
       "published_at": "2026-12-29T05:00:00+00:00",
       "publication_date": "2026-12-29",
       "publication_precision": "date",
-      "fetched_at": "2026-12-30T19:22:32.786416+00:00",
+      "fetched_at": "2026-12-31T00:58:13.933726+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -410,7 +455,7 @@
       "published_at": "2026-12-29T05:00:00+00:00",
       "publication_date": "2026-12-29",
       "publication_precision": "date",
-      "fetched_at": "2026-12-30T19:22:32.786416+00:00",
+      "fetched_at": "2026-12-31T00:58:13.933726+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -422,7 +467,7 @@
       "published_at": "2026-12-29T05:00:00+00:00",
       "publication_date": "2026-12-29",
       "publication_precision": "date",
-      "fetched_at": "2026-12-30T19:22:32.786416+00:00",
+      "fetched_at": "2026-12-31T00:58:13.933726+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -434,7 +479,7 @@
       "published_at": "2026-12-29T05:00:00+00:00",
       "publication_date": "2026-12-29",
       "publication_precision": "date",
-      "fetched_at": "2026-12-30T19:22:32.786416+00:00",
+      "fetched_at": "2026-12-31T00:58:13.933726+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -446,7 +491,7 @@
       "published_at": "2026-12-29T05:00:00+00:00",
       "publication_date": "2026-12-29",
       "publication_precision": "date",
-      "fetched_at": "2026-12-30T19:22:32.786416+00:00",
+      "fetched_at": "2026-12-31T00:58:13.933726+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -456,7 +501,7 @@
       "source": "Census Economic Indicators",
       "title": "Advance Retail Inventories",
       "published_at": "2026-12-28T13:30:00+00:00",
-      "fetched_at": "2026-12-30T19:22:32.786416+00:00",
+      "fetched_at": "2026-12-31T00:58:13.933726+00:00",
       "category": "経済・金融・生活",
       "status": "unverified"
     },
@@ -476,7 +521,7 @@
       "published_at": "2026-12-28T05:00:00+00:00",
       "publication_date": "2026-12-28",
       "publication_precision": "date",
-      "fetched_at": "2026-12-30T19:22:32.786416+00:00",
+      "fetched_at": "2026-12-31T00:58:13.933726+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -488,7 +533,7 @@
       "published_at": "2026-12-28T05:00:00+00:00",
       "publication_date": "2026-12-28",
       "publication_precision": "date",
-      "fetched_at": "2026-12-30T19:22:32.786416+00:00",
+      "fetched_at": "2026-12-31T00:58:13.933726+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -500,7 +545,7 @@
       "published_at": "2026-12-28T05:00:00+00:00",
       "publication_date": "2026-12-28",
       "publication_precision": "date",
-      "fetched_at": "2026-12-30T19:22:32.786416+00:00",
+      "fetched_at": "2026-12-31T00:58:13.933726+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -512,7 +557,7 @@
       "published_at": "2026-12-28T05:00:00+00:00",
       "publication_date": "2026-12-28",
       "publication_precision": "date",
-      "fetched_at": "2026-12-30T19:22:32.786416+00:00",
+      "fetched_at": "2026-12-31T00:58:13.933726+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true

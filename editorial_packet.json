@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-30T19:22:36.859121+00:00",
+  "generated_at": "2026-12-31T00:58:17.570906+00:00",
   "date": "2026-12-31",
-  "candidate_store_updated_at": "2026-12-30T19:22:32.786416+00:00",
-  "expires_at": "2026-12-30T21:22:36.859121+00:00",
+  "candidate_store_updated_at": "2026-12-31T00:58:13.933726+00:00",
+  "expires_at": "2026-12-31T02:58:17.570906+00:00",
   "can_edit": true,
   "hold_reason": null,
   "candidates": [
@@ -21,13 +21,13 @@
       "priority": 1
     },
     {
-      "candidate_id": "7c285bb03ce425af93477e94",
-      "story_id": "source-7c285bb03ce425af93477e94",
-      "title": "Hundreds of Dogs to be Treated After Court Orders Iowa Dog Breeder to Obtain Attending Veterinarian",
-      "source": "Department of Justice",
+      "candidate_id": "c422f3e8f416dd0b8969c99b",
+      "story_id": "source-c422f3e8f416dd0b8969c99b",
+      "title": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
+      "source": "NIST",
       "published_at": "2026-12-30T12:00:00+00:00",
-      "url": "https://www.justice.gov/opa/pr/hundreds-dogs-be-treated-after-court-orders-iowa-dog-breeder-obtain-attending-veterinarian",
-      "category": "政治・選挙・司法",
+      "url": "https://www.nist.gov/news-events/news/2026/12/usg-follow-joint-statement-post-quantum-cryptography",
+      "category": "AI・技術",
       "summary": "",
       "source_status": "eligible",
       "duplicate_check": "no_exact_match",
@@ -35,18 +35,32 @@
       "priority": 2
     },
     {
-      "candidate_id": "4c6f0e1de74d78c2f0a5605b",
-      "story_id": "source-4c6f0e1de74d78c2f0a5605b",
-      "title": "Florida Man Pleads Guilty to Sexually Exploiting a Child Online While Working in Antarctica",
+      "candidate_id": "de408d6824b6485414980804",
+      "story_id": "source-de408d6824b6485414980804",
+      "title": "National Fraud Enforcement Division Delivers Landmark First-Year Results",
       "source": "Department of Justice",
       "published_at": "2026-12-30T12:00:00+00:00",
-      "url": "https://www.justice.gov/opa/pr/florida-man-pleads-guilty-sexually-exploiting-child-online-while-working-antarctica",
+      "url": "https://www.justice.gov/opa/pr/national-fraud-enforcement-division-delivers-landmark-first-year-results",
       "category": "政治・選挙・司法",
       "summary": "",
       "source_status": "eligible",
       "duplicate_check": "no_exact_match",
       "priority_reason": "newest_first",
       "priority": 3
+    },
+    {
+      "candidate_id": "f23d7e3531ad3f7e2433547b",
+      "story_id": "source-f23d7e3531ad3f7e2433547b",
+      "title": "Justice Department Challenges California Laws Restricting Federal Law Enforcement Operations",
+      "source": "Department of Justice",
+      "published_at": "2026-12-30T12:00:00+00:00",
+      "url": "https://www.justice.gov/opa/pr/justice-department-challenges-california-laws-restricting-federal-law-enforcement-operations",
+      "category": "政治・選挙・司法",
+      "summary": "",
+      "source_status": "eligible",
+      "duplicate_check": "no_exact_match",
+      "priority_reason": "newest_first",
+      "priority": 4
     },
     {
       "candidate_id": "3bbc8e24ac684060857abf15",
@@ -60,7 +74,7 @@
       "source_status": "eligible",
       "duplicate_check": "no_exact_match",
       "priority_reason": "newest_first",
-      "priority": 4
+      "priority": 5
     },
     {
       "candidate_id": "2256129e3656cc0f79be5836",
@@ -74,7 +88,7 @@
       "source_status": "eligible",
       "duplicate_check": "no_exact_match",
       "priority_reason": "newest_first",
-      "priority": 5
+      "priority": 6
     }
   ],
   "max_submissions": 1,
@@ -85,7 +99,7 @@
   "remaining_today": 12,
   "candidate_exclusions": {
     "invalid_metadata": 38,
-    "source_limit": 3
+    "source_limit": 7
   },
-  "packet_id": "99b0752104745af49da7837f"
+  "packet_id": "5dd5c4e67253a14ecf41e09d"
 }
