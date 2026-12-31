@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-31T07:50:57.872432+00:00",
+  "checked_at": "2026-12-31T16:15:33.869277+00:00",
   "sources": [
     {
       "source": "Federal Reserve",
@@ -90,8 +90,8 @@
       "feed": "ok",
       "entries": 25,
       "dated_entries": 25,
-      "oldest": "2026-12-28T05:00:00+00:00",
-      "newest": "2026-12-30T05:00:00+00:00"
+      "oldest": "2026-12-29T05:00:00+00:00",
+      "newest": "2026-12-31T05:00:00+00:00"
     },
     {
       "source": "CDC EID",
@@ -146,11 +146,83 @@
   "excluded_published_source": 0,
   "candidates": [
     {
+      "url": "https://www.federalregister.gov/documents/2026/12/31/2026-26659/fisheries-of-the-exclusive-economic-zone-off-alaska-pacific-cod-by-catcherprocessors-using",
+      "source": "Federal Register",
+      "title": "Fisheries of the Exclusive Economic Zone Off Alaska; Pacific Cod by Catcher/Processors Using Hook-and-Line Gear in the Western Regulatory Area of the Gulf of Alaska",
+      "published_at": "2026-12-31T05:00:00+00:00",
+      "publication_date": "2026-12-31",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-31T16:15:33.869277+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/31/2026-26656/updating-and-streamlining-the-regulations-governing-the-award-of-attorneys-fees-and-other-expenses",
+      "source": "Federal Register",
+      "title": "Updating and Streamlining the Regulations Governing the Award of Attorneys' Fees and Other Expenses for Administrative Proceedings Under the Equal Access to Justice Act",
+      "published_at": "2026-12-31T05:00:00+00:00",
+      "publication_date": "2026-12-31",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-31T16:15:33.869277+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/31/2026-26641/safety-zone-providence-fireworks-providence-ri",
+      "source": "Federal Register",
+      "title": "Safety Zone; Providence Fireworks, Providence, RI",
+      "published_at": "2026-12-31T05:00:00+00:00",
+      "publication_date": "2026-12-31",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-31T16:15:33.869277+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/31/2026-26640/safety-zone-acushnet-river-new-bedford-ma",
+      "source": "Federal Register",
+      "title": "Safety Zone; Acushnet River, New Bedford, MA",
+      "published_at": "2026-12-31T05:00:00+00:00",
+      "publication_date": "2026-12-31",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-31T16:15:33.869277+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/31/2026-26615/limitation-on-deduction-for-business-interest-expense",
+      "source": "Federal Register",
+      "title": "Limitation on Deduction for Business Interest Expense",
+      "published_at": "2026-12-31T05:00:00+00:00",
+      "publication_date": "2026-12-31",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-31T16:15:33.869277+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/31/2026-26605/safety-zone-san-francisco-new-years-eve-fireworks-san-francisco-ca",
+      "source": "Federal Register",
+      "title": "Safety Zone; San Francisco New Year's Eve Fireworks; San Francisco, CA",
+      "published_at": "2026-12-31T05:00:00+00:00",
+      "publication_date": "2026-12-31",
+      "publication_precision": "date",
+      "fetched_at": "2026-12-31T16:15:33.869277+00:00",
+      "category": null,
+      "status": "unverified",
+      "requires_document_hunter_check": true
+    },
+    {
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
       "source": "Federal Reserve",
       "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
       "published_at": "2026-12-30T19:00:00+00:00",
-      "fetched_at": "2026-12-31T07:50:57.872432+00:00",
+      "fetched_at": "2026-12-31T16:15:33.869277+00:00",
       "category": "経済・金融・生活",
       "status": "unverified"
     },
@@ -159,7 +231,7 @@
       "source": "NIST",
       "title": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
       "published_at": "2026-12-30T12:00:00+00:00",
-      "fetched_at": "2026-12-31T07:50:57.872432+00:00",
+      "fetched_at": "2026-12-31T16:15:33.869277+00:00",
       "category": "AI・技術",
       "status": "unverified"
     },
@@ -168,7 +240,7 @@
       "source": "Department of Justice",
       "title": "National Fraud Enforcement Division Delivers Landmark First-Year Results",
       "published_at": "2026-12-30T12:00:00+00:00",
-      "fetched_at": "2026-12-31T07:50:57.872432+00:00",
+      "fetched_at": "2026-12-31T16:15:33.869277+00:00",
       "category": "政治・選挙・司法",
       "status": "unverified"
     },
@@ -177,7 +249,7 @@
       "source": "Department of Justice",
       "title": "Justice Department Challenges California Laws Restricting Federal Law Enforcement Operations",
       "published_at": "2026-12-30T12:00:00+00:00",
-      "fetched_at": "2026-12-31T07:50:57.872432+00:00",
+      "fetched_at": "2026-12-31T16:15:33.869277+00:00",
       "category": "政治・選挙・司法",
       "status": "unverified"
     },
@@ -186,7 +258,7 @@
       "source": "Department of Justice",
       "title": "Illegal Alien from Belize Charged With Illegally Possessing Firearm After Shooting a Woman Multiple Times in Southern Nevada",
       "published_at": "2026-12-30T12:00:00+00:00",
-      "fetched_at": "2026-12-31T07:50:57.872432+00:00",
+      "fetched_at": "2026-12-31T16:15:33.869277+00:00",
       "category": "政治・選挙・司法",
       "status": "unverified"
     },
@@ -204,7 +276,7 @@
       "source": "Department of Justice",
       "title": "Florida Man Pleads Guilty to Sexually Exploiting a Child Online While Working in Antarctica",
       "published_at": "2026-12-30T12:00:00+00:00",
-      "fetched_at": "2026-12-31T07:50:57.872432+00:00",
+      "fetched_at": "2026-12-31T16:15:33.869277+00:00",
       "category": "政治・選挙・司法",
       "status": "unverified"
     },
@@ -213,7 +285,7 @@
       "source": "Department of Justice",
       "title": "Department of Justice Secures Denaturalization of Kenya-Born Former Marine Discharged for Possessing Indecent Images of Minors",
       "published_at": "2026-12-30T12:00:00+00:00",
-      "fetched_at": "2026-12-31T07:50:57.872432+00:00",
+      "fetched_at": "2026-12-31T16:15:33.869277+00:00",
       "category": "政治・選挙・司法",
       "status": "unverified"
     },
@@ -224,7 +296,7 @@
       "published_at": "2026-12-30T05:00:00+00:00",
       "publication_date": "2026-12-30",
       "publication_precision": "date",
-      "fetched_at": "2026-12-31T07:50:57.872432+00:00",
+      "fetched_at": "2026-12-31T16:15:33.869277+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -236,7 +308,7 @@
       "published_at": "2026-12-30T05:00:00+00:00",
       "publication_date": "2026-12-30",
       "publication_precision": "date",
-      "fetched_at": "2026-12-31T07:50:57.872432+00:00",
+      "fetched_at": "2026-12-31T16:15:33.869277+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -248,7 +320,7 @@
       "published_at": "2026-12-30T05:00:00+00:00",
       "publication_date": "2026-12-30",
       "publication_precision": "date",
-      "fetched_at": "2026-12-31T07:50:57.872432+00:00",
+      "fetched_at": "2026-12-31T16:15:33.869277+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -260,7 +332,7 @@
       "published_at": "2026-12-30T05:00:00+00:00",
       "publication_date": "2026-12-30",
       "publication_precision": "date",
-      "fetched_at": "2026-12-31T07:50:57.872432+00:00",
+      "fetched_at": "2026-12-31T16:15:33.869277+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -272,7 +344,7 @@
       "published_at": "2026-12-30T05:00:00+00:00",
       "publication_date": "2026-12-30",
       "publication_precision": "date",
-      "fetched_at": "2026-12-31T07:50:57.872432+00:00",
+      "fetched_at": "2026-12-31T16:15:33.869277+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -284,7 +356,7 @@
       "published_at": "2026-12-30T05:00:00+00:00",
       "publication_date": "2026-12-30",
       "publication_precision": "date",
-      "fetched_at": "2026-12-31T07:50:57.872432+00:00",
+      "fetched_at": "2026-12-31T16:15:33.869277+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -294,7 +366,7 @@
       "source": "Federal Reserve",
       "title": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
       "published_at": "2026-12-29T19:00:00+00:00",
-      "fetched_at": "2026-12-31T07:50:57.872432+00:00",
+      "fetched_at": "2026-12-31T16:15:33.869277+00:00",
       "category": "経済・金融・生活",
       "status": "unverified"
     },
@@ -323,7 +395,7 @@
       "published_at": "2026-12-29T05:00:00+00:00",
       "publication_date": "2026-12-29",
       "publication_precision": "date",
-      "fetched_at": "2026-12-31T07:50:57.872432+00:00",
+      "fetched_at": "2026-12-31T16:15:33.869277+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -335,7 +407,7 @@
       "published_at": "2026-12-29T05:00:00+00:00",
       "publication_date": "2026-12-29",
       "publication_precision": "date",
-      "fetched_at": "2026-12-31T07:50:57.872432+00:00",
+      "fetched_at": "2026-12-31T16:15:33.869277+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -347,7 +419,7 @@
       "published_at": "2026-12-29T05:00:00+00:00",
       "publication_date": "2026-12-29",
       "publication_precision": "date",
-      "fetched_at": "2026-12-31T07:50:57.872432+00:00",
+      "fetched_at": "2026-12-31T16:15:33.869277+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -359,7 +431,7 @@
       "published_at": "2026-12-29T05:00:00+00:00",
       "publication_date": "2026-12-29",
       "publication_precision": "date",
-      "fetched_at": "2026-12-31T07:50:57.872432+00:00",
+      "fetched_at": "2026-12-31T16:15:33.869277+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -371,7 +443,7 @@
       "published_at": "2026-12-29T05:00:00+00:00",
       "publication_date": "2026-12-29",
       "publication_precision": "date",
-      "fetched_at": "2026-12-31T07:50:57.872432+00:00",
+      "fetched_at": "2026-12-31T16:15:33.869277+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -383,7 +455,7 @@
       "published_at": "2026-12-29T05:00:00+00:00",
       "publication_date": "2026-12-29",
       "publication_precision": "date",
-      "fetched_at": "2026-12-31T07:50:57.872432+00:00",
+      "fetched_at": "2026-12-31T16:15:33.869277+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -395,7 +467,7 @@
       "published_at": "2026-12-29T05:00:00+00:00",
       "publication_date": "2026-12-29",
       "publication_precision": "date",
-      "fetched_at": "2026-12-31T07:50:57.872432+00:00",
+      "fetched_at": "2026-12-31T16:15:33.869277+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -407,7 +479,7 @@
       "published_at": "2026-12-29T05:00:00+00:00",
       "publication_date": "2026-12-29",
       "publication_precision": "date",
-      "fetched_at": "2026-12-31T07:50:57.872432+00:00",
+      "fetched_at": "2026-12-31T16:15:33.869277+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -419,7 +491,7 @@
       "published_at": "2026-12-29T05:00:00+00:00",
       "publication_date": "2026-12-29",
       "publication_precision": "date",
-      "fetched_at": "2026-12-31T07:50:57.872432+00:00",
+      "fetched_at": "2026-12-31T16:15:33.869277+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -431,7 +503,7 @@
       "published_at": "2026-12-29T05:00:00+00:00",
       "publication_date": "2026-12-29",
       "publication_precision": "date",
-      "fetched_at": "2026-12-31T07:50:57.872432+00:00",
+      "fetched_at": "2026-12-31T16:15:33.869277+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -443,7 +515,7 @@
       "published_at": "2026-12-29T05:00:00+00:00",
       "publication_date": "2026-12-29",
       "publication_precision": "date",
-      "fetched_at": "2026-12-31T07:50:57.872432+00:00",
+      "fetched_at": "2026-12-31T16:15:33.869277+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -455,7 +527,7 @@
       "published_at": "2026-12-29T05:00:00+00:00",
       "publication_date": "2026-12-29",
       "publication_precision": "date",
-      "fetched_at": "2026-12-31T07:50:57.872432+00:00",
+      "fetched_at": "2026-12-31T16:15:33.869277+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -467,7 +539,7 @@
       "published_at": "2026-12-29T05:00:00+00:00",
       "publication_date": "2026-12-29",
       "publication_precision": "date",
-      "fetched_at": "2026-12-31T07:50:57.872432+00:00",
+      "fetched_at": "2026-12-31T16:15:33.869277+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -495,24 +567,6 @@
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
-    },
-    {
-      "url": "https://www.census.gov/econ/indicators/index.html",
-      "source": "Census Economic Indicators",
-      "title": "Advance Retail Inventories",
-      "published_at": "2026-12-28T13:30:00+00:00",
-      "fetched_at": "2026-12-31T07:50:57.872432+00:00",
-      "category": "経済・金融・生活",
-      "status": "unverified"
-    },
-    {
-      "url": "https://www.justice.gov/opa/pr/georgian-national-pleads-guilty-money-laundering-connection-operation-gold-rush",
-      "source": "Department of Justice",
-      "title": "Georgian National Pleads Guilty to Money Laundering in Connection with Operation Gold Rush",
-      "published_at": "2026-12-28T12:00:00+00:00",
-      "fetched_at": "2026-12-30T03:25:14.517674+00:00",
-      "category": "政治・選挙・司法",
-      "status": "unverified"
     }
   ]
 }
