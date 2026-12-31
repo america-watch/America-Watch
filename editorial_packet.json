@@ -1,11 +1,25 @@
 {
-  "generated_at": "2026-12-31T16:15:34.520822+00:00",
+  "generated_at": "2026-12-31T22:35:45.714888+00:00",
   "date": "2027-01-01",
-  "candidate_store_updated_at": "2026-12-31T16:15:33.869277+00:00",
-  "expires_at": "2026-12-31T18:15:34.520822+00:00",
+  "candidate_store_updated_at": "2026-12-31T22:35:42.983812+00:00",
+  "expires_at": "2027-01-01T00:35:45.714888+00:00",
   "can_edit": true,
   "hold_reason": null,
   "candidates": [
+    {
+      "candidate_id": "e310f2542613a7dd61d74399",
+      "story_id": "source-e310f2542613a7dd61d74399",
+      "title": "Appellate Court Upholds Federal Management Rule for Mexican Gray Wolves",
+      "source": "Department of Justice",
+      "published_at": "2026-12-31T12:00:00+00:00",
+      "url": "https://www.justice.gov/opa/pr/appellate-court-upholds-federal-management-rule-mexican-gray-wolves",
+      "category": "政治・選挙・司法",
+      "summary": "",
+      "source_status": "eligible",
+      "duplicate_check": "no_exact_match",
+      "priority_reason": "newest_first",
+      "priority": 1
+    },
     {
       "candidate_id": "8fae97a2f64f62a70a87a2f1",
       "story_id": "source-8fae97a2f64f62a70a87a2f1",
@@ -18,7 +32,7 @@
       "source_status": "eligible",
       "duplicate_check": "no_exact_match",
       "priority_reason": "newest_first",
-      "priority": 1
+      "priority": 2
     },
     {
       "candidate_id": "c422f3e8f416dd0b8969c99b",
@@ -32,7 +46,7 @@
       "source_status": "eligible",
       "duplicate_check": "no_exact_match",
       "priority_reason": "newest_first",
-      "priority": 2
+      "priority": 3
     },
     {
       "candidate_id": "de408d6824b6485414980804",
@@ -41,20 +55,6 @@
       "source": "Department of Justice",
       "published_at": "2026-12-30T12:00:00+00:00",
       "url": "https://www.justice.gov/opa/pr/national-fraud-enforcement-division-delivers-landmark-first-year-results",
-      "category": "政治・選挙・司法",
-      "summary": "",
-      "source_status": "eligible",
-      "duplicate_check": "no_exact_match",
-      "priority_reason": "newest_first",
-      "priority": 3
-    },
-    {
-      "candidate_id": "f23d7e3531ad3f7e2433547b",
-      "story_id": "source-f23d7e3531ad3f7e2433547b",
-      "title": "Justice Department Challenges California Laws Restricting Federal Law Enforcement Operations",
-      "source": "Department of Justice",
-      "published_at": "2026-12-30T12:00:00+00:00",
-      "url": "https://www.justice.gov/opa/pr/justice-department-challenges-california-laws-restricting-federal-law-enforcement-operations",
       "category": "政治・選挙・司法",
       "summary": "",
       "source_status": "eligible",
@@ -85,7 +85,7 @@
   "remaining_today": 12,
   "candidate_exclusions": {
     "invalid_metadata": 27,
-    "source_limit": 6
+    "source_limit": 7
   },
-  "packet_id": "8f99ea6876bb2232641f38f3"
+  "packet_id": "fa6911b203935e8924431488"
 }
