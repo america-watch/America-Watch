@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-31T22:35:42.983812+00:00",
+  "checked_at": "2027-01-01T03:42:38.824426+00:00",
   "sources": [
     {
       "source": "Federal Reserve",
@@ -39,8 +39,8 @@
       "mode": "collect",
       "feed_url": "https://www.justice.gov/news/rss",
       "feed": "ok",
-      "entries": 6,
-      "dated_entries": 6,
+      "entries": 2,
+      "dated_entries": 2,
       "oldest": "2026-12-30T12:00:00+00:00",
       "newest": "2026-12-31T12:00:00+00:00"
     },
@@ -150,7 +150,7 @@
       "source": "Department of Justice",
       "title": "Appellate Court Upholds Federal Management Rule for Mexican Gray Wolves",
       "published_at": "2026-12-31T12:00:00+00:00",
-      "fetched_at": "2026-12-31T22:35:42.983812+00:00",
+      "fetched_at": "2027-01-01T03:42:38.824426+00:00",
       "category": "政治・選挙・司法",
       "status": "unverified"
     },
@@ -161,7 +161,7 @@
       "published_at": "2026-12-31T05:00:00+00:00",
       "publication_date": "2026-12-31",
       "publication_precision": "date",
-      "fetched_at": "2026-12-31T22:35:42.983812+00:00",
+      "fetched_at": "2027-01-01T03:42:38.824426+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -173,7 +173,7 @@
       "published_at": "2026-12-31T05:00:00+00:00",
       "publication_date": "2026-12-31",
       "publication_precision": "date",
-      "fetched_at": "2026-12-31T22:35:42.983812+00:00",
+      "fetched_at": "2027-01-01T03:42:38.824426+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -185,7 +185,7 @@
       "published_at": "2026-12-31T05:00:00+00:00",
       "publication_date": "2026-12-31",
       "publication_precision": "date",
-      "fetched_at": "2026-12-31T22:35:42.983812+00:00",
+      "fetched_at": "2027-01-01T03:42:38.824426+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -197,7 +197,7 @@
       "published_at": "2026-12-31T05:00:00+00:00",
       "publication_date": "2026-12-31",
       "publication_precision": "date",
-      "fetched_at": "2026-12-31T22:35:42.983812+00:00",
+      "fetched_at": "2027-01-01T03:42:38.824426+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -209,7 +209,7 @@
       "published_at": "2026-12-31T05:00:00+00:00",
       "publication_date": "2026-12-31",
       "publication_precision": "date",
-      "fetched_at": "2026-12-31T22:35:42.983812+00:00",
+      "fetched_at": "2027-01-01T03:42:38.824426+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -221,7 +221,7 @@
       "published_at": "2026-12-31T05:00:00+00:00",
       "publication_date": "2026-12-31",
       "publication_precision": "date",
-      "fetched_at": "2026-12-31T22:35:42.983812+00:00",
+      "fetched_at": "2027-01-01T03:42:38.824426+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -231,7 +231,7 @@
       "source": "Federal Reserve",
       "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
       "published_at": "2026-12-30T19:00:00+00:00",
-      "fetched_at": "2026-12-31T22:35:42.983812+00:00",
+      "fetched_at": "2027-01-01T03:42:38.824426+00:00",
       "category": "経済・金融・生活",
       "status": "unverified"
     },
@@ -240,7 +240,7 @@
       "source": "NIST",
       "title": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
       "published_at": "2026-12-30T12:00:00+00:00",
-      "fetched_at": "2026-12-31T22:35:42.983812+00:00",
+      "fetched_at": "2027-01-01T03:42:38.824426+00:00",
       "category": "AI・技術",
       "status": "unverified"
     },
@@ -249,7 +249,7 @@
       "source": "Department of Justice",
       "title": "National Fraud Enforcement Division Delivers Landmark First-Year Results",
       "published_at": "2026-12-30T12:00:00+00:00",
-      "fetched_at": "2026-12-31T22:35:42.983812+00:00",
+      "fetched_at": "2027-01-01T03:42:38.824426+00:00",
       "category": "政治・選挙・司法",
       "status": "unverified"
     },
@@ -305,7 +305,7 @@
       "published_at": "2026-12-30T05:00:00+00:00",
       "publication_date": "2026-12-30",
       "publication_precision": "date",
-      "fetched_at": "2026-12-31T22:35:42.983812+00:00",
+      "fetched_at": "2027-01-01T03:42:38.824426+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -317,7 +317,7 @@
       "published_at": "2026-12-30T05:00:00+00:00",
       "publication_date": "2026-12-30",
       "publication_precision": "date",
-      "fetched_at": "2026-12-31T22:35:42.983812+00:00",
+      "fetched_at": "2027-01-01T03:42:38.824426+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -329,7 +329,7 @@
       "published_at": "2026-12-30T05:00:00+00:00",
       "publication_date": "2026-12-30",
       "publication_precision": "date",
-      "fetched_at": "2026-12-31T22:35:42.983812+00:00",
+      "fetched_at": "2027-01-01T03:42:38.824426+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -341,7 +341,7 @@
       "published_at": "2026-12-30T05:00:00+00:00",
       "publication_date": "2026-12-30",
       "publication_precision": "date",
-      "fetched_at": "2026-12-31T22:35:42.983812+00:00",
+      "fetched_at": "2027-01-01T03:42:38.824426+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -353,7 +353,7 @@
       "published_at": "2026-12-30T05:00:00+00:00",
       "publication_date": "2026-12-30",
       "publication_precision": "date",
-      "fetched_at": "2026-12-31T22:35:42.983812+00:00",
+      "fetched_at": "2027-01-01T03:42:38.824426+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -365,7 +365,7 @@
       "published_at": "2026-12-30T05:00:00+00:00",
       "publication_date": "2026-12-30",
       "publication_precision": "date",
-      "fetched_at": "2026-12-31T22:35:42.983812+00:00",
+      "fetched_at": "2027-01-01T03:42:38.824426+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -375,7 +375,7 @@
       "source": "Federal Reserve",
       "title": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
       "published_at": "2026-12-29T19:00:00+00:00",
-      "fetched_at": "2026-12-31T22:35:42.983812+00:00",
+      "fetched_at": "2027-01-01T03:42:38.824426+00:00",
       "category": "経済・金融・生活",
       "status": "unverified"
     },
@@ -404,7 +404,7 @@
       "published_at": "2026-12-29T05:00:00+00:00",
       "publication_date": "2026-12-29",
       "publication_precision": "date",
-      "fetched_at": "2026-12-31T22:35:42.983812+00:00",
+      "fetched_at": "2027-01-01T03:42:38.824426+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -416,7 +416,7 @@
       "published_at": "2026-12-29T05:00:00+00:00",
       "publication_date": "2026-12-29",
       "publication_precision": "date",
-      "fetched_at": "2026-12-31T22:35:42.983812+00:00",
+      "fetched_at": "2027-01-01T03:42:38.824426+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -428,7 +428,7 @@
       "published_at": "2026-12-29T05:00:00+00:00",
       "publication_date": "2026-12-29",
       "publication_precision": "date",
-      "fetched_at": "2026-12-31T22:35:42.983812+00:00",
+      "fetched_at": "2027-01-01T03:42:38.824426+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -440,7 +440,7 @@
       "published_at": "2026-12-29T05:00:00+00:00",
       "publication_date": "2026-12-29",
       "publication_precision": "date",
-      "fetched_at": "2026-12-31T22:35:42.983812+00:00",
+      "fetched_at": "2027-01-01T03:42:38.824426+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -452,7 +452,7 @@
       "published_at": "2026-12-29T05:00:00+00:00",
       "publication_date": "2026-12-29",
       "publication_precision": "date",
-      "fetched_at": "2026-12-31T22:35:42.983812+00:00",
+      "fetched_at": "2027-01-01T03:42:38.824426+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -464,7 +464,7 @@
       "published_at": "2026-12-29T05:00:00+00:00",
       "publication_date": "2026-12-29",
       "publication_precision": "date",
-      "fetched_at": "2026-12-31T22:35:42.983812+00:00",
+      "fetched_at": "2027-01-01T03:42:38.824426+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -476,7 +476,7 @@
       "published_at": "2026-12-29T05:00:00+00:00",
       "publication_date": "2026-12-29",
       "publication_precision": "date",
-      "fetched_at": "2026-12-31T22:35:42.983812+00:00",
+      "fetched_at": "2027-01-01T03:42:38.824426+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -488,7 +488,7 @@
       "published_at": "2026-12-29T05:00:00+00:00",
       "publication_date": "2026-12-29",
       "publication_precision": "date",
-      "fetched_at": "2026-12-31T22:35:42.983812+00:00",
+      "fetched_at": "2027-01-01T03:42:38.824426+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -500,7 +500,7 @@
       "published_at": "2026-12-29T05:00:00+00:00",
       "publication_date": "2026-12-29",
       "publication_precision": "date",
-      "fetched_at": "2026-12-31T22:35:42.983812+00:00",
+      "fetched_at": "2027-01-01T03:42:38.824426+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -512,7 +512,7 @@
       "published_at": "2026-12-29T05:00:00+00:00",
       "publication_date": "2026-12-29",
       "publication_precision": "date",
-      "fetched_at": "2026-12-31T22:35:42.983812+00:00",
+      "fetched_at": "2027-01-01T03:42:38.824426+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -524,7 +524,7 @@
       "published_at": "2026-12-29T05:00:00+00:00",
       "publication_date": "2026-12-29",
       "publication_precision": "date",
-      "fetched_at": "2026-12-31T22:35:42.983812+00:00",
+      "fetched_at": "2027-01-01T03:42:38.824426+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -536,7 +536,7 @@
       "published_at": "2026-12-29T05:00:00+00:00",
       "publication_date": "2026-12-29",
       "publication_precision": "date",
-      "fetched_at": "2026-12-31T22:35:42.983812+00:00",
+      "fetched_at": "2027-01-01T03:42:38.824426+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
@@ -548,7 +548,7 @@
       "published_at": "2026-12-29T05:00:00+00:00",
       "publication_date": "2026-12-29",
       "publication_precision": "date",
-      "fetched_at": "2026-12-31T22:35:42.983812+00:00",
+      "fetched_at": "2027-01-01T03:42:38.824426+00:00",
       "category": null,
       "status": "unverified",
       "requires_document_hunter_check": true
